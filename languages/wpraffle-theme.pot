@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-30T14:47:18+00:00\n"
+"POT-Creation-Date: 2026-12-30T17:34:19+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: wpraffle-theme\n"
@@ -529,7 +529,7 @@ msgid "Trust block"
 msgstr ""
 
 #: admin/views/settings-customise.php:30
-#: template-parts/designs/jackpot.php:43
+#: template-parts/designs/jackpot.php:42
 msgid "How it works"
 msgstr ""
 
@@ -2231,7 +2231,7 @@ msgstr ""
 
 #: inc/class-wpraffle-theme-control-center.php:70
 #: template-parts/active-competitions.php:12
-#: template-parts/header.php:39
+#: template-parts/header.php:46
 msgid "Competitions"
 msgstr ""
 
@@ -2611,166 +2611,233 @@ msgstr ""
 msgid "Photo %d"
 msgstr ""
 
+#. translators: %s: ticket price.
+#: inc/class-wpraffle-theme-design-content.php:50
+#, php-format
+msgid "%s a ticket"
+msgstr ""
+
+#. translators: %s: amount.
+#. translators: %s: cash alternative amount.
+#: inc/class-wpraffle-theme-design-content.php:53
+#: template-parts/designs/motor.php:25
+#: template-parts/hero-showcase.php:42
+#, php-format
+msgid "or %s cash"
+msgstr ""
+
+#. translators: %s: draw time.
 #: inc/class-wpraffle-theme-design-content.php:57
-#: inc/class-wpraffle-theme-design-content.php:107
+#, php-format
+msgid "draw %s"
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:68
+#: inc/class-wpraffle-theme-design-content.php:118
 msgid "Bonus prizes"
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:73
+#: inc/class-wpraffle-theme-design-content.php:84
 msgid "What you win"
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:74
+#: inc/class-wpraffle-theme-design-content.php:85
 msgid "The car"
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:75
-#: template-parts/designs/fairway.php:26
+#: inc/class-wpraffle-theme-design-content.php:86
 msgid "What's in the bag"
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:76
+#: inc/class-wpraffle-theme-design-content.php:87
 msgid "The piece"
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:77
+#: inc/class-wpraffle-theme-design-content.php:88
 msgid "The property"
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:78
+#: inc/class-wpraffle-theme-design-content.php:89
 msgid "Full spec"
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:98
+#: inc/class-wpraffle-theme-design-content.php:109
 msgid "Theme details (optional)"
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:102
+#: inc/class-wpraffle-theme-design-content.php:113
 msgid "Short line"
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:103
+#: inc/class-wpraffle-theme-design-content.php:114
 msgid "e.g. Full service history, two keys"
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:104
+#: inc/class-wpraffle-theme-design-content.php:115
 msgid "Key facts"
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:106
+#: inc/class-wpraffle-theme-design-content.php:117
 msgid "One per line as Name | Value. Shown as the spec strip, \"what's in the bag\" or property facts, depending on the theme."
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:108
+#: inc/class-wpraffle-theme-design-content.php:119
 msgid "£1,000 cash | Enter by 31 January"
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:109
+#: inc/class-wpraffle-theme-design-content.php:120
 msgid "Prize | Condition, one per line, for early-bird or bonus prizes. These are shown only: you draw and award them yourself, so put the rules in the competition terms."
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:110
+#: inc/class-wpraffle-theme-design-content.php:121
 msgid "Story sections"
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:111
+#: inc/class-wpraffle-theme-design-content.php:122
 msgid "Mornings by the water | Full-width doors open on to the terrace."
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:112
+#: inc/class-wpraffle-theme-design-content.php:123
 msgid "Heading | Text, one per line. The Residence homepage pairs each with one of your extra photos."
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:113
+#: inc/class-wpraffle-theme-design-content.php:124
 msgid "More photos"
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:114
+#: inc/class-wpraffle-theme-design-content.php:125
 msgid "One image address per line"
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:115
+#: inc/class-wpraffle-theme-design-content.php:126
 msgid "Floor plan image"
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:212
-#: template-parts/designs/fairway.php:57
+#: inc/class-wpraffle-theme-design-content.php:223
 msgid "Winner"
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:272
+#: inc/class-wpraffle-theme-design-content.php:283
 #: template-parts/countdown.php:30
 #: template-parts/hero-showcase.php:57
 msgid "Days"
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:272
+#: inc/class-wpraffle-theme-design-content.php:283
 #: template-parts/countdown.php:31
 #: template-parts/hero-showcase.php:58
 msgid "Hrs"
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:272
+#: inc/class-wpraffle-theme-design-content.php:283
 #: template-parts/countdown.php:32
 #: template-parts/hero-showcase.php:59
 msgid "Mins"
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:272
+#: inc/class-wpraffle-theme-design-content.php:283
 #: template-parts/countdown.php:33
 #: template-parts/hero-showcase.php:60
 msgid "Secs"
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:280
+#: inc/class-wpraffle-theme-design-content.php:291
 #: template-parts/hero-showcase.php:66
 msgid "Tickets sold"
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:310
+#: inc/class-wpraffle-theme-design-content.php:321
 msgid "Filter competitions"
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:310
+#: inc/class-wpraffle-theme-design-content.php:321
 msgid "All"
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:320
+#: inc/class-wpraffle-theme-design-content.php:331
 msgid "Pick a competition"
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:321
+#: inc/class-wpraffle-theme-design-content.php:332
 msgid "Answer the question, or post free"
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:322
+#: inc/class-wpraffle-theme-design-content.php:333
 msgid "Watch the draw and check it"
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:331
+#: inc/class-wpraffle-theme-design-content.php:342
 msgid "Tour"
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:338
+#: inc/class-wpraffle-theme-design-content.php:349
 msgid "Photos"
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:341
+#: inc/class-wpraffle-theme-design-content.php:352
 msgid "Floor plan"
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:343
+#: inc/class-wpraffle-theme-design-content.php:354
 msgid "No purchase necessary: a free postal entry route is available for every draw."
 msgstr ""
 
-#: inc/class-wpraffle-theme-design-content.php:347
+#: inc/class-wpraffle-theme-design-content.php:358
 msgid "Rules"
 msgstr ""
 
 #. translators: %d: percent.
 #: inc/class-wpraffle-theme-designs.php:90
-#: template-parts/designs/fairway.php:46
+#: template-parts/designs/fairway.php:42
 msgid "Enter now"
+msgstr ""
+
+#: inc/class-wpraffle-theme-designs.php:105
+msgid "How many tickets?"
+msgstr ""
+
+#: inc/class-wpraffle-theme-designs.php:106
+msgid "Choose your entries"
+msgstr ""
+
+#: inc/class-wpraffle-theme-designs.php:107
+msgid "Pick your tickets"
+msgstr ""
+
+#: inc/class-wpraffle-theme-designs.php:108
+msgid "Number of entries"
+msgstr ""
+
+#: inc/class-wpraffle-theme-designs.php:109
+msgid "Choose your entry bundle"
+msgstr ""
+
+#: inc/class-wpraffle-theme-designs.php:110
+msgid "Select tickets"
+msgstr ""
+
+#: inc/class-wpraffle-theme-designs.php:117
+msgid "Add to bag"
+msgstr ""
+
+#: inc/class-wpraffle-theme-designs.php:117
+msgid "Add to basket"
+msgstr ""
+
+#: inc/class-wpraffle-theme-designs.php:118
+msgid "quantity"
+msgstr ""
+
+#: inc/class-wpraffle-theme-designs.php:119
+msgid "Back to online entry"
+msgstr ""
+
+#: inc/class-wpraffle-theme-designs.php:120
+msgid "Free postal entry"
+msgstr ""
+
+#: inc/class-wpraffle-theme-designs.php:121
+msgid "How the draw works"
 msgstr ""
 
 #: inc/class-wpraffle-theme-elementor-importer.php:29
@@ -2786,6 +2853,7 @@ msgid "Single Charity"
 msgstr ""
 
 #: inc/class-wpraffle-theme-elementor-importer.php:32
+#: template-parts/header.php:56
 msgid "Basket"
 msgstr ""
 
@@ -2794,8 +2862,8 @@ msgid "Checkout"
 msgstr ""
 
 #: inc/class-wpraffle-theme-elementor-importer.php:34
-#: inc/template-tags.php:302
-#: template-parts/header.php:40
+#: inc/template-tags.php:310
+#: template-parts/header.php:47
 msgid "My Account"
 msgstr ""
 
@@ -3351,24 +3419,37 @@ msgstr ""
 msgid "Prefer not to pay? Enter free by post →"
 msgstr ""
 
-#: inc/template-tags.php:281
+#: inc/template-tags.php:288
 msgid "View cart"
 msgstr ""
 
-#: inc/template-tags.php:302
+#: inc/template-tags.php:290
+msgid "Bag"
+msgstr ""
+
+#: inc/template-tags.php:310
 msgid "Login"
 msgstr ""
 
-#: inc/template-tags.php:395
+#: inc/template-tags.php:314
+msgid "Account"
+msgstr ""
+
+#: inc/template-tags.php:314
+#: template-parts/header.php:55
+msgid "Sign in"
+msgstr ""
+
+#: inc/template-tags.php:404
 msgid "Main Prize Winner"
 msgstr ""
 
-#: inc/template-tags.php:396
+#: inc/template-tags.php:405
 msgid "Instant Winner"
 msgstr ""
 
 #. translators: %1$s: year, %2$s: site name.
-#: inc/template-tags.php:415
+#: inc/template-tags.php:424
 #, php-format
 msgid "© %1$s %2$s. All rights reserved."
 msgstr ""
@@ -3771,155 +3852,139 @@ msgstr ""
 msgid "Closing Soon"
 msgstr ""
 
-#. translators: %s: draw time.
-#: template-parts/designs/arcade.php:19
-#, php-format
-msgid "★ Next draw %s ★ Free entry route ★"
-msgstr ""
-
 #. translators: %s: amount.
-#: template-parts/designs/arcade.php:25
+#: template-parts/designs/arcade.php:24
 #, php-format
 msgid "or %s"
 msgstr ""
 
 #. translators: %s: price.
-#: template-parts/designs/arcade.php:26
+#: template-parts/designs/arcade.php:25
 #, php-format
 msgid "Press start · %s"
 msgstr ""
 
-#: template-parts/designs/arcade.php:31
+#: template-parts/designs/arcade.php:30
 msgid "Next draw"
 msgstr ""
 
-#: template-parts/designs/arcade.php:33
+#: template-parts/designs/arcade.php:31
 msgid "Watch"
 msgstr ""
 
-#: template-parts/designs/arcade.php:38
+#: template-parts/designs/arcade.php:36
 msgid "All drops"
 msgstr ""
 
-#: template-parts/designs/arcade.php:44
+#: template-parts/designs/arcade.php:42
 msgid "Last"
 msgstr ""
 
-#: template-parts/designs/arcade.php:44
+#: template-parts/designs/arcade.php:42
 msgid "Hot"
 msgstr ""
 
-#: template-parts/designs/arcade.php:44
+#: template-parts/designs/arcade.php:42
 msgid "New"
 msgstr ""
 
 #. translators: %d: percent.
 #. translators: %d: percent sold.
-#: template-parts/designs/arcade.php:50
-#: template-parts/designs/fairway.php:45
-#: template-parts/designs/jackpot.php:33
+#: template-parts/designs/arcade.php:48
+#: template-parts/designs/fairway.php:41
+#: template-parts/designs/jackpot.php:32
 #, php-format
 msgid "%d%% sold"
 msgstr ""
 
 #. translators: %d: percent.
-#: template-parts/designs/arcade.php:50
+#: template-parts/designs/arcade.php:48
 msgid "Play"
 msgstr ""
 
-#: template-parts/designs/arcade.php:54
-#: template-parts/designs/fairway.php:50
-#: template-parts/designs/jackpot.php:40
+#: template-parts/designs/arcade.php:52
+#: template-parts/designs/fairway.php:46
+#: template-parts/designs/jackpot.php:39
 #: template-parts/designs/motor.php:53
 msgid "All competitions"
 msgstr ""
 
-#: template-parts/designs/arcade.php:58
+#: template-parts/designs/arcade.php:56
 msgid "How to play"
 msgstr ""
 
-#: template-parts/designs/arcade.php:63
+#: template-parts/designs/arcade.php:61
 msgid "Instant loot"
 msgstr ""
 
 #. translators: %d: left.
-#: template-parts/designs/arcade.php:64
+#: template-parts/designs/arcade.php:62
 #, php-format
 msgid "%d left"
 msgstr ""
 
 #. translators: %d: left.
-#: template-parts/designs/arcade.php:64
+#: template-parts/designs/arcade.php:62
 msgid "All won"
 msgstr ""
 
-#: template-parts/designs/arcade.php:72
+#: template-parts/designs/arcade.php:70
 msgid "High scores"
 msgstr ""
 
-#: template-parts/designs/fairway.php:21
-msgid "This week at the clubhouse"
+#: template-parts/designs/fairway.php:23
+msgid "This week's major"
 msgstr ""
 
-#. translators: 1: price, 2: cash.
-#: template-parts/designs/fairway.php:29
+#. translators: %s: amount.
+#: template-parts/designs/fairway.php:26
 #, php-format
-msgid "%1$s a ticket · or %2$s cash"
+msgid "Or %s cash"
 msgstr ""
 
 #. translators: %s: price.
-#: template-parts/designs/fairway.php:29
+#: template-parts/designs/fairway.php:27
+#: template-parts/designs/maison.php:26
 #, php-format
-msgid "%s a ticket"
+msgid "Enter · %s"
 msgstr ""
 
-#: template-parts/designs/fairway.php:31
-msgid "Enter the draw"
+#: template-parts/designs/fairway.php:33
+msgid "Drawing soon"
 msgstr ""
 
-#: template-parts/designs/fairway.php:35
-msgid "On the tee"
+#: template-parts/designs/fairway.php:52
+msgid "Recent winners"
 msgstr ""
 
-#: template-parts/designs/fairway.php:56
-msgid "Honours board"
-msgstr ""
-
-#: template-parts/designs/fairway.php:57
-msgid "Prize"
-msgstr ""
-
-#: template-parts/designs/fairway.php:57
-msgid "Ticket"
-msgstr ""
-
-#. translators: %s: draw time.
-#: template-parts/designs/jackpot.php:19
+#. translators: 1: prize, 2: ticket.
+#: template-parts/designs/fairway.php:58
 #, php-format
-msgid "Next draw · %s · Free postal entry"
+msgid "%1$s · ticket %2$s"
 msgstr ""
 
-#: template-parts/designs/jackpot.php:24
+#: template-parts/designs/fairway.php:62
+#: template-parts/designs/jackpot.php:52
+msgid "See all winners"
+msgstr ""
+
+#: template-parts/designs/jackpot.php:23
 msgid "Drawn next"
 msgstr ""
 
 #. translators: %d: percent sold.
-#: template-parts/designs/jackpot.php:34
+#: template-parts/designs/jackpot.php:33
 #: template-parts/designs/motor.php:48
 #: template-parts/mobile-cta.php:19
 msgid "Enter"
 msgstr ""
 
-#: template-parts/designs/jackpot.php:39
+#: template-parts/designs/jackpot.php:38
 msgid "New competitions are on the way."
 msgstr ""
 
-#: template-parts/designs/jackpot.php:51
+#: template-parts/designs/jackpot.php:50
 msgid "Just won"
-msgstr ""
-
-#: template-parts/designs/jackpot.php:53
-msgid "See all winners"
 msgstr ""
 
 #. translators: 1: competition number, 2: draw date.
@@ -3928,59 +3993,39 @@ msgstr ""
 msgid "Draw No. %1$d · %2$s"
 msgstr ""
 
-#. translators: %s: price.
-#: template-parts/designs/maison.php:26
+#. translators: %s: amount.
+#: template-parts/designs/maison.php:25
 #, php-format
-msgid "Enter · %s"
+msgid "or %s in cash"
 msgstr ""
 
 #: template-parts/designs/maison.php:31
-msgid "The collection"
+#: template-parts/designs/residence.php:48
+msgid "Also open"
 msgstr ""
 
-#. translators: %s: tickets left.
-#: template-parts/designs/maison.php:39
+#. translators: 1: price, 2: tickets left.
+#: template-parts/designs/maison.php:38
 #, php-format
-msgid "%s remaining"
+msgid "%1$s per entry · %2$s left"
 msgstr ""
 
-#. translators: %s: tickets left.
-#: template-parts/designs/maison.php:40
-msgid "View"
-msgstr ""
-
-#: template-parts/designs/maison.php:44
+#: template-parts/designs/maison.php:43
 msgid "View all"
 msgstr ""
 
-#: template-parts/designs/maison.php:49
-msgid "Most recent recipient"
+#: template-parts/designs/maison.php:47
+msgid "One entry could make it yours."
 msgstr ""
 
-#. translators: 1: prize, 2: ticket.
-#: template-parts/designs/maison.php:51
-#, php-format
-msgid "%1$s · ticket %2$s"
-msgstr ""
-
-#. translators: 1: prize, 2: ticket.
-#: template-parts/designs/maison.php:52
-#: template-parts/designs/motor.php:62
-msgid "All winners"
+#: template-parts/designs/maison.php:48
+msgid "Past winners"
 msgstr ""
 
 #. translators: %s: draw time.
 #: template-parts/designs/motor.php:23
 #, php-format
 msgid "Ends %s"
-msgstr ""
-
-#. translators: %s: amount.
-#. translators: %s: cash alternative amount.
-#: template-parts/designs/motor.php:25
-#: template-parts/hero-showcase.php:42
-#, php-format
-msgid "or %s cash"
 msgstr ""
 
 #. translators: %s: price.
@@ -4023,6 +4068,10 @@ msgstr ""
 msgid "Watch the draw"
 msgstr ""
 
+#: template-parts/designs/motor.php:62
+msgid "All winners"
+msgstr ""
+
 #. translators: %s: amount.
 #: template-parts/designs/residence.php:24
 #, php-format
@@ -4043,10 +4092,6 @@ msgstr ""
 #: template-parts/designs/residence.php:41
 #, php-format
 msgid "%d left · instant win"
-msgstr ""
-
-#: template-parts/designs/residence.php:48
-msgid "Also open"
 msgstr ""
 
 #: template-parts/designs/residence.php:63
@@ -4121,41 +4166,55 @@ msgid_plural "%d tickets left"
 msgstr[0] ""
 msgstr[1] ""
 
-#: template-parts/footer.php:34
+#: template-parts/footer.php:37
 msgid "Luxury prizes won every week. Play fair, win big, support great causes."
 msgstr ""
 
-#: template-parts/footer.php:48
+#: template-parts/footer.php:52
 msgid "Get the latest competitions in your inbox"
 msgstr ""
 
-#: template-parts/footer.php:50
+#: template-parts/footer.php:54
 msgid "Your email address"
 msgstr ""
 
-#: template-parts/footer.php:51
+#: template-parts/footer.php:55
 msgid "Subscribe"
 msgstr ""
 
-#: template-parts/footer.php:69
+#: template-parts/footer.php:73
 #, php-format
 msgid "Follow us on Instagram %s"
 msgstr ""
 
-#: template-parts/footer.php:73
+#: template-parts/footer.php:77
 msgid "Instagram post"
 msgstr ""
 
-#: template-parts/footer.php:78
+#: template-parts/footer.php:82
 msgid "Connect a real Instagram feed via the Instagram Basic Display API, or replace these placeholders with an oEmbed widget."
 msgstr ""
 
-#: template-parts/header.php:20
+#. translators: %s: draw time.
+#: template-parts/header.php:18
+#, php-format
+msgid "Next draw · %s · Free postal entry"
+msgstr ""
+
+#: template-parts/header.php:27
 msgid "Toggle menu"
 msgstr ""
 
-#: template-parts/header.php:26
+#: template-parts/header.php:33
 msgid "Primary"
+msgstr ""
+
+#: template-parts/header.php:54
+msgid "View competitions"
+msgstr ""
+
+#: template-parts/header.php:55
+msgid "My account"
 msgstr ""
 
 #. translators: %s: draw date and time.
