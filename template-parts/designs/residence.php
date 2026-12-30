@@ -27,8 +27,8 @@ if ( 'hero' === $part && $lead ) :
 		</div>
 	</section>
 	<div class="container wprt-block">
-		<?php $c::specs( $d['specs'], 'wprt-rs-tiles', 6 ); ?>
 		<?php $c::property_tabs( $lead ); ?>
+		<?php $c::specs( $d['specs'], 'wprt-rs-tiles', 4 ); ?>
 		<?php foreach ( $d['story'] as $i => $s ) : ?>
 			<div class="wprt-rs-story">
 				<?php if ( isset( $d['photos'][ $i ] ) ) : ?><img src="<?php echo esc_url( $d['photos'][ $i ] ); ?>" alt="" loading="lazy"><?php endif; ?>

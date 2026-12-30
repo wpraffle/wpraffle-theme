@@ -78,3 +78,19 @@ body.wpr-preset-jackpot .wprt-jp-won a { color: #111013; font-weight: 800; }
 .wpr-preset-jackpot .wprt-jp-facts dt { order: 2; font-size: 12px; }
 .wpr-preset-jackpot [class*="charit"] .eyebrow { color: #111013 !important; }
 body.wpr-preset-jackpot span[style*="--wpr-draw-color"] { background: #111013 !important; color: #ffe500 !important; }
+
+/* Matched to the signed-off mock-up. */
+body.wpr-preset-jackpot { --d-logo-accent: var(--wpr-accent); }
+body.wpr-preset-jackpot .wpr-logo__text { text-transform: uppercase; font-size: 24px; }
+@media (max-width: 991.98px) {
+	body.wpr-preset-jackpot .wpr-account { display: inline-flex; align-items: center; min-height: 40px; padding: 0 16px; border: 1px solid var(--d-line); border-radius: 999px; font-size: 13px; font-weight: 800; width: auto; }
+	body.wpr-preset-jackpot .wpr-account i { display: none; }
+	body.wpr-preset-jackpot .wpr-account__label { display: inline; }
+	body.wpr-preset-jackpot .wpr-header .wpr-menu-toggle, body.wpr-preset-jackpot .wpr-header .wpr-menu-toggle * { background-color: var(--wpr-accent); color: #111013 !important; border: 0; }
+	body.wpr-preset-jackpot .wpr-header .wpr-menu-toggle::before { background: #111013; box-shadow: 0 -6px 0 #111013, 0 6px 0 #111013; }
+	body.wpr-preset-jackpot .wpr-header .wpr-menu-toggle[aria-expanded="true"]::before { background: none; box-shadow: none; }
+}
+.wpr-preset-jackpot .wprt-jp-card__media b { position: static; display: block; margin: 8px 10px 0; text-align: center; background: var(--wpr-accent-2, #e1001a); border-radius: 6px; text-transform: uppercase; }
+.wpr-preset-jackpot .wprt-jp-card__media { aspect-ratio: auto; }
+.wpr-preset-jackpot .wprt-jp-card__media img { display: block; height: auto; aspect-ratio: 1; width: 100%; object-fit: cover; }
+@media (max-width: 991.98px) { body.wprt-design.wpr-preset-jackpot .wpr-header .wpr-menu-toggle[aria-expanded="true"]::before { color: #111013; } }

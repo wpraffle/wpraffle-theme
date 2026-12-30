@@ -2,6 +2,10 @@
 
 ## [1.5.0] — 2026-12-30
 
+- Designs: phone headers and menu matched to each mock-up; competition page reordered (countdown, entry card, instant wins); Fairway and Maison homepages rebuilt.
+- Fixed: unreadable menu, question and FAQ text on some designs; FAQ answers never appeared.
+
+
 - Six new designs: Jackpot, Motor, Fairway, Maison, Residence and Arcade, each with its own homepage and competition layout.
 - Live customiser with preview, saved looks and publish.
 - Theme details for competitions: tagline, specification, photos, story sections and bonus prizes (display only).

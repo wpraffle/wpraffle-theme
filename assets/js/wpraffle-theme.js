@@ -29,6 +29,13 @@
 			document.body.style.overflow = open ? 'hidden' : '';
 		} );
 
+		document.addEventListener( 'keydown', function ( e ) {
+			if ( 'Escape' === e.key && nav.classList.contains( 'is-open' ) ) {
+				toggle.click();
+				toggle.focus();
+			}
+		} );
+
 		// Close on link click (handy for one-pagers).
 		nav.querySelectorAll( 'a' ).forEach( function ( link ) {
 			link.addEventListener( 'click', function () {

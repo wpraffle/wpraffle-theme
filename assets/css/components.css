@@ -874,3 +874,6 @@ body.wpr-preset-elite {
 .wpr-preset-retro .wprt-page-hiw .wprt-how-it-works__step {
 	border-color: #3a2b51;
 }
+
+/* Words used by the full designs' headers. */
+.wpr-account__label, .wpr-cart__label, .wpr-nav__extra { display: none; }

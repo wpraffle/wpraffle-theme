@@ -80,3 +80,12 @@ body.wpr-preset-residence .raffle-bundle-badge { grid-column: 1 / -1; }
 body.wpr-preset-residence .wpr-charity { background: #e7efe9; }
 body.wpr-preset-residence .wpr-charity__total { color: #14233b; }
 body.wpr-preset-residence .wpr-charity__label, body.wpr-preset-residence .wpr-charity .eyebrow { color: #3b4a63 !important; }
+
+/* Matched to the signed-off mock-up. */
+body.wpr-preset-residence { --d-logo-accent: var(--d-link, var(--wpr-accent)); }
+.wpr-preset-residence .wpr-logo__text { font-size: 20px; }
+@media (max-width: 991.98px) {
+	body.wpr-preset-residence .wpr-account { display: none; }
+	body.wpr-preset-residence .wpr-menu-toggle { border: 0; }
+}
+.wpr-preset-residence .raffle-bundles-row { flex-direction: column; }

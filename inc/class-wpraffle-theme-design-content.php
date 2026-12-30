@@ -41,11 +41,22 @@ final class WPRaffle_Theme_Design_Content {
 		echo '</div>';
 	}
 
+	/** Price, cash alternative and draw day on one line, as each design draws it. */
 	public static function single_tagline( $raffle ) {
-		$d = self::details( $raffle );
-		if ( WPRaffle_Theme_Designs::current() && $d['tagline'] ) {
-			echo '<p class="wprt-single-tagline">' . esc_html( $d['tagline'] ) . '</p>';
+		if ( ! WPRaffle_Theme_Designs::current() ) {
+			return;
 		}
+		/* translators: %s: ticket price. */
+		$parts = array( sprintf( __( '%s a ticket', 'wpraffle-theme' ), wpr_price( $raffle->ticket_price ) ) );
+		if ( self::cash( $raffle ) ) {
+			/* translators: %s: amount. */
+			$parts[] = sprintf( __( 'or %s cash', 'wpraffle-theme' ), self::cash( $raffle ) );
+		}
+		if ( $raffle->draw_date ) {
+			/* translators: %s: draw time. */
+			$parts[] = sprintf( __( 'draw %s', 'wpraffle-theme' ), self::draw_time( $raffle, 'l j M, g:ia' ) );
+		}
+		echo '<p class="wprt-single-meta">' . esc_html( implode( ' · ', $parts ) ) . '</p>';
 	}
 
 	/** Early-bird and bonus prizes, exactly as the owner listed them. */

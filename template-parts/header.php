@@ -8,8 +8,15 @@
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
+
+$design = class_exists( 'WPRaffle_Theme_Designs' ) ? WPRaffle_Theme_Designs::current() : '';
+$lead   = $design && wpraffle_theme_has_plugin() ? WPRaffle_Theme_Designs::hero_raffle() : null;
 ?>
 <header id="masthead" class="wpr-header">
+
+	<?php if ( $lead && ( 'arcade' === $design || ( 'jackpot' === $design && is_front_page() ) ) ) : ?>
+		<p class="wprt-strip"><?php /* translators: %s: draw time. */ echo esc_html( sprintf( __( 'Next draw · %s · Free postal entry', 'wpraffle-theme' ), WPRaffle_Theme_Design_Content::draw_time( $lead, 'l g:ia' ) ) ); ?></p>
+	<?php endif; ?>
 
 	<?php get_template_part( 'template-parts/top-bar' ); ?>
 
@@ -42,6 +49,13 @@ if ( ! defined( 'ABSPATH' ) ) {
 					echo '</ul>';
 				}
 				?>
+				<?php if ( $design && class_exists( 'WooCommerce' ) ) : ?>
+					<div class="wpr-nav__extra">
+						<a class="wpr-nav__primary" href="<?php echo esc_url( wpraffle_theme_competitions_url() ); ?>"><?php esc_html_e( 'View competitions', 'wpraffle-theme' ); ?></a>
+						<a href="<?php echo esc_url( wc_get_page_permalink( 'myaccount' ) ); ?>"><?php echo esc_html( is_user_logged_in() ? __( 'My account', 'wpraffle-theme' ) : __( 'Sign in', 'wpraffle-theme' ) ); ?></a>
+						<a href="<?php echo esc_url( wc_get_cart_url() ); ?>"><?php esc_html_e( 'Basket', 'wpraffle-theme' ); ?></a>
+					</div>
+				<?php endif; ?>
 			</nav>
 
 			<div class="wpr-header__actions">

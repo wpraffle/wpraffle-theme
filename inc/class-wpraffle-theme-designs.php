@@ -101,6 +101,27 @@ final class WPRaffle_Theme_Designs {
 		wp_enqueue_style( 'wprt-design-' . $design, $base . $design . '.css', array( 'wprt-design-base' ), WPRAFFLE_THEME_VERSION );
 		wp_add_inline_style( 'wprt-design-' . $design, self::font_css( $design ) );
 		wp_enqueue_script( 'wprt-designs', WPRAFFLE_THEME_URI . '/assets/js/designs.js', array(), WPRAFFLE_THEME_VERSION, true );
+		$headings = array(
+			'jackpot'   => __( 'How many tickets?', 'wpraffle-theme' ),
+			'motor'     => __( 'Choose your entries', 'wpraffle-theme' ),
+			'fairway'   => __( 'Pick your tickets', 'wpraffle-theme' ),
+			'maison'    => __( 'Number of entries', 'wpraffle-theme' ),
+			'residence' => __( 'Choose your entry bundle', 'wpraffle-theme' ),
+			'arcade'    => __( 'Select tickets', 'wpraffle-theme' ),
+		);
+		wp_localize_script(
+			'wprt-designs',
+			'wprtDesign',
+			array(
+				'heading' => $headings[ $design ],
+				'add'     => 'maison' === $design ? __( 'Add to bag', 'wpraffle-theme' ) : __( 'Add to basket', 'wpraffle-theme' ),
+				'qty'     => __( 'quantity', 'wpraffle-theme' ),
+				'back'    => __( 'Back to online entry', 'wpraffle-theme' ),
+				'postal'  => __( 'Free postal entry', 'wpraffle-theme' ),
+				'how'     => __( 'How the draw works', 'wpraffle-theme' ),
+				'steps'   => WPRaffle_Theme_Design_Content::how_steps(),
+			)
+		);
 	}
 
 	/**

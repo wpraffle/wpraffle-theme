@@ -11,6 +11,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 $s        = WPRaffle_Theme_Settings::instance()->get_settings();
 $cols     = absint( $s['footer_columns'] );
+// The full designs keep the footer short unless the owner has written their own blurb.
+$compact  = class_exists( 'WPRaffle_Theme_Designs' ) && WPRaffle_Theme_Designs::current();
 ?>
 <div class="container">
 	<?php if ( 'on' === $s['footer_cta'] && $s['footer_cta_title'] ) : ?>
@@ -29,11 +31,13 @@ $cols     = absint( $s['footer_columns'] );
 
 	<div class="wpr-footer__top wpr-footer__top--<?php echo esc_attr( $cols ); ?>col">
 
+		<?php if ( ! $compact || get_theme_mod( 'wpraffle_theme_footer_about' ) ) : ?>
 		<div class="wpr-footer__brand">
 			<?php wpraffle_theme_logo(); ?>
 			<p><?php echo esc_html( get_theme_mod( 'wpraffle_theme_footer_about', __( 'Luxury prizes won every week. Play fair, win big, support great causes.', 'wpraffle-theme' ) ) ); ?></p>
 			<div class="wpr-footer__social"><?php wpraffle_theme_social_links(); ?></div>
 		</div>
+		<?php endif; ?>
 
 		<?php for ( $i = 1; $i <= max( 0, $cols - 1 ); $i++ ) : ?>
 			<?php if ( is_active_sidebar( 'footer-' . $i ) ) : ?>
@@ -82,7 +86,7 @@ $cols     = absint( $s['footer_columns'] );
 
 	<div class="wpr-footer__bottom">
 		<div class="wpr-footer__copy"><?php wpraffle_theme_copyright(); ?></div>
-		<div class="wpr-footer__payments" aria-hidden="true">
+		<div class="wpr-footer__payments" aria-hidden="true"<?php echo $compact ? ' hidden' : ''; ?>>
 			<i class="fa-brands fa-cc-visa"></i>
 			<i class="fa-brands fa-cc-mastercard"></i>
 			<i class="fa-brands fa-cc-amex"></i>

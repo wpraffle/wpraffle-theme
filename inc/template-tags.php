@@ -257,7 +257,14 @@ if ( ! function_exists( 'wpraffle_theme_logo' ) ) {
 		}
 
 		$tagline = get_bloginfo( 'description', 'display' );
-		echo wp_kses_post( $open . '<span class="wpr-logo__text">' . get_bloginfo( 'name' ) . '</span>' . $close );
+		$name  = esc_html( get_bloginfo( 'name' ) );
+		$words = explode( ' ', $name );
+		// The full designs pick out the last word of the name in their accent colour.
+		if ( class_exists( 'WPRaffle_Theme_Designs' ) && WPRaffle_Theme_Designs::current() && count( $words ) > 1 ) {
+			$last = array_pop( $words );
+			$name = implode( ' ', $words ) . ' <span class="wpr-logo__accent">' . $last . '</span>';
+		}
+		echo wp_kses_post( $open . '<span class="wpr-logo__text">' . $name . '</span>' . $close );
 		if ( $tagline ) {
 			echo '<span class="wpr-logo__tagline d-none d-md-block">' . esc_html( $tagline ) . '</span>';
 		}
@@ -280,7 +287,8 @@ if ( ! function_exists( 'wpraffle_theme_cart_link' ) ) {
 		?>
 		<a class="wpr-icon-btn wpr-cart" href="<?php echo esc_url( wc_get_cart_url() ); ?>" title="<?php esc_attr_e( 'View cart', 'wpraffle-theme' ); ?>">
 			<i class="fa-solid fa-bag-shopping"></i>
-			<span class="wpr-cart-count"><?php echo absint( $count ); ?></span>
+			<span class="wpr-cart__label"><?php esc_html_e( 'Bag', 'wpraffle-theme' ); ?></span>
+			<span class="wpr-cart-count" data-count="<?php echo absint( $count ); ?>"><?php echo absint( $count ); ?></span>
 		</a>
 		<?php
 	}
@@ -303,6 +311,7 @@ if ( ! function_exists( 'wpraffle_theme_account_link' ) ) {
 		?>
 		<a class="wpr-icon-btn wpr-account" href="<?php echo esc_url( $url ); ?>" aria-label="<?php echo esc_attr( $label ); ?>" title="<?php echo esc_attr( $label ); ?>">
 			<i class="fa-regular fa-user"></i>
+			<span class="wpr-account__label" aria-hidden="true"><?php echo esc_html( is_user_logged_in() ? __( 'Account', 'wpraffle-theme' ) : __( 'Sign in', 'wpraffle-theme' ) ); ?></span>
 		</a>
 		<?php
 	}

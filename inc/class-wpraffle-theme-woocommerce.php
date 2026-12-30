@@ -170,7 +170,7 @@ final class WPRaffle_Theme_WooCommerce {
 	 * @return array
 	 */
 	public function cart_link_fragment( $fragments ) {
-		$fragments['span.wpr-cart-count'] = '<span class="wpr-cart-count">' . absint( WC()->cart->get_cart_contents_count() ) . '</span>';
+		$fragments['span.wpr-cart-count'] = sprintf( '<span class="wpr-cart-count" data-count="%1$d">%1$d</span>', WC()->cart->get_cart_contents_count() );
 		return $fragments;
 	}
 }

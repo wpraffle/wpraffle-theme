@@ -16,7 +16,6 @@ $lead  = WPRaffle_Theme_Designs::hero_raffle();
 $comps = 'active' === $part ? $c::open_raffles() : array();
 
 if ( 'hero' === $part && $lead ) : ?>
-	<p class="wprt-ar-ticker"><?php /* translators: %s: draw time. */ echo esc_html( sprintf( __( '★ Next draw %s ★ Free entry route ★', 'wpraffle-theme' ), $c::draw_time( $lead, 'D g:ia' ) ) ); ?></p>
 	<section class="container wprt-ar-hero" aria-labelledby="wprt-ar-title">
 		<div class="wprt-ar-cabinet">
 			<div class="wprt-ar-screen"><?php $c::image( $lead, true ); ?></div>
@@ -29,7 +28,6 @@ if ( 'hero' === $part && $lead ) : ?>
 		<div class="wprt-ar-live">
 			<span class="wprt-ar-dot" aria-hidden="true"></span>
 			<div><b><?php esc_html_e( 'Next draw', 'wpraffle-theme' ); ?></b><span><?php echo esc_html( $c::draw_time( $lead ) ); ?></span></div>
-			<?php $c::countdown( $lead ); ?>
 			<?php if ( ! empty( $lead->live_draw_url ) ) : ?><a href="<?php echo esc_url( $lead->live_draw_url ); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Watch', 'wpraffle-theme' ); ?></a><?php endif; ?>
 		</div>
 	</section>

@@ -90,3 +90,18 @@ body.wpr-preset-arcade [class*="charit"] .eyebrow { color: #0a0e2a !important; }
 .wpr-preset-arcade .wprt-ar-ticker { margin: 0; padding: 8px 12px; background: var(--wpr-accent-2); color: #0a0e2a; font: 9px/1.8 var(--wpr-font-head); text-align: center; text-transform: uppercase; }
 .wpr-preset-arcade .wprt-ar-card__foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 12px; color: var(--d-muted); }
 .wpr-preset-arcade .wprt-ar-card i { padding: 9px 10px; background: var(--wpr-accent); color: #0a0e2a; border-radius: 6px; font: normal 9px var(--wpr-font-head); text-transform: uppercase; }
+
+/* Matched to the signed-off mock-up. */
+body.wpr-preset-arcade { --d-logo-accent: var(--wpr-accent); }
+body.wpr-preset-arcade .wprt-strip { font-family: var(--wpr-font-head); font-size: 9px; }
+body.wpr-preset-arcade .wpr-logo__text { text-transform: uppercase; }
+@media (max-width: 991.98px) {
+	body.wpr-preset-arcade .wpr-account { display: inline-flex; align-items: center; width: auto; min-height: 40px; padding: 0 14px; border: 2px solid var(--wpr-accent-2); border-radius: 6px; font-size: 12px; font-weight: 700; }
+	body.wpr-preset-arcade .wpr-account i { display: none; }
+	body.wpr-preset-arcade .wpr-account__label { display: inline; }
+}
+.wpr-preset-arcade .wprt-ar-live { display: flex; align-items: center; gap: 12px; }
+.wpr-preset-arcade .wprt-ar-live a { margin-left: auto; }
+body.wpr-preset-arcade { --d-logo-accent: var(--wpr-accent-2); }
+body.wprt-design.wpr-preset-arcade .wprt-strip { background: var(--wpr-accent-2); color: #14020c; }
+body.wprt-design.wpr-preset-arcade button.raffle-enter-comp-btn { background: var(--wpr-accent-2); color: #14020c !important; }

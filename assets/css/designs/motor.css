@@ -80,3 +80,15 @@ body.wpr-preset-motor a.wprt-mo-row { display: grid; background: var(--d-surface
 .wpr-preset-motor dl.wprt-mo-table div { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--d-line); }
 .wpr-preset-motor .wprt-mo-table dt { color: var(--d-muted); font-weight: 400; }
 .wpr-preset-motor .wprt-mo-table dd { font-weight: 600; text-align: right; }
+
+/* Matched to the signed-off mock-up. */
+body.wpr-preset-motor { --d-logo-accent: var(--d-text); }
+.wpr-preset-motor .wpr-logo__accent::before { content: "/"; color: var(--wpr-accent); margin-right: .1em; }
+.wpr-preset-motor .wpr-logo__text { font-size: 20px; }
+@media (max-width: 899px) {
+	.wpr-preset-motor .wprt-mo-hero__text { display: flex; flex-direction: column; }
+	.wpr-preset-motor .wprt-mo-hero__text .wprt-tag { position: absolute; top: 12px; left: 12px; }
+	.wpr-preset-motor .wprt-mo-hero h1 { font-size: 38px; }
+	.wpr-preset-motor .wprt-mo-cash { font-size: 34px; line-height: 1; }
+}
+.wpr-preset-motor .wprt-mo-strip div:nth-child(n+5) { display: none; }

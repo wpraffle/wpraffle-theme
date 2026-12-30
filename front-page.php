@@ -41,6 +41,8 @@ if ( $design && wpraffle_theme_has_plugin() ) {
 	if ( in_array( 'hero', $sections, true ) && WPRaffle_Theme_Designs::hero_raffle() ) {
 		$sections = array_values( array_diff( $sections, array( 'countdown' ) ) );
 	}
+	// Sections the design's homepage does without; themes can filter this list.
+	$sections = array_values( array_diff( $sections, apply_filters( 'wpraffle_theme_design_skip_sections', array( 'trust' ), $design ) ) );
 	// Competitions come before winners.
 	$w = array_search( 'winners', $sections, true );
 	$a = array_search( 'active', $sections, true );

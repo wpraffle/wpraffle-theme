@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 ?>
-<div class="wpr-topbar">
+<div class="wpr-topbar<?php echo get_theme_mod( 'wpr_topbar_text' ) ? '' : ' wpr-topbar--default'; ?>">
 	<div class="container">
 		<div class="wpr-topbar__inner">
 

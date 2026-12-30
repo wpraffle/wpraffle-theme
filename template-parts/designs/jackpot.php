@@ -16,7 +16,6 @@ $lead  = WPRaffle_Theme_Designs::hero_raffle();
 $comps = 'active' === $part ? $c::open_raffles() : array();
 
 if ( 'hero' === $part && $lead ) : ?>
-	<p class="wprt-jp-strip"><?php /* translators: %s: draw time. */ echo esc_html( sprintf( __( 'Next draw · %s · Free postal entry', 'wpraffle-theme' ), $c::draw_time( $lead, 'l g:ia' ) ) ); ?></p>
 	<?php get_template_part( 'template-parts/hero-showcase' ); ?>
 <?php elseif ( 'active' === $part ) : ?>
 	<section id="active" class="container wprt-block" data-wprt-list>

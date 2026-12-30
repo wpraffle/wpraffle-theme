@@ -281,3 +281,95 @@ body.wpr-preset-fairway .eyebrow:not(.wprt-dark-eyebrow), body.wpr-preset-maison
 /* The pulsing "Available" pill fades its own text, so it holds still here. */
 body.wprt-design .raffle-instant-wins-section span[style*="--wpr-draw-color"] { animation: none !important; }
 body.wpr-preset-fairway .wpr-shop-hero .container .eyebrow, body.wpr-preset-residence .wpr-shop-hero .container .eyebrow { color: var(--d-link) !important; opacity: 1 !important; }
+
+/* Questions and answers: always the design's own text colour. */
+body.wprt-design .wprt-faq-item .wprt-faq-question, body.wprt-design .wprt-faq-item .wprt-faq-question:hover, body.wprt-design .wprt-faq-item .wprt-faq-question[aria-expanded="true"] { background: transparent !important; color: var(--d-text) !important; }
+body.wprt-design .wprt-faq-item .wprt-faq-answer, body.wprt-design .wprt-faq-item .wprt-faq-answer p { color: var(--d-text) !important; background: transparent; }
+body.wprt-design .raffle-tab-contents .raffle-question-wrapper { background: transparent; border: 0; padding: 0; margin: 16px 0; }
+body.wprt-design .raffle-tab-contents .raffle-question-title { text-transform: none; letter-spacing: 0; font: 700 15px var(--wpr-font-sans); line-height: 1.4; }
+body.wprt-design .raffle-question-option-card { border-width: 1px; min-height: 48px; }
+body.wprt-design .raffle-question-option-card:has(input:checked) { border: 2px solid var(--d-accent); background: var(--d-panel); }
+body.wprt-design .raffle-question-option-card input:checked ~ .raffle-question-option-text { color: var(--d-panel-text); }
+body.wprt-design .raffle-bundle-pill .raffle-bundle-price, body.wprt-design .raffle-bundle-pill .raffle-bundle-unit { color: inherit !important; }
+
+/* Phone header: logo, one or two actions, and a drawn menu button. */
+body.wprt-design .wprt-strip { margin: 0; padding: 8px 12px; background: var(--wpr-accent); color: var(--wprt-action-text, #000); font-weight: 800; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; text-align: center; }
+body.wprt-design .wpr-logo__accent { color: var(--d-logo-accent, var(--d-link, var(--d-accent))); }
+@media (max-width: 991.98px) {
+	body.wprt-design .wpr-topbar--default { display: none; }
+	body.wprt-design .wpr-header { backdrop-filter: none; }
+	body.wprt-design .wpr-header__inner { display: flex; align-items: center; gap: 10px; min-height: 64px; }
+	body.wprt-design .wpr-header__left { display: contents; }
+	body.wprt-design .wpr-logo { order: 1; margin-right: auto; min-width: 0; position: relative; z-index: 1050; }
+	body.wprt-design .wpr-header__actions { order: 2; display: flex; align-items: center; gap: 8px; position: relative; z-index: 1050; }
+	body.wprt-design .wpr-header__actions > :not(.wpr-account):not(.wpr-cart):not(.wprt-header-cta) { display: none !important; }
+	body.wprt-design .wpr-cart:has([data-count="0"]) { display: none; }
+	body.wprt-design .wpr-menu-toggle { order: 3; position: relative; z-index: 1050; flex: none; padding: 0; border: 1px solid var(--d-line); border-radius: var(--d-radius-pill); }
+	body.wprt-design .wpr-menu-toggle i { display: none; }
+	body.wprt-design .wpr-menu-toggle::before { content: ""; width: 18px; height: 2px; background: currentColor; box-shadow: 0 -6px 0 currentColor, 0 6px 0 currentColor; }
+	body.wprt-design .wpr-menu-toggle[aria-expanded="true"]::before { content: "\00d7"; width: auto; height: auto; background: none; box-shadow: none; font: 400 30px/1 var(--wpr-font-sans); }
+	body.wprt-design .wpr-nav.is-open { background: var(--d-bg) !important; padding-top: 110px; }
+	body.wprt-design .wpr-nav.is-open a { display: block; color: var(--d-text) !important; border-color: var(--d-line); font-family: var(--wpr-font-head); font-size: 20px; }
+	body.wprt-design .wpr-nav.is-open a::after { display: none; }
+	body.wprt-design .wpr-nav.is-open .current-menu-item > a { color: var(--d-link, var(--d-accent)) !important; }
+	body.wprt-design .wpr-nav.is-open .wpr-nav__extra { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 24px; }
+	body.wprt-design .wpr-nav.is-open .wpr-nav__extra a { display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 10px; border: 1px solid var(--d-line); border-radius: var(--d-radius-pill); font: 700 15px var(--wpr-font-sans); }
+	body.wprt-design .wpr-nav.is-open .wpr-nav__extra a.wpr-nav__primary { grid-column: 1 / -1; background: var(--d-accent); border-color: var(--d-accent); color: var(--d-on-accent) !important; }
+}
+
+/* Competition page, in the order the designs draw it. */
+body.wprt-design .wprt-single-meta { order: -2; margin: 0 0 6px; font-size: 14px; font-weight: 600; }
+body.wprt-design .raffle-right-col > .raffle-price-row, body.wprt-design .raffle-draw-banner-green, body.wprt-design .raffle-cash-banner-dark, body.wprt-design .raffle-entry-tabs, body.wprt-design .raffle-image-overlay-badge { display: none; }
+body.wprt-design .raffle-countdown-timer-inline { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 10px 0; }
+body.wprt-design .raffle-progress-box-custom { background: transparent; border: 0; padding: 4px 0 12px; }
+body.wprt-design .raffle-slider-track-wrap { display: none; }
+body.wprt-design .raffle-slider-controls { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 12px 0; }
+body.wprt-design .raffle-slider-controls .raffle-manual-qty-input-wrap { display: flex; flex-direction: column; align-items: center; margin: 0; flex: 1; font-size: 12px; }
+body.wprt-design .raffle-slider-controls .raffle-manual-qty-input-wrap input { border: 0; background: transparent; width: 100%; max-width: 140px; height: auto; padding: 0; text-align: center; font: 700 30px var(--wpr-font-head); color: var(--d-panel-text); appearance: textfield; }
+body.wprt-design .raffle-manual-qty-input-wrap input::-webkit-inner-spin-button { appearance: none; }
+body.wprt-design .raffle-slider-btn { font-size: 22px; line-height: 1; }
+body.wprt-design .raffle-entry-total { display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid var(--d-panel-line); padding-top: 12px; margin: 12px 0 0; font-weight: 700; }
+body.wprt-design .raffle-entry-total-price { font: 700 32px var(--wpr-font-head); }
+body.wprt-design .raffle-enter-action-wrapper .raffle-odds-box { display: flex; gap: 6px; flex-wrap: wrap; background: transparent; border: 0; padding: 0; margin: 2px 0 12px; font-size: 12px; color: var(--d-panel-text); }
+body.wprt-design .raffle-enter-action-wrapper .raffle-odds-box strong { color: var(--d-panel-text); }
+body.wprt-design .raffle-enter-action-wrapper .raffle-odds-box svg { display: none; }
+body.wprt-design .raffle-enter-action-wrapper button.raffle-enter-comp-btn { width: 100%; }
+body.wprt-design .wprt-back { display: block; margin-top: 12px; min-height: 44px; padding: 0 16px; background: transparent; color: var(--d-panel-text); border: 1px solid var(--d-panel-line); border-radius: var(--d-radius-pill); }
+body.wprt-design .raffle-container > .raffle-stats-header, body.wprt-design .raffle-container > .raffle-trust { display: none; }
+body.wprt-design .raffle-container > .raffle-main-grid { order: -2; }
+body.wprt-design .raffle-container > .raffle-instant-wins-section { order: -1; margin-top: 20px; }
+body.wprt-design .raffle-container > .wprt-notes { order: 3; }
+body.wprt-design .wprt-notes details { border-bottom: 1px solid var(--d-line); }
+body.wprt-design .wprt-notes summary { min-height: 48px; display: flex; align-items: center; font-weight: 700; cursor: pointer; }
+body.wprt-design .wprt-notes summary::before { content: "\25B8"; margin-right: 8px; }
+body.wprt-design .wprt-notes details[open] summary::before { content: "\25BE"; }
+
+/* Instant wins as a plain list. */
+body.wprt-design .raffle-instant-wins-section h3 ~ div > div { border: 0 !important; border-top: 1px solid var(--d-board-line) !important; border-radius: 0 !important; margin: 0 !important; padding: 10px 0 !important; box-shadow: none !important; }
+body.wprt-design .raffle-instant-wins-section h3 ~ div { gap: 0 !important; }
+
+/* Short footer. */
+body.wprt-design .wpr-footer { padding-top: 8px; font-size: 12px; }
+body.wprt-design .wpr-footer__top:not(:has(*)) { display: none; }
+body.wprt-design .wpr-footer__bottom { border: 0; padding: 8px 0; }
+
+/* The open menu: the design's own colours, over older header rules. */
+@media (max-width: 991.98px) {
+	body.wprt-design.wprt-design .wpr-header .wpr-nav.is-open { background: var(--d-bg) !important; }
+	body.wprt-design.wprt-design .wpr-header .wpr-nav.is-open a { color: var(--d-text) !important; border-color: var(--d-line) !important; }
+	body.wprt-design.wprt-design .wpr-header .wpr-nav.is-open .current-menu-item > a { color: var(--d-link, var(--d-accent)) !important; }
+	body.wprt-design.wprt-design .wpr-header .wpr-nav.is-open a.wpr-nav__primary { justify-content: center; color: var(--d-on-accent) !important; }
+	body.wprt-design.wprt-design .wpr-header .wpr-nav.is-open .wpr-nav__extra a { justify-content: center; }
+	body.wprt-design .wpr-header:has(.wpr-nav.is-open) .wpr-logo { z-index: 2147483001; }
+}
+body.wprt-design .raffle-instant-wins-section h3 ~ div > div { padding-left: 12px !important; }
+body.wprt-design .raffle-enter-action-wrapper .raffle-odds-box * { color: var(--d-panel-text); opacity: 1; }
+
+/* The homepage header reads these; point them at the design's colours. */
+body.wprt-design.wprt-native-template-active { --wprt-native-header-bg: var(--d-bg); --wprt-native-header-text: var(--d-text); --wprt-native-header-border: var(--d-line); }
+@media (max-width: 991.98px) {
+	body.wprt-design .wpr-header__actions .wpr-cart:has([data-count="0"]) { display: none !important; }
+	body.wprt-design:not(.wpr-preset-jackpot):not(.wpr-preset-arcade) .wpr-header__actions .wpr-account { display: none !important; }
+}
+body.wprt-design .raffle-question-option-card input:not(:checked) + .raffle-question-option-dot { border-color: var(--d-muted); }
+body.wprt-design.wpr-preset-jackpot .raffle-question-option-card input:not(:checked) + .raffle-question-option-dot, body.wprt-design .raffle-tab-contents .raffle-question-option-dot { flex: none; }

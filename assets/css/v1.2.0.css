@@ -1049,3 +1049,6 @@ body[data-theme="dark"] .wprt-skeleton-card__line {
 .wprt-draw-details > summary { display: flex; }
 
 
+
+/* An open answer must show: 1.1.0 hides every answer with display:none. */
+.wprt-faq-item.is-open .wprt-faq-answer { display: block !important; }
