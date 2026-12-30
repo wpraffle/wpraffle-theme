@@ -88,6 +88,7 @@ final class WPRaffle_Theme_Designs {
 		wp_enqueue_style( 'wprt-design-base', $base . 'base.css', array(), WPRAFFLE_THEME_VERSION );
 		wp_enqueue_style( 'wprt-design-' . $design, $base . $design . '.css', array( 'wprt-design-base' ), WPRAFFLE_THEME_VERSION );
 		wp_add_inline_style( 'wprt-design-' . $design, self::font_css( $design ) );
+		wp_enqueue_script( 'wprt-designs', WPRAFFLE_THEME_URI . '/assets/js/designs.js', array(), WPRAFFLE_THEME_VERSION, true );
 	}
 
 	/**

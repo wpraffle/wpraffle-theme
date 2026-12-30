@@ -32,12 +32,23 @@ $section_map = array(
 	'featured'     => 'featured-competition',
 );
 
-// Full designs lead with the next competition to draw, when there is one.
-if ( WPRaffle_Theme_Designs::current() && WPRaffle_Theme_Designs::hero_raffle() ) {
-	$section_map['hero'] = 'hero-showcase';
-}
-
 $sections = wpraffle_theme_get_homepage_sections();
+
+// A full design draws its own hero, list and winners, in the owner's chosen order.
+$design = WPRaffle_Theme_Designs::current();
+if ( $design && wpraffle_theme_has_plugin() ) {
+	// The design's hero already counts down to the next draw.
+	if ( in_array( 'hero', $sections, true ) && WPRaffle_Theme_Designs::hero_raffle() ) {
+		$sections = array_values( array_diff( $sections, array( 'countdown' ) ) );
+	}
+	// Competitions come before winners.
+	$w = array_search( 'winners', $sections, true );
+	$a = array_search( 'active', $sections, true );
+	if ( false !== $w && false !== $a && $w < $a ) {
+		array_splice( $sections, $w, 1 );
+		array_splice( $sections, $a, 0, 'winners' );
+	}
+}
 ?>
 <main id="main" class="site-main">
 
@@ -50,14 +61,24 @@ $sections = wpraffle_theme_get_homepage_sections();
 			continue;
 		}
 		// Conditional display check (e.g. hide testimonials if none exist).
-		if ( ! wpraffle_theme_section_should_show( $section_key ) ) {
+		// A design lists recent draw results; the standard carousel needs a featured winner.
+		$show = ( 'winners' === $section_key && $design && wpraffle_theme_has_plugin() )
+			? (bool) WPRaffle_Theme_Design_Content::winners( 1 )
+			: wpraffle_theme_section_should_show( $section_key );
+		if ( ! $show ) {
 			continue;
 		}
 
 		// Hook before each section.
 		do_action( 'wpraffle_theme_before_section_' . $section_key );
 
-		get_template_part( 'template-parts/' . $section_map[ $section_key ] );
+		$use_design = $design && wpraffle_theme_has_plugin() && in_array( $section_key, array( 'hero', 'active', 'winners' ), true )
+			&& ( 'hero' !== $section_key || WPRaffle_Theme_Designs::hero_raffle() );
+		if ( $use_design ) {
+			get_template_part( 'template-parts/designs/' . $design, null, array( 'part' => $section_key ) );
+		} else {
+			get_template_part( 'template-parts/' . $section_map[ $section_key ] );
+		}
 
 		// Hook after each section.
 		do_action( 'wpraffle_theme_after_section_' . $section_key );

@@ -87,6 +87,7 @@ $wpraffle_theme_classes = array(
 	'/inc/class-wpraffle-theme-integration.php',
 	'/inc/class-wpraffle-theme-settings.php',
 	'/inc/class-wpraffle-theme-designs.php',
+	'/inc/class-wpraffle-theme-design-content.php',
 	'/inc/class-wpraffle-theme-control-center.php',
 	'/inc/class-wpraffle-theme-features.php',
 	'/inc/class-wpraffle-theme-elementor.php',
