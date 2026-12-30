@@ -1,0 +1,4201 @@
+# Copyright (C) 2026 WPRaffles
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: WPRaffle Theme 1.4.7\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/wpraffle-theme\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-30T14:05:14+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: wpraffle-theme\n"
+
+#. Theme Name of the theme
+#: style.css
+#: inc/class-wpraffle-theme-elementor.php:116
+#: inc/class-wpraffle-theme-features.php:207
+#: inc/class-wpraffle-theme-settings.php:644
+#: inc/class-wpraffle-theme-settings.php:654
+msgid "WPRaffle Theme"
+msgstr ""
+
+#. Theme URI of the theme
+#. Author URI of the theme
+#: style.css
+msgid "https://wpraffles.dev/"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "WPRaffle Theme — a premium WordPress theme designed specifically for the WPRaffles plugin. Ships multiple colour presets (Default, Diamond, Golf, Car, Retro, Elite) switchable from Appearance → Theme Options. Pairs a polished native WordPress baseline with a full Elementor Theme Builder template set (Pro Elements compatible). Built on Bootstrap 5.3, Swiper, Fancybox and Font Awesome."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "WPRaffles"
+msgstr ""
+
+#: 404.php:19
+msgid "Error 404"
+msgstr ""
+
+#: 404.php:27
+msgid "Back to home"
+msgstr ""
+
+#: 404.php:29
+#: template-parts/active-competitions.php:42
+msgid "Browse competitions"
+msgstr ""
+
+#: admin/views/settings-advanced.php:15
+msgid "Control the layout and structural options for the theme."
+msgstr ""
+
+#: admin/views/settings-advanced.php:17
+#: admin/views/settings-blog.php:18
+#: admin/views/settings-footer.php:17
+#: admin/views/settings-header.php:19
+msgid "Layout"
+msgstr ""
+
+#: admin/views/settings-advanced.php:20
+msgid "Container width"
+msgstr ""
+
+#: admin/views/settings-advanced.php:23
+msgid "Maximum content width for the site (800–1920px)."
+msgstr ""
+
+#: admin/views/settings-advanced.php:27
+msgid "Card corner radius"
+msgstr ""
+
+#: admin/views/settings-advanced.php:30
+msgid "Base border-radius for cards and inputs (0–30px). Larger and smaller variants are derived automatically."
+msgstr ""
+
+#: admin/views/settings-advanced.php:35
+#: inc/class-wpraffle-theme-elementor-importer.php:27
+#: inc/class-wpraffle-theme-elementor.php:59
+#: inc/class-wpraffle-theme-settings.php:576
+msgid "Header"
+msgstr ""
+
+#: admin/views/settings-advanced.php:38
+msgid "Sticky header"
+msgstr ""
+
+#: admin/views/settings-advanced.php:40
+msgid "Keep the header fixed at the top while scrolling"
+msgstr ""
+
+#: admin/views/settings-advanced.php:44
+msgid "Full-width header"
+msgstr ""
+
+#: admin/views/settings-advanced.php:46
+msgid "Let the header span the full viewport width"
+msgstr ""
+
+#: admin/views/settings-advanced.php:50
+msgid "Show top bar"
+msgstr ""
+
+#: admin/views/settings-advanced.php:52
+msgid "Display the dark top bar above the header"
+msgstr ""
+
+#: admin/views/settings-advanced.php:59
+msgid "Updates"
+msgstr ""
+
+#: admin/views/settings-advanced.php:62
+msgid "Installed version"
+msgstr ""
+
+#: admin/views/settings-advanced.php:66
+msgid "Latest available"
+msgstr ""
+
+#: admin/views/settings-advanced.php:77
+msgid "Update available"
+msgstr ""
+
+#: admin/views/settings-advanced.php:82
+#: inc/class-wpraffle-theme-features.php:231
+msgid "Up to date"
+msgstr ""
+
+#: admin/views/settings-advanced.php:85
+msgid "Not checked yet. Click \"Check for updates\" below."
+msgstr ""
+
+#: admin/views/settings-advanced.php:90
+msgid "Check for updates"
+msgstr ""
+
+#: admin/views/settings-advanced.php:94
+msgid "Check for updates now"
+msgstr ""
+
+#: admin/views/settings-advanced.php:96
+msgid "Polls the GitHub repository for a new release. Updates are also checked automatically twice daily."
+msgstr ""
+
+#: admin/views/settings-advanced.php:100
+msgid "GitHub repository"
+msgstr ""
+
+#: admin/views/settings-advanced.php:103
+msgid "View on GitHub ↗"
+msgstr ""
+
+#: admin/views/settings-advanced.php:104
+msgid "The update source is hard-coded and cannot be changed. Theme releases are pulled from this repository."
+msgstr ""
+
+#: admin/views/settings-advanced.php:108
+msgid "Auto-update"
+msgstr ""
+
+#: admin/views/settings-advanced.php:110
+msgid "Install updates automatically when available"
+msgstr ""
+
+#: admin/views/settings-advanced.php:117
+msgid "Import / Export"
+msgstr ""
+
+#: admin/views/settings-advanced.php:118
+msgid "Export and import now live on the Tools tab of the theme Control Center."
+msgstr ""
+
+#: admin/views/settings-advanced.php:122
+msgid "Reset"
+msgstr ""
+
+#: admin/views/settings-advanced.php:125
+msgid "Reset all settings"
+msgstr ""
+
+#: admin/views/settings-advanced.php:129
+msgid "This will reset ALL theme settings to their defaults. This cannot be undone. Continue?"
+msgstr ""
+
+#: admin/views/settings-advanced.php:131
+msgid "Reset everything to defaults"
+msgstr ""
+
+#: admin/views/settings-age-gate.php:15
+msgid "Require age confirmation on first visit. Essential for UK competition compliance."
+msgstr ""
+
+#: admin/views/settings-age-gate.php:18
+msgid "Enable age gate"
+msgstr ""
+
+#: admin/views/settings-age-gate.php:19
+msgid "Show the age verification modal"
+msgstr ""
+
+#: admin/views/settings-age-gate.php:20
+#: admin/views/settings-content.php:62
+#: admin/views/settings-enhancements.php:87
+msgid "Title"
+msgstr ""
+
+#: admin/views/settings-age-gate.php:22
+#: admin/views/settings-customise.php:108
+#: admin/views/settings-error404.php:20
+#: admin/views/settings-maintenance.php:22
+msgid "Body text"
+msgstr ""
+
+#: admin/views/settings-age-gate.php:24
+msgid "Confirm button text"
+msgstr ""
+
+#: admin/views/settings-age-gate.php:26
+msgid "Decline button text"
+msgstr ""
+
+#: admin/views/settings-age-gate.php:28
+msgid "Decline redirect URL"
+msgstr ""
+
+#: admin/views/settings-age-gate.php:30
+msgid "Cookie duration (days)"
+msgstr ""
+
+#: admin/views/settings-blog.php:15
+msgid "Control how blog posts and archives are displayed."
+msgstr ""
+
+#: admin/views/settings-blog.php:21
+msgid "Grid"
+msgstr ""
+
+#: admin/views/settings-blog.php:22
+msgid "List"
+msgstr ""
+
+#: admin/views/settings-blog.php:23
+msgid "Masonry"
+msgstr ""
+
+#: admin/views/settings-blog.php:28
+msgid "Columns (grid/masonry)"
+msgstr ""
+
+#: admin/views/settings-blog.php:30
+msgid "Excerpt length"
+msgstr ""
+
+#: admin/views/settings-blog.php:32
+msgid "Show author"
+msgstr ""
+
+#: admin/views/settings-blog.php:34
+msgid "Show date"
+msgstr ""
+
+#: admin/views/settings-blog.php:36
+msgid "Show category"
+msgstr ""
+
+#: admin/views/settings-buttons.php:15
+msgid "Style the primary button. These values drive both the theme buttons and the WPRaffles plugin CTA (\"Enter Raffle\", \"View Competition\")."
+msgstr ""
+
+#: admin/views/settings-buttons.php:18
+msgid "Corner radius"
+msgstr ""
+
+#: admin/views/settings-buttons.php:20
+msgid "0 = square, 50 = pill."
+msgstr ""
+
+#: admin/views/settings-buttons.php:21
+msgid "Horizontal padding"
+msgstr ""
+
+#: admin/views/settings-buttons.php:23
+msgid "Vertical padding"
+msgstr ""
+
+#: admin/views/settings-buttons.php:25
+msgid "Font weight"
+msgstr ""
+
+#: admin/views/settings-buttons.php:31
+msgid "Text transform"
+msgstr ""
+
+#: admin/views/settings-buttons.php:37
+msgid "Hover lift"
+msgstr ""
+
+#: admin/views/settings-buttons.php:38
+msgid "Buttons lift slightly on hover"
+msgstr ""
+
+#: admin/views/settings-content.php:21
+msgid "— Auto-detect (default) —"
+msgstr ""
+
+#: admin/views/settings-content.php:35
+msgid "Choose which pages the homepage \"View all\" buttons link to. Leave on \"Auto-detect\" to fall back to the plugin's page settings or a shortcode search."
+msgstr ""
+
+#: admin/views/settings-content.php:37
+msgid "Page Assignments"
+msgstr ""
+
+#: admin/views/settings-content.php:39
+#: admin/views/settings-customise.php:46
+msgid "Competitions page"
+msgstr ""
+
+#: admin/views/settings-content.php:41
+msgid "The \"View all competitions\" button links here. Defaults to the WooCommerce shop page."
+msgstr ""
+
+#: admin/views/settings-content.php:42
+#: admin/views/settings-homepage.php:218
+msgid "Winners page"
+msgstr ""
+
+#: admin/views/settings-content.php:44
+msgid "The \"View all winners\" button links here."
+msgstr ""
+
+#: admin/views/settings-content.php:45
+msgid "Charities page"
+msgstr ""
+
+#: admin/views/settings-content.php:47
+msgid "The \"View all charities\" button links here."
+msgstr ""
+
+#: admin/views/settings-content.php:56
+msgid "Edit the homepage hero, section headings, top bar and footer content. These mirror the Customizer fields so both stay in sync."
+msgstr ""
+
+#: admin/views/settings-content.php:58
+#: admin/views/settings-enhancements.php:69
+#: inc/class-wpraffle-theme-elementor-importer.php:37
+msgid "Hero"
+msgstr ""
+
+#: admin/views/settings-content.php:60
+msgid "Eyebrow"
+msgstr ""
+
+#: admin/views/settings-content.php:64
+msgid "HTML allowed. Use <span class=\"accent\">text</span> for the accent colour highlight."
+msgstr ""
+
+#: admin/views/settings-content.php:65
+msgid "Subtitle"
+msgstr ""
+
+#: admin/views/settings-content.php:67
+#: admin/views/settings-login.php:18
+#: admin/views/settings-maintenance.php:24
+msgid "Background image URL"
+msgstr ""
+
+#: admin/views/settings-content.php:69
+msgid "Choose image"
+msgstr ""
+
+#: admin/views/settings-content.php:72
+msgid "Hero Stats"
+msgstr ""
+
+#: admin/views/settings-content.php:74
+msgid "Winners count"
+msgstr ""
+
+#: admin/views/settings-content.php:76
+#: page-charities.php:16
+msgid "Raised for charity"
+msgstr ""
+
+#: admin/views/settings-content.php:78
+msgid "Rating"
+msgstr ""
+
+#: admin/views/settings-content.php:82
+#: template-parts/top-bar.php:22
+msgid "Top Bar"
+msgstr ""
+
+#: admin/views/settings-content.php:84
+#: admin/views/settings-promo.php:20
+msgid "Message"
+msgstr ""
+
+#: admin/views/settings-content.php:88
+msgid "Section Headings"
+msgstr ""
+
+#: admin/views/settings-content.php:90
+msgid "Active Competitions title"
+msgstr ""
+
+#: admin/views/settings-content.php:92
+msgid "Active Competitions subtitle"
+msgstr ""
+
+#: admin/views/settings-content.php:94
+msgid "Winners title"
+msgstr ""
+
+#: admin/views/settings-content.php:96
+msgid "Winners subtitle"
+msgstr ""
+
+#: admin/views/settings-content.php:98
+msgid "Charity title"
+msgstr ""
+
+#: admin/views/settings-content.php:100
+msgid "Charity subtitle"
+msgstr ""
+
+#: admin/views/settings-content.php:102
+msgid "Trust block title"
+msgstr ""
+
+#: admin/views/settings-content.php:104
+msgid "Trust block subtitle"
+msgstr ""
+
+#: admin/views/settings-content.php:108
+#: inc/class-wpraffle-theme-elementor-importer.php:28
+#: inc/class-wpraffle-theme-elementor.php:69
+#: inc/class-wpraffle-theme-settings.php:577
+msgid "Footer"
+msgstr ""
+
+#: admin/views/settings-content.php:110
+msgid "About text"
+msgstr ""
+
+#: admin/views/settings-content.php:114
+msgid "Social Links"
+msgstr ""
+
+#: admin/views/settings-custom-code.php:15
+msgid "Add custom CSS and JS without editing theme files. These persist across theme updates."
+msgstr ""
+
+#: admin/views/settings-custom-code.php:17
+msgid "Custom CSS (front end)"
+msgstr ""
+
+#: admin/views/settings-custom-code.php:19
+msgid "CSS"
+msgstr ""
+
+#: admin/views/settings-custom-code.php:23
+msgid "Custom JS (footer)"
+msgstr ""
+
+#: admin/views/settings-custom-code.php:25
+msgid "JavaScript"
+msgstr ""
+
+#: admin/views/settings-custom-code.php:27
+msgid "Output inside <script> tags in the footer."
+msgstr ""
+
+#: admin/views/settings-custom-code.php:30
+msgid "Custom Admin CSS"
+msgstr ""
+
+#: admin/views/settings-custom-code.php:32
+msgid "Admin CSS"
+msgstr ""
+
+#: admin/views/settings-customise.php:21
+msgid "Hero banner"
+msgstr ""
+
+#: admin/views/settings-customise.php:22
+msgid "Open competitions"
+msgstr ""
+
+#: admin/views/settings-customise.php:23
+#: inc/class-wpraffle-theme-control-center.php:74
+#: template-parts/hero.php:154
+#: template-parts/stats-counter.php:38
+msgid "Winners"
+msgstr ""
+
+#: admin/views/settings-customise.php:24
+msgid "Next draw countdown"
+msgstr ""
+
+#: admin/views/settings-customise.php:25
+msgid "Live draw"
+msgstr ""
+
+#: admin/views/settings-customise.php:26
+msgid "Charity donations"
+msgstr ""
+
+#: admin/views/settings-customise.php:27
+#: admin/views/settings-homepage.php:55
+#: inc/class-wpraffle-theme-elementor-importer.php:45
+#: inc/class-wpraffle-theme-settings.php:583
+msgid "Testimonials"
+msgstr ""
+
+#: admin/views/settings-customise.php:28
+#: inc/class-wpraffle-theme-control-center.php:84
+#: inc/class-wpraffle-theme-settings.php:582
+msgid "FAQs"
+msgstr ""
+
+#: admin/views/settings-customise.php:29
+msgid "Trust block"
+msgstr ""
+
+#: admin/views/settings-customise.php:30
+#: template-parts/designs/jackpot.php:43
+msgid "How it works"
+msgstr ""
+
+#: admin/views/settings-customise.php:31
+msgid "Stats strip"
+msgstr ""
+
+#: admin/views/settings-customise.php:32
+msgid "Featured spotlight"
+msgstr ""
+
+#: admin/views/settings-customise.php:35
+msgid "Draw date"
+msgstr ""
+
+#: admin/views/settings-customise.php:36
+#: inc/class-wpraffle-theme-elementor-importer.php:41
+msgid "Countdown"
+msgstr ""
+
+#: admin/views/settings-customise.php:37
+msgid "Cash alternative"
+msgstr ""
+
+#: admin/views/settings-customise.php:38
+msgid "Sales progress"
+msgstr ""
+
+#: admin/views/settings-customise.php:39
+msgid "Charity"
+msgstr ""
+
+#: admin/views/settings-customise.php:40
+msgid "Enter button"
+msgstr ""
+
+#: admin/views/settings-customise.php:44
+#: inc/class-wpraffle-theme-elementor-importer.php:26
+#: inc/class-wpraffle-theme-settings.php:579
+msgid "Homepage"
+msgstr ""
+
+#: admin/views/settings-customise.php:49
+msgid "A competition"
+msgstr ""
+
+#: admin/views/settings-customise.php:55
+msgid "Published. Your site now uses these settings."
+msgstr ""
+
+#: admin/views/settings-customise.php:56
+msgid "Look saved. Your live site has not changed."
+msgstr ""
+
+#: admin/views/settings-customise.php:57
+msgid "You have 20 saved looks. Delete one before saving another."
+msgstr ""
+
+#: admin/views/settings-customise.php:58
+msgid "Saved look deleted."
+msgstr ""
+
+#: admin/views/settings-customise.php:71
+msgid "No unpublished changes."
+msgstr ""
+
+#: admin/views/settings-customise.php:72
+msgid "Discard changes"
+msgstr ""
+
+#: admin/views/settings-customise.php:73
+msgid "Publish"
+msgstr ""
+
+#: admin/views/settings-customise.php:78
+#: inc/class-wpraffle-theme-control-center.php:628
+msgid "Theme"
+msgstr ""
+
+#: admin/views/settings-customise.php:92
+msgid "Full design"
+msgstr ""
+
+#: admin/views/settings-customise.php:92
+msgid "Colour style"
+msgstr ""
+
+#: admin/views/settings-customise.php:99
+msgid "Colours"
+msgstr ""
+
+#: admin/views/settings-customise.php:100
+msgid "Main accent"
+msgstr ""
+
+#: admin/views/settings-customise.php:101
+msgid "Second accent"
+msgstr ""
+
+#: admin/views/settings-customise.php:102
+msgid "The main accent is hard to see against this theme’s background. Try a lighter or darker shade."
+msgstr ""
+
+#: admin/views/settings-customise.php:103
+msgid "Reset to the theme’s colours and fonts"
+msgstr ""
+
+#: admin/views/settings-customise.php:107
+msgid "Fonts"
+msgstr ""
+
+#: admin/views/settings-customise.php:108
+#: admin/views/settings-typography.php:31
+msgid "Headings"
+msgstr ""
+
+#: admin/views/settings-customise.php:111
+msgid "Theme’s own"
+msgstr ""
+
+#: admin/views/settings-customise.php:121
+msgid "These fonts are served from your own site."
+msgstr ""
+
+#: admin/views/settings-customise.php:125
+#: inc/class-wpraffle-theme-features.php:234
+msgid "Homepage sections"
+msgstr ""
+
+#: admin/views/settings-customise.php:126
+msgid "Drag, or use the arrows, to reorder. Full designs always show competitions before winners."
+msgstr ""
+
+#. translators: %s: section name.
+#: admin/views/settings-customise.php:133
+#: admin/views/settings-product-cards.php:49
+#, php-format
+msgid "Move %s up"
+msgstr ""
+
+#. translators: %s: section name.
+#: admin/views/settings-customise.php:134
+#: admin/views/settings-product-cards.php:49
+#, php-format
+msgid "Move %s down"
+msgstr ""
+
+#: admin/views/settings-customise.php:141
+msgid "Competition cards"
+msgstr ""
+
+#: admin/views/settings-customise.php:142
+msgid "Applies to the standard cards. Image, title and price always show."
+msgstr ""
+
+#: admin/views/settings-customise.php:152
+msgid "Saved looks"
+msgstr ""
+
+#: admin/views/settings-customise.php:153
+msgid "Save what you see here to try again later. Saving does not publish."
+msgstr ""
+
+#: admin/views/settings-customise.php:155
+msgid "Name for this look"
+msgstr ""
+
+#: admin/views/settings-customise.php:155
+msgid "e.g. Summer sale"
+msgstr ""
+
+#: admin/views/settings-customise.php:156
+msgid "Save look"
+msgstr ""
+
+#: admin/views/settings-customise.php:162
+msgid "Load"
+msgstr ""
+
+#: admin/views/settings-customise.php:163
+msgid "Delete"
+msgstr ""
+
+#: admin/views/settings-customise.php:172
+msgid "Page to preview"
+msgstr ""
+
+#: admin/views/settings-customise.php:178
+msgid "Desktop"
+msgstr ""
+
+#: admin/views/settings-customise.php:179
+msgid "Phone"
+msgstr ""
+
+#: admin/views/settings-customise.php:183
+msgid "Live preview of your site"
+msgstr ""
+
+#: admin/views/settings-customise.php:185
+msgid "Only you can see this preview. Visitors see nothing until you publish."
+msgstr ""
+
+#: admin/views/settings-dashboard.php:17
+#: admin/views/settings-dashboard.php:38
+msgid "WPRaffle Control Centre"
+msgstr ""
+
+#: admin/views/settings-dashboard.php:18
+msgid "Site setup complete."
+msgstr ""
+
+#: admin/views/settings-dashboard.php:19
+msgid "Your WPRaffle site framework is configured. The readiness panel below will continue to flag operational issues without reopening onboarding."
+msgstr ""
+
+#: admin/views/settings-dashboard.php:21
+msgid "View Site"
+msgstr ""
+
+#: admin/views/settings-dashboard.php:25
+msgid "Reopen Setup"
+msgstr ""
+
+#: admin/views/settings-dashboard.php:29
+#: admin/views/settings-setup.php:16
+msgid "Setup complete"
+msgstr ""
+
+#: admin/views/settings-dashboard.php:31
+#: admin/views/settings-templates.php:30
+msgid "Ready"
+msgstr ""
+
+#: admin/views/settings-dashboard.php:32
+msgid "Marked complete"
+msgstr ""
+
+#: admin/views/settings-dashboard.php:32
+msgid "Auto completed"
+msgstr ""
+
+#: admin/views/settings-dashboard.php:39
+msgid "Build a competition site that feels premium."
+msgstr ""
+
+#: admin/views/settings-dashboard.php:40
+msgid "Configure the essentials, choose a complete visual direction and launch the core pages from one place. Setup will automatically complete when the required framework is ready."
+msgstr ""
+
+#: admin/views/settings-dashboard.php:42
+msgid "Continue Site Setup"
+msgstr ""
+
+#: admin/views/settings-dashboard.php:46
+msgid "Mark Setup Complete"
+msgstr ""
+
+#: admin/views/settings-dashboard.php:52
+msgid "setup"
+msgstr ""
+
+#: admin/views/settings-dashboard.php:59
+#: admin/views/settings-status.php:3
+msgid "Site readiness"
+msgstr ""
+
+#: admin/views/settings-dashboard.php:59
+msgid "View status"
+msgstr ""
+
+#: admin/views/settings-dashboard.php:59
+msgid "Fix setup"
+msgstr ""
+
+#: admin/views/settings-dashboard.php:71
+msgid "Current style"
+msgstr ""
+
+#: admin/views/settings-dashboard.php:71
+msgid "Change"
+msgstr ""
+
+#: admin/views/settings-dashboard.php:79
+msgid "Quick actions"
+msgstr ""
+
+#: admin/views/settings-dashboard.php:81
+#: admin/views/settings-starter-sites.php:9
+#: inc/class-wpraffle-theme-settings.php:570
+msgid "Starter Sites"
+msgstr ""
+
+#: admin/views/settings-dashboard.php:81
+msgid "Apply a complete design direction."
+msgstr ""
+
+#: admin/views/settings-dashboard.php:82
+msgid "Homepage Builder"
+msgstr ""
+
+#: admin/views/settings-dashboard.php:82
+msgid "Order and enable native sections."
+msgstr ""
+
+#: admin/views/settings-dashboard.php:83
+#: inc/class-wpraffle-theme-settings.php:571
+msgid "Template Library"
+msgstr ""
+
+#: admin/views/settings-dashboard.php:83
+msgid "Native and Elementor templates."
+msgstr ""
+
+#: admin/views/settings-dashboard.php:84
+#: admin/views/settings-status.php:2
+#: admin/views/settings-tools.php:9
+#: inc/class-wpraffle-theme-settings.php:595
+msgid "System Status"
+msgstr ""
+
+#: admin/views/settings-dashboard.php:84
+msgid "Check site and dependency health."
+msgstr ""
+
+#: admin/views/settings-dashboard.php:89
+msgid "Plugin Integration"
+msgstr ""
+
+#: admin/views/settings-dashboard.php:90
+#, php-format
+msgid "Theme and plugin are using the coordinated integration API. %d Elementor widgets are available from WPRaffle."
+msgstr ""
+
+#: admin/views/settings-dashboard.php:91
+msgid "Manage Recommended Plugins"
+msgstr ""
+
+#: admin/views/settings-enhancements.php:29
+msgid "v1.2.0 competitive enhancements. All animations respect the visitor’s reduced-motion preference."
+msgstr ""
+
+#: admin/views/settings-enhancements.php:31
+msgid "Animations & UX"
+msgstr ""
+
+#: admin/views/settings-enhancements.php:34
+msgid "Scroll-triggered fade-in on homepage sections."
+msgstr ""
+
+#: admin/views/settings-enhancements.php:35
+msgid "Animate hero stat numbers from 0 on scroll."
+msgstr ""
+
+#: admin/views/settings-enhancements.php:36
+msgid "Animate competition-card progress bars on scroll-in."
+msgstr ""
+
+#: admin/views/settings-enhancements.php:37
+msgid "Show a floating “back to top” button."
+msgstr ""
+
+#: admin/views/settings-enhancements.php:38
+msgid "Confetti burst on the winners page."
+msgstr ""
+
+#: admin/views/settings-enhancements.php:42
+msgid "Trustpilot Integration"
+msgstr ""
+
+#: admin/views/settings-enhancements.php:43
+msgid "Genuine integration only — the theme never fakes Trustpilot styling on manual testimonials."
+msgstr ""
+
+#: admin/views/settings-enhancements.php:45
+msgid "Trustpilot Business Unit ID"
+msgstr ""
+
+#: admin/views/settings-enhancements.php:47
+msgid "Found in your Trustpilot business account underWidgets → Get TrustBox. Leave blank to disable."
+msgstr ""
+
+#: admin/views/settings-enhancements.php:48
+msgid "TrustBox widget position"
+msgstr ""
+
+#: admin/views/settings-enhancements.php:54
+msgid "Pull real Trustpilot reviews into the testimonials carousel (requires Business Unit ID above)."
+msgstr ""
+
+#: admin/views/settings-enhancements.php:57
+msgid "Cookie Consent / GDPR"
+msgstr ""
+
+#: admin/views/settings-enhancements.php:58
+msgid "A simple theme-level banner. If you already run a consent plugin, leave this off to avoid double banners."
+msgstr ""
+
+#: admin/views/settings-enhancements.php:60
+msgid "Show a cookie consent banner."
+msgstr ""
+
+#: admin/views/settings-enhancements.php:61
+msgid "Banner text"
+msgstr ""
+
+#: admin/views/settings-enhancements.php:62
+#: template-parts/cookie-consent.php:28
+msgid "We use cookies to improve your experience and analyse traffic. By clicking “Accept” you consent to our use of cookies."
+msgstr ""
+
+#: admin/views/settings-enhancements.php:63
+msgid "Privacy policy link"
+msgstr ""
+
+#: admin/views/settings-enhancements.php:65
+msgid "Remember for (days)"
+msgstr ""
+
+#: admin/views/settings-enhancements.php:71
+msgid "Hero background video URL"
+msgstr ""
+
+#: admin/views/settings-enhancements.php:73
+msgid "Optional. Falls back to the hero image on mobile for performance. A pause control is shown automatically."
+msgstr ""
+
+#: admin/views/settings-enhancements.php:76
+msgid "How It Works section"
+msgstr ""
+
+#: admin/views/settings-enhancements.php:77
+msgid "Enable the section under the Homepage tab. Leave fields blank to use sensible defaults."
+msgstr ""
+
+#: admin/views/settings-enhancements.php:79
+msgid "Section title"
+msgstr ""
+
+#: admin/views/settings-enhancements.php:81
+msgid "Section subtitle"
+msgstr ""
+
+#: admin/views/settings-enhancements.php:84
+#, php-format
+msgid "Step %d"
+msgstr ""
+
+#: admin/views/settings-enhancements.php:86
+msgid "Font Awesome icon (e.g. fa-trophy)"
+msgstr ""
+
+#: admin/views/settings-enhancements.php:88
+msgid "Short description"
+msgstr ""
+
+#: admin/views/settings-enhancements.php:93
+#: admin/views/settings-homepage.php:80
+msgid "Featured Spotlight"
+msgstr ""
+
+#: admin/views/settings-enhancements.php:94
+msgid "Promote a single competition. Picks by ID (approach 1) — or, on WPRaffle plugin v1.3.1+, flag the competition as featured in the plugin and it sorts to the top."
+msgstr ""
+
+#: admin/views/settings-enhancements.php:96
+msgid "Featured raffle ID"
+msgstr ""
+
+#: admin/views/settings-enhancements.php:98
+msgid "The raffle ID shown in the spotlight. 0 = auto-pick the first featured-flagged raffle (plugin 1.3.1+)."
+msgstr ""
+
+#: admin/views/settings-enhancements.php:99
+msgid "Custom heading"
+msgstr ""
+
+#: admin/views/settings-enhancements.php:100
+#: inc/class-wpraffle-theme-elementor-importer.php:39
+#: template-parts/featured-competition.php:64
+msgid "Featured Competition"
+msgstr ""
+
+#: admin/views/settings-enhancements.php:101
+msgid "Badge text"
+msgstr ""
+
+#: admin/views/settings-enhancements.php:102
+#: template-parts/featured-competition.php:65
+msgid "Featured"
+msgstr ""
+
+#: admin/views/settings-enhancements.php:105
+msgid "Social & Chat"
+msgstr ""
+
+#: admin/views/settings-enhancements.php:107
+msgid "Instagram feed URL"
+msgstr ""
+
+#: admin/views/settings-enhancements.php:109
+msgid "Completes the existing footer Instagram setting. Enable the footer toggle on the Footer tab too."
+msgstr ""
+
+#: admin/views/settings-enhancements.php:110
+msgid "Floating chat provider"
+msgstr ""
+
+#: admin/views/settings-enhancements.php:116
+msgid "WhatsApp number"
+msgstr ""
+
+#: admin/views/settings-enhancements.php:118
+msgid "Tawk / Crisp ID"
+msgstr ""
+
+#: admin/views/settings-enhancements.php:119
+msgid "Provider widget ID"
+msgstr ""
+
+#: admin/views/settings-enhancements.php:122
+msgid "Compliance (DCMS Voluntary Code)"
+msgstr ""
+
+#: admin/views/settings-enhancements.php:123
+msgid "Settings aligned to the UK Voluntary Code of Good Practice for Prize Draw Operators (in force since 20 May 2026)."
+msgstr ""
+
+#: admin/views/settings-enhancements.php:125
+msgid "Show the 18+ responsible-play bar in the footer (GamCare / BeGambleAware + spend-limits link)."
+msgstr ""
+
+#: admin/views/settings-enhancements.php:126
+msgid "GamCare URL"
+msgstr ""
+
+#: admin/views/settings-enhancements.php:128
+msgid "BeGambleAware URL"
+msgstr ""
+
+#: admin/views/settings-enhancements.php:130
+msgid "Show the draw-details / odds-of-winning disclosure on each competition page."
+msgstr ""
+
+#: admin/views/settings-enhancements.php:131
+msgid "Draw mechanism text"
+msgstr ""
+
+#: admin/views/settings-enhancements.php:132
+msgid "e.g. Computer-randomised draw, independently verified"
+msgstr ""
+
+#: admin/views/settings-enhancements.php:133
+msgid "Overrides the default draw-method label. Leave blank to auto-detect from the raffle settings."
+msgstr ""
+
+#: admin/views/settings-enhancements.php:134
+msgid "Terms & conditions URL"
+msgstr ""
+
+#: admin/views/settings-enhancements.php:135
+msgid "https://yoursite.com/terms/"
+msgstr ""
+
+#: admin/views/settings-error404.php:15
+msgid "Customise the 404 (page not found) page."
+msgstr ""
+
+#: admin/views/settings-error404.php:18
+#: admin/views/settings-maintenance.php:20
+msgid "Heading"
+msgstr ""
+
+#: admin/views/settings-error404.php:22
+msgid "Show search form"
+msgstr ""
+
+#: admin/views/settings-error404.php:24
+msgid "Show \"Browse competitions\" button"
+msgstr ""
+
+#: admin/views/settings-error404.php:26
+msgid "Background image URL (optional)"
+msgstr ""
+
+#: admin/views/settings-error404.php:28
+#: admin/views/settings-login.php:20
+#: admin/views/settings-login.php:23
+#: admin/views/settings-maintenance.php:26
+#: admin/views/settings-testimonials.php:35
+msgid "Choose"
+msgstr ""
+
+#: admin/views/settings-faqs.php:16
+msgid "Add frequently asked questions. They appear on the homepage FAQ accordion section (if enabled on the Homepage tab)."
+msgstr ""
+
+#: admin/views/settings-faqs.php:28
+#: admin/views/settings-faqs.php:51
+msgid "Question…"
+msgstr ""
+
+#: admin/views/settings-faqs.php:31
+#: admin/views/settings-faqs.php:52
+msgid "Answer…"
+msgstr ""
+
+#: admin/views/settings-faqs.php:34
+#: admin/views/settings-faqs.php:53
+#: admin/views/settings-testimonials.php:38
+#: admin/views/settings-testimonials.php:58
+msgid "Remove"
+msgstr ""
+
+#: admin/views/settings-faqs.php:43
+msgid "Add FAQ"
+msgstr ""
+
+#: admin/views/settings-footer.php:15
+msgid "Configure the footer layout, CTA strip, and optional newsletter signup."
+msgstr ""
+
+#: admin/views/settings-footer.php:19
+msgid "Columns"
+msgstr ""
+
+#: admin/views/settings-footer.php:25
+msgid "Newsletter signup"
+msgstr ""
+
+#: admin/views/settings-footer.php:26
+msgid "Show email signup form in footer"
+msgstr ""
+
+#: admin/views/settings-footer.php:27
+msgid "Instagram feed"
+msgstr ""
+
+#: admin/views/settings-footer.php:28
+msgid "Show an Instagram feed grid in the footer"
+msgstr ""
+
+#: admin/views/settings-footer.php:29
+msgid "Set the feed URL under Enhancements. Renders placeholder tiles until an Instagram API/widget is connected."
+msgstr ""
+
+#: admin/views/settings-footer.php:32
+msgid "CTA Strip"
+msgstr ""
+
+#: admin/views/settings-footer.php:34
+msgid "Enable CTA strip"
+msgstr ""
+
+#: admin/views/settings-footer.php:35
+msgid "Show a call-to-action strip above the footer columns"
+msgstr ""
+
+#: admin/views/settings-footer.php:36
+msgid "CTA heading"
+msgstr ""
+
+#: admin/views/settings-footer.php:38
+msgid "CTA text"
+msgstr ""
+
+#: admin/views/settings-footer.php:40
+msgid "CTA button text"
+msgstr ""
+
+#: admin/views/settings-footer.php:42
+msgid "CTA button URL"
+msgstr ""
+
+#: admin/views/settings-header.php:15
+msgid "Choose the header layout, scroll behaviour, and extra header features."
+msgstr ""
+
+#: admin/views/settings-header.php:17
+msgid "Header Layout"
+msgstr ""
+
+#: admin/views/settings-header.php:22
+msgid "Default (logo left, nav centre, actions right)"
+msgstr ""
+
+#: admin/views/settings-header.php:23
+msgid "Centered logo (nav split)"
+msgstr ""
+
+#: admin/views/settings-header.php:24
+msgid "Minimal (logo left, icon menu right)"
+msgstr ""
+
+#: admin/views/settings-header.php:25
+msgid "Split (logo centre, nav both sides)"
+msgstr ""
+
+#: admin/views/settings-header.php:30
+msgid "Scroll behaviour"
+msgstr ""
+
+#: admin/views/settings-header.php:33
+msgid "Static (no effect)"
+msgstr ""
+
+#: admin/views/settings-header.php:34
+msgid "Shrink on scroll"
+msgstr ""
+
+#: admin/views/settings-header.php:35
+msgid "Hide on scroll-down, show on scroll-up"
+msgstr ""
+
+#: admin/views/settings-header.php:36
+msgid "Add shadow when scrolled"
+msgstr ""
+
+#: admin/views/settings-header.php:41
+msgid "Transparent over hero"
+msgstr ""
+
+#: admin/views/settings-header.php:42
+msgid "Make the header transparent until scrolled (homepage hero overlay)"
+msgstr ""
+
+#: admin/views/settings-header.php:45
+msgid "Header Features"
+msgstr ""
+
+#: admin/views/settings-header.php:47
+msgid "Day / Night mode"
+msgstr ""
+
+#: admin/views/settings-header.php:50
+msgid "Disabled"
+msgstr ""
+
+#: admin/views/settings-header.php:51
+msgid "Auto (follow OS preference)"
+msgstr ""
+
+#: admin/views/settings-header.php:52
+msgid "Manual (toggle in header)"
+msgstr ""
+
+#: admin/views/settings-header.php:57
+msgid "Uses a preset-matched day/night switch and coordinated colours across the theme, WPRaffle components and WooCommerce."
+msgstr ""
+
+#: admin/views/settings-header.php:58
+msgid "Mega menu"
+msgstr ""
+
+#: admin/views/settings-header.php:59
+msgid "Enable multi-column dropdown menus for the primary navigation"
+msgstr ""
+
+#: admin/views/settings-header.php:60
+msgid "Sticky mobile CTA bar"
+msgstr ""
+
+#: admin/views/settings-header.php:61
+msgid "Show a fixed Enter button on mobile"
+msgstr ""
+
+#: admin/views/settings-header.php:62
+msgid "Appears as a bottom bar on phones/tablets only."
+msgstr ""
+
+#: admin/views/settings-header.php:63
+msgid "Mobile CTA text"
+msgstr ""
+
+#: admin/views/settings-header.php:65
+msgid "Mobile CTA URL"
+msgstr ""
+
+#: admin/views/settings-header.php:66
+msgid "Defaults to competitions page"
+msgstr ""
+
+#: admin/views/settings-homepage.php:25
+msgid "Hero Banner"
+msgstr ""
+
+#: admin/views/settings-homepage.php:26
+msgid "Large headline banner with background image, stats and dual CTA."
+msgstr ""
+
+#: admin/views/settings-homepage.php:30
+#: template-parts/winners-carousel.php:23
+msgid "Featured Winners"
+msgstr ""
+
+#: admin/views/settings-homepage.php:31
+msgid "Carousel of recent winners with photos and draw videos."
+msgstr ""
+
+#: admin/views/settings-homepage.php:35
+#: inc/class-wpraffle-theme-elementor-importer.php:38
+#: page.php:27
+msgid "Active Competitions"
+msgstr ""
+
+#: admin/views/settings-homepage.php:36
+msgid "Live raffle grid with category filter tabs."
+msgstr ""
+
+#: admin/views/settings-homepage.php:40
+msgid "Next Draw Countdown"
+msgstr ""
+
+#: admin/views/settings-homepage.php:41
+msgid "Countdown timer to the soonest-drawing competition."
+msgstr ""
+
+#: admin/views/settings-homepage.php:45
+#: inc/class-wpraffle-theme-elementor-importer.php:42
+#: template-parts/live-draw.php:15
+msgid "Live Draw"
+msgstr ""
+
+#: admin/views/settings-homepage.php:46
+msgid "Embedded live-draw video for the next competition."
+msgstr ""
+
+#: admin/views/settings-homepage.php:50
+#: inc/class-wpraffle-theme-elementor-importer.php:47
+msgid "Charity Donations"
+msgstr ""
+
+#: admin/views/settings-homepage.php:51
+msgid "Total raised + charities grid."
+msgstr ""
+
+#: admin/views/settings-homepage.php:56
+msgid "Customer review carousel (real Trustpilot reviews when connected)."
+msgstr ""
+
+#: admin/views/settings-homepage.php:60
+msgid "FAQ Accordion"
+msgstr ""
+
+#: admin/views/settings-homepage.php:61
+msgid "Frequently asked questions, editable on the FAQs tab."
+msgstr ""
+
+#: admin/views/settings-homepage.php:65
+msgid "Trust Block"
+msgstr ""
+
+#: admin/views/settings-homepage.php:66
+msgid "Secure payments / free entry / verified draws pillars."
+msgstr ""
+
+#: admin/views/settings-homepage.php:70
+#: inc/class-wpraffle-theme-control-center.php:79
+#: inc/class-wpraffle-theme-elementor-importer.php:43
+#: template-parts/how-it-works.php:18
+msgid "How It Works"
+msgstr ""
+
+#: admin/views/settings-homepage.php:71
+msgid "4-step illustrated walkthrough (configure content on the Enhancements tab)."
+msgstr ""
+
+#: admin/views/settings-homepage.php:75
+msgid "Stats Counter Strip"
+msgstr ""
+
+#: admin/views/settings-homepage.php:76
+msgid "Animated counter strip — total raised, winners, average rating."
+msgstr ""
+
+#: admin/views/settings-homepage.php:81
+msgid "A single oversized highlighted competition card."
+msgstr ""
+
+#: admin/views/settings-homepage.php:97
+msgid "Drag the sections to reorder your homepage. Toggle the switch to show or hide each section. Changes apply on save."
+msgstr ""
+
+#: admin/views/settings-homepage.php:108
+msgid "Drag to reorder"
+msgstr ""
+
+#. translators: section name
+#: admin/views/settings-homepage.php:124
+#, php-format
+msgid "Enable %s"
+msgstr ""
+
+#: admin/views/settings-homepage.php:133
+msgid "Some sections only appear when the WPRaffles plugin is active and there is content to show (e.g. winners, countdown, live draw). Disabled or empty sections are hidden automatically."
+msgstr ""
+
+#: admin/views/settings-homepage.php:139
+msgid "Hero Calls to Action"
+msgstr ""
+
+#: admin/views/settings-homepage.php:140
+msgid "Configure the buttons shown in the homepage hero banner."
+msgstr ""
+
+#: admin/views/settings-homepage.php:144
+msgid "Primary Button"
+msgstr ""
+
+#: admin/views/settings-homepage.php:150
+msgid "Show primary button"
+msgstr ""
+
+#: admin/views/settings-homepage.php:155
+#: admin/views/settings-homepage.php:209
+msgid "Button text"
+msgstr ""
+
+#: admin/views/settings-homepage.php:156
+#: inc/class-wpraffle-theme-settings.php:228
+#: template-parts/hero.php:107
+msgid "Enter Competitions"
+msgstr ""
+
+#: admin/views/settings-homepage.php:160
+#: admin/views/settings-homepage.php:214
+msgid "Destination"
+msgstr ""
+
+#: admin/views/settings-homepage.php:163
+msgid "Competitions / WooCommerce Shop"
+msgstr ""
+
+#: admin/views/settings-homepage.php:164
+#: admin/views/settings-homepage.php:219
+msgid "WordPress Page"
+msgstr ""
+
+#: admin/views/settings-homepage.php:165
+#: admin/views/settings-homepage.php:184
+#: admin/views/settings-homepage.php:220
+#: admin/views/settings-homepage.php:239
+msgid "Custom URL"
+msgstr ""
+
+#: admin/views/settings-homepage.php:170
+#: admin/views/settings-homepage.php:225
+msgid "Page"
+msgstr ""
+
+#: admin/views/settings-homepage.php:176
+#: admin/views/settings-homepage.php:231
+msgid "— Select a page —"
+msgstr ""
+
+#: admin/views/settings-homepage.php:192
+#: admin/views/settings-homepage.php:247
+msgid "Open in a new tab"
+msgstr ""
+
+#: admin/views/settings-homepage.php:198
+msgid "Secondary Button"
+msgstr ""
+
+#: admin/views/settings-homepage.php:204
+msgid "Show secondary button"
+msgstr ""
+
+#: admin/views/settings-homepage.php:210
+#: inc/class-wpraffle-theme-settings.php:234
+#: template-parts/hero.php:115
+msgid "See Recent Winners"
+msgstr ""
+
+#: admin/views/settings-homepage.php:217
+msgid "Winners section on homepage"
+msgstr ""
+
+#: admin/views/settings-login.php:15
+msgid "Style the WordPress login page (wp-login.php) to match your theme."
+msgstr ""
+
+#: admin/views/settings-login.php:21
+msgid "Logo image URL"
+msgstr ""
+
+#: admin/views/settings-login.php:24
+msgid "Replaces the default WordPress logo on the login page."
+msgstr ""
+
+#: admin/views/settings-login.php:25
+msgid "Custom CSS"
+msgstr ""
+
+#: admin/views/settings-maintenance.php:15
+msgid "Put the site behind a branded Coming Soon / Maintenance page. Logged-in admins see the real site."
+msgstr ""
+
+#: admin/views/settings-maintenance.php:18
+msgid "Enable maintenance mode"
+msgstr ""
+
+#: admin/views/settings-maintenance.php:19
+msgid "Show the Coming Soon page to visitors"
+msgstr ""
+
+#: admin/views/settings-maintenance.php:27
+msgid "Email capture"
+msgstr ""
+
+#: admin/views/settings-maintenance.php:28
+msgid "Show an email signup field"
+msgstr ""
+
+#: admin/views/settings-maintenance.php:29
+msgid "Countdown date (optional)"
+msgstr ""
+
+#: admin/views/settings-optimization.php:15
+msgid "Reduce page weight and improve Core Web Vitals by disabling assets you don't need."
+msgstr ""
+
+#: admin/views/settings-optimization.php:17
+msgid "Asset Loading"
+msgstr ""
+
+#: admin/views/settings-optimization.php:19
+msgid "Google Fonts"
+msgstr ""
+
+#: admin/views/settings-optimization.php:20
+msgid "Load the selected Google Fonts (disable to use system fonts only)."
+msgstr ""
+
+#: admin/views/settings-optimization.php:21
+msgid "Font Awesome"
+msgstr ""
+
+#: admin/views/settings-optimization.php:22
+msgid "Load Font Awesome icons (~70KB)."
+msgstr ""
+
+#: admin/views/settings-optimization.php:23
+msgid "Fancybox (lightbox)"
+msgstr ""
+
+#: admin/views/settings-optimization.php:24
+msgid "Load Fancybox lightbox library."
+msgstr ""
+
+#: admin/views/settings-optimization.php:25
+msgid "Swiper (carousels)"
+msgstr ""
+
+#: admin/views/settings-optimization.php:26
+msgid "Load Swiper carousel library."
+msgstr ""
+
+#: admin/views/settings-optimization.php:29
+#: inc/class-wpraffle-theme-control-center.php:357
+msgid "Performance"
+msgstr ""
+
+#: admin/views/settings-optimization.php:31
+msgid "Disable emoji script"
+msgstr ""
+
+#: admin/views/settings-optimization.php:32
+msgid "Removes the WordPress emoji script (saves a request)."
+msgstr ""
+
+#: admin/views/settings-optimization.php:33
+msgid "Remove version query strings"
+msgstr ""
+
+#: admin/views/settings-optimization.php:34
+msgid "Strips ?ver= from CSS/JS URLs (improves caching)."
+msgstr ""
+
+#: admin/views/settings-optimization.php:35
+msgid "Preload hero image"
+msgstr ""
+
+#: admin/views/settings-optimization.php:36
+msgid "Add a preload link for the homepage hero background image."
+msgstr ""
+
+#: admin/views/settings-plugins.php:47
+#, php-format
+msgid "%s installed successfully."
+msgstr ""
+
+#: admin/views/settings-plugins.php:50
+msgid "The bundled plugin could not be installed. Check filesystem permissions and try again."
+msgstr ""
+
+#: admin/views/settings-plugins.php:53
+msgid "The plugin installed, but WordPress could not activate it automatically. Activate it from Plugins."
+msgstr ""
+
+#: admin/views/settings-plugins.php:58
+#: inc/class-wpraffle-theme-settings.php:572
+msgid "Recommended Plugins"
+msgstr ""
+
+#: admin/views/settings-plugins.php:60
+msgid "These integrations extend WPRaffle. This screen is always available, even when WordPress/TGMPA has no pending plugin actions."
+msgstr ""
+
+#: admin/views/settings-plugins.php:88
+msgid "Required"
+msgstr ""
+
+#: admin/views/settings-plugins.php:89
+#: admin/views/settings-templates.php:39
+msgid "Bundled"
+msgstr ""
+
+#: admin/views/settings-plugins.php:95
+#: admin/views/settings-starter-sites.php:16
+#: inc/class-wpraffle-theme-control-center.php:630
+msgid "Active"
+msgstr ""
+
+#: admin/views/settings-plugins.php:97
+msgid "Installed but inactive"
+msgstr ""
+
+#: admin/views/settings-plugins.php:99
+msgid "Not installed"
+msgstr ""
+
+#: admin/views/settings-plugins.php:105
+msgid "Manage"
+msgstr ""
+
+#: admin/views/settings-plugins.php:107
+msgid "Activate in Plugins"
+msgstr ""
+
+#: admin/views/settings-plugins.php:113
+msgid "Install Bundled PRO Elements"
+msgstr ""
+
+#: admin/views/settings-plugins.php:116
+msgid "Install / Get Plugin"
+msgstr ""
+
+#: admin/views/settings-plugins.php:125
+msgid "Open WordPress Plugins"
+msgstr ""
+
+#: admin/views/settings-plugins.php:131
+msgid "Open Installer"
+msgstr ""
+
+#: admin/views/settings-product-cards.php:15
+msgid "Control how raffle competition cards look across the site (homepage, shop, raffles page)."
+msgstr ""
+
+#: admin/views/settings-product-cards.php:18
+msgid "Image aspect ratio"
+msgstr ""
+
+#: admin/views/settings-product-cards.php:24
+msgid "Title position"
+msgstr ""
+
+#: admin/views/settings-product-cards.php:30
+msgid "Progress bar style"
+msgstr ""
+
+#: admin/views/settings-product-cards.php:36
+msgid "Hover effect"
+msgstr ""
+
+#: admin/views/settings-product-cards.php:47
+msgid "Card field order"
+msgstr ""
+
+#: admin/views/settings-product-cards.php:47
+msgid "Choose optional fields and arrange them with the up/down buttons. Titles, images, prices and the entry link remain available. Entry links stay last. This builder applies to WPRaffle competition cards; WooCommerce fallback cards retain their existing layout."
+msgstr ""
+
+#: admin/views/settings-promo.php:15
+msgid "A dismissible, schedulable announcement banner above the header. Great for promotions and time-limited offers."
+msgstr ""
+
+#: admin/views/settings-promo.php:18
+msgid "Enable promo bar"
+msgstr ""
+
+#: admin/views/settings-promo.php:19
+msgid "Show the promo bar"
+msgstr ""
+
+#: admin/views/settings-promo.php:21
+msgid "e.g. Black Friday: Double Tickets All Weekend!"
+msgstr ""
+
+#: admin/views/settings-promo.php:22
+msgid "Link URL (optional)"
+msgstr ""
+
+#: admin/views/settings-promo.php:24
+msgid "Background colour"
+msgstr ""
+
+#: admin/views/settings-promo.php:26
+msgid "Start date (optional)"
+msgstr ""
+
+#: admin/views/settings-promo.php:28
+msgid "End date (optional)"
+msgstr ""
+
+#: admin/views/settings-setup.php:5
+msgid "recommended pages created."
+msgstr ""
+
+#: admin/views/settings-setup.php:6
+msgid "Primary navigation created and assigned."
+msgstr ""
+
+#: admin/views/settings-setup.php:17
+msgid "You can still use any setup action below. The Dashboard will no longer prompt you to complete onboarding."
+msgstr ""
+
+#: admin/views/settings-setup.php:23
+#, php-format
+msgid "%1$d of %2$d setup requirements complete"
+msgstr ""
+
+#: admin/views/settings-setup.php:24
+msgid "This will auto-complete when all four setup requirements pass, or you can mark it complete manually."
+msgstr ""
+
+#: admin/views/settings-setup.php:29
+msgid "Mark Complete"
+msgstr ""
+
+#: admin/views/settings-setup.php:35
+msgid "Guided site setup"
+msgstr ""
+
+#: admin/views/settings-setup.php:36
+msgid "Use these safe setup actions to create the site framework. Existing pages are never overwritten."
+msgstr ""
+
+#: admin/views/settings-setup.php:38
+msgid "Branding"
+msgstr ""
+
+#: admin/views/settings-setup.php:38
+msgid "Upload your logo and site icon using WordPress Site Identity."
+msgstr ""
+
+#: admin/views/settings-setup.php:38
+msgid "Open Site Identity"
+msgstr ""
+
+#: admin/views/settings-setup.php:39
+msgid "Choose your visual direction"
+msgstr ""
+
+#: admin/views/settings-setup.php:39
+msgid "Pick one of the six included starter styles and apply its recommended card/layout defaults."
+msgstr ""
+
+#: admin/views/settings-setup.php:39
+msgid "Choose Starter Site"
+msgstr ""
+
+#: admin/views/settings-setup.php:40
+msgid "Create core pages"
+msgstr ""
+
+#: admin/views/settings-setup.php:40
+msgid "Creates Home, Competitions, Winners, How It Works, FAQ, Draw Results, Contact and placeholder legal pages, then sets Home as the static homepage."
+msgstr ""
+
+#: admin/views/settings-setup.php:41
+msgid "Create Recommended Pages"
+msgstr ""
+
+#: admin/views/settings-setup.php:43
+msgid "Create primary navigation"
+msgstr ""
+
+#: admin/views/settings-setup.php:43
+msgid "Builds a clean Home / Competitions / Winners / How It Works / FAQ menu from pages that already exist and assigns it to Primary Menu."
+msgstr ""
+
+#: admin/views/settings-setup.php:44
+msgid "Create Primary Menu"
+msgstr ""
+
+#: admin/views/settings-setup.php:50
+msgid "Core pages"
+msgstr ""
+
+#: admin/views/settings-setup.php:53
+msgid "Edit"
+msgstr ""
+
+#: admin/views/settings-social-proof.php:15
+msgid "Show small toast notifications when someone enters a competition. Requires the WPRaffles plugin."
+msgstr ""
+
+#: admin/views/settings-social-proof.php:18
+msgid "Enable social proof"
+msgstr ""
+
+#: admin/views/settings-social-proof.php:19
+msgid "Show toast notifications"
+msgstr ""
+
+#: admin/views/settings-social-proof.php:20
+msgid "Frequency (seconds)"
+msgstr ""
+
+#: admin/views/settings-social-proof.php:22
+msgid "How often to show a new toast (10–300 seconds)."
+msgstr ""
+
+#: admin/views/settings-social-proof.php:23
+msgid "Position"
+msgstr ""
+
+#: admin/views/settings-starter-sites.php:6
+msgid "Starter style applied. Your content was not changed."
+msgstr ""
+
+#: admin/views/settings-starter-sites.php:10
+msgid "Each starter applies the real theme preset plus sensible layout defaults. It does not import fake competitions or overwrite page content."
+msgstr ""
+
+#: admin/views/settings-starter-sites.php:15
+msgid "Current"
+msgstr ""
+
+#: admin/views/settings-starter-sites.php:16
+msgid "Use This Style"
+msgstr ""
+
+#: admin/views/settings-starter-sites.php:18
+msgid "Preview on my site"
+msgstr ""
+
+#: admin/views/settings-status.php:2
+msgid "A quick health check for the environment WPRaffle Theme depends on."
+msgstr ""
+
+#: admin/views/settings-status.php:5
+msgid "Support Report"
+msgstr ""
+
+#: admin/views/settings-status.php:6
+msgid "Download a plain-text environment and readiness report that can be attached to a support issue without exposing passwords or private customer data."
+msgstr ""
+
+#: admin/views/settings-status.php:7
+msgid "Download System Report"
+msgstr ""
+
+#: admin/views/settings-style.php:17
+msgid "Accent (Primary)"
+msgstr ""
+
+#: admin/views/settings-style.php:18
+msgid "Accent 2 (Secondary)"
+msgstr ""
+
+#: admin/views/settings-style.php:19
+msgid "Dark"
+msgstr ""
+
+#: admin/views/settings-style.php:20
+msgid "Light"
+msgstr ""
+
+#: admin/views/settings-style.php:21
+msgid "Success"
+msgstr ""
+
+#: admin/views/settings-style.php:22
+msgid "Danger"
+msgstr ""
+
+#: admin/views/settings-style.php:23
+msgid "Warning"
+msgstr ""
+
+#: admin/views/settings-style.php:24
+msgid "Body Text"
+msgstr ""
+
+#: admin/views/settings-style.php:28
+msgid "Pick colours to re-theme the whole site. These drive both the theme and the WPRaffles plugin components. Derived shades (darker, lighter, borders) are generated automatically."
+msgstr ""
+
+#: admin/views/settings-style.php:30
+msgid "Presets"
+msgstr ""
+
+#: admin/views/settings-style.php:46
+msgid "Custom Colours"
+msgstr ""
+
+#: admin/views/settings-templates.php:21
+#, php-format
+msgid "%d WPRaffle Elementor templates imported or updated."
+msgstr ""
+
+#: admin/views/settings-templates.php:24
+msgid "The template could not be imported. Check that Elementor is active and try again."
+msgstr ""
+
+#: admin/views/settings-templates.php:28
+msgid "Native WordPress templates"
+msgstr ""
+
+#: admin/views/settings-templates.php:29
+msgid "Fast, builder-free templates that inherit the active WPRaffle style automatically."
+msgstr ""
+
+#: admin/views/settings-templates.php:33
+msgid "Elementor Template Library"
+msgstr ""
+
+#: admin/views/settings-templates.php:34
+msgid "Import / Update Complete Library"
+msgstr ""
+
+#: admin/views/settings-templates.php:35
+msgid "Import any bundled design with one click. Re-importing updates WPRaffle-owned templates instead of creating duplicates."
+msgstr ""
+
+#: admin/views/settings-templates.php:35
+msgid "Activate Elementor to enable one-click imports. The native WPRaffle templates remain fully usable without it."
+msgstr ""
+
+#: admin/views/settings-templates.php:39
+#: admin/views/settings-templates.php:44
+msgid "Update"
+msgstr ""
+
+#: admin/views/settings-templates.php:39
+#: admin/views/settings-templates.php:44
+msgid "Import"
+msgstr ""
+
+#: admin/views/settings-templates.php:42
+msgid "Reusable sections"
+msgstr ""
+
+#: admin/views/settings-testimonials.php:16
+msgid "Add player testimonials / reviews. They appear on the homepage testimonials carousel (if enabled on the Homepage tab)."
+msgstr ""
+
+#: admin/views/settings-testimonials.php:28
+#: admin/views/settings-testimonials.php:55
+msgid "Name (e.g. John S.)"
+msgstr ""
+
+#: admin/views/settings-testimonials.php:31
+#: admin/views/settings-testimonials.php:56
+msgid "Testimonial / review text…"
+msgstr ""
+
+#: admin/views/settings-testimonials.php:34
+#: admin/views/settings-testimonials.php:57
+msgid "Photo URL (optional)"
+msgstr ""
+
+#: admin/views/settings-testimonials.php:47
+msgid "Add Testimonial"
+msgstr ""
+
+#: admin/views/settings-tools.php:2
+msgid "Theme settings imported successfully."
+msgstr ""
+
+#: admin/views/settings-tools.php:3
+msgid "The settings file could not be imported. Check that it is a WPRaffle Theme JSON export."
+msgstr ""
+
+#: admin/views/settings-tools.php:6
+msgid "Export settings"
+msgstr ""
+
+#: admin/views/settings-tools.php:6
+msgid "Download the current theme configuration as JSON for staging, backup or another WPRaffle site."
+msgstr ""
+
+#: admin/views/settings-tools.php:6
+msgid "Download Settings JSON"
+msgstr ""
+
+#: admin/views/settings-tools.php:7
+msgid "Import settings"
+msgstr ""
+
+#: admin/views/settings-tools.php:7
+msgid "Restore a WPRaffle Theme JSON export. Existing theme settings will be replaced, but posts, products and competition data are untouched."
+msgstr ""
+
+#: admin/views/settings-tools.php:7
+msgid "Import Settings"
+msgstr ""
+
+#: admin/views/settings-tools.php:9
+msgid "Developer shortcuts"
+msgstr ""
+
+#: admin/views/settings-tools.php:9
+#: inc/class-wpraffle-theme-settings.php:590
+msgid "Custom Code"
+msgstr ""
+
+#: admin/views/settings-tools.php:9
+msgid "CSS and JavaScript overrides."
+msgstr ""
+
+#: admin/views/settings-tools.php:9
+msgid "Optimisation"
+msgstr ""
+
+#: admin/views/settings-tools.php:9
+msgid "Asset and performance controls."
+msgstr ""
+
+#: admin/views/settings-tools.php:9
+msgid "Environment and dependency checks."
+msgstr ""
+
+#: admin/views/settings-tools.php:11
+msgid "Child Theme Generator"
+msgstr ""
+
+#: admin/views/settings-tools.php:12
+msgid "Download a clean WPRaffle child theme for update-safe PHP and CSS customisations."
+msgstr ""
+
+#: admin/views/settings-tools.php:15
+msgid "Child theme name"
+msgstr ""
+
+#: admin/views/settings-tools.php:16
+msgid "Download Child Theme ZIP"
+msgstr ""
+
+#: admin/views/settings-typography.php:27
+msgid "Choose the fonts and type scale for the whole site. Google Fonts are loaded dynamically — picks marked \"(no load)\" use system fonts."
+msgstr ""
+
+#: admin/views/settings-typography.php:29
+msgid "Font Families"
+msgstr ""
+
+#: admin/views/settings-typography.php:37
+#: admin/views/settings-typography.php:61
+msgid "Body"
+msgstr ""
+
+#: admin/views/settings-typography.php:43
+msgid "Heading weight"
+msgstr ""
+
+#: admin/views/settings-typography.php:49
+msgid "Body weight"
+msgstr ""
+
+#: admin/views/settings-typography.php:57
+msgid "Type Scale (px)"
+msgstr ""
+
+#: admin/views/settings-typography.php:62
+msgid "Heading 6"
+msgstr ""
+
+#: admin/views/settings-typography.php:63
+msgid "Heading 5"
+msgstr ""
+
+#: admin/views/settings-typography.php:64
+msgid "Heading 4"
+msgstr ""
+
+#: admin/views/settings-typography.php:65
+msgid "Heading 3"
+msgstr ""
+
+#: admin/views/settings-typography.php:66
+msgid "Heading 2"
+msgstr ""
+
+#: admin/views/settings-typography.php:67
+msgid "Heading 1"
+msgstr ""
+
+#: admin/views/settings-typography.php:74
+msgid "Letter spacing"
+msgstr ""
+
+#: admin/views/settings-typography.php:76
+msgid "Body line height"
+msgstr ""
+
+#: archive.php:37
+#: comments.php:36
+#: index.php:30
+#: search.php:36
+#: template-parts/active-competitions.php:40
+msgid "Previous"
+msgstr ""
+
+#: archive.php:38
+#: comments.php:36
+#: index.php:31
+#: search.php:37
+#: template-parts/active-competitions.php:40
+msgid "Next"
+msgstr ""
+
+#. translators: %s: comment count.
+#: comments.php:22
+#, php-format
+msgid "%s Comment"
+msgid_plural "%s Comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: comments.php:43
+msgid "Leave a Comment"
+msgstr ""
+
+#: header.php:52
+msgid "Skip to content"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:55
+msgid "Welcome to WPRaffle Theme."
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:55
+msgid "Your competition-site control centre is ready."
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:56
+msgid "Open Theme Setup"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:64
+msgid "Home"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:69
+#: template-parts/active-competitions.php:12
+#: template-parts/header.php:39
+msgid "Competitions"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:89
+msgid "Draw Results"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:94
+msgid "Instant Wins"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:99
+msgid "About"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:104
+msgid "Contact"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:109
+msgid "Terms & Conditions"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:114
+msgid "Privacy Policy"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:119
+msgid "Responsible Play"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:134
+msgid "WooCommerce active"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:136
+msgid "Required for products, basket, checkout and customer accounts."
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:139
+msgid "WPRaffle active"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:141
+msgid "Adds competition-specific functionality and live raffle data."
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:144
+msgid "Homepage configured"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:146
+msgid "A static homepage gives the theme full control over the landing experience."
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:150
+msgid "Primary menu assigned"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:152
+msgid "Create or assign a menu to the Primary Menu location."
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:155
+msgid "Logo configured"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:157
+msgid "A custom logo completes the branded header and login experience."
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:160
+msgid "Pretty permalinks enabled"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:162
+msgid "Recommended for clean competition and page URLs."
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:168
+msgid "WPRaffle database ready"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:170
+msgid "Core raffle and ticket tables are present."
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:173
+msgid "Competition content available"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:175
+msgid "Add at least one competition so cards and templates can be previewed with real data."
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:181
+msgid "WooCommerce pages configured"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:183
+msgid "Shop, basket, checkout and account pages are assigned and published."
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:266
+msgid "Brand identity configured"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:268
+msgid "A site title or custom logo is available."
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:271
+msgid "Visual style selected"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:273
+msgid "A valid WPRaffle design preset is active."
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:276
+msgid "Core pages configured"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:278
+msgid "Home, Competitions, Winners, How It Works and FAQ exist and a static homepage is selected."
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:281
+msgid "Primary navigation assigned"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:283
+msgid "A menu is assigned to the Primary Menu location."
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:309
+#: inc/class-wpraffle-theme-settings.php:328
+msgid "Jackpot"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:310
+msgid "Cash, instant wins and mixed prizes"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:311
+msgid "Loud red and yellow, a next-draw hero, two-up cards and a bright instant-wins board. Self-hosted fonts."
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:315
+#: inc/class-wpraffle-theme-settings.php:341
+msgid "Motor"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:316
+msgid "Cars and bikes"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:317
+msgid "Near-black showroom, full-width prize photography, square edges and orange actions. Self-hosted fonts."
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:321
+#: inc/class-wpraffle-theme-settings.php:354
+msgid "Fairway"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:322
+msgid "Golf and sporting prizes"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:323
+msgid "Clubhouse green and gold on cream, centred headings and two-up cards. Self-hosted fonts."
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:327
+#: inc/class-wpraffle-theme-settings.php:367
+msgid "Maison"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:328
+msgid "Watches and luxury"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:329
+msgid "Quiet ivory gallery, fine serif type, one prize at a time and thin progress lines. Self-hosted fonts."
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:333
+#: inc/class-wpraffle-theme-settings.php:380
+msgid "Residence"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:334
+msgid "House draws"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:335
+msgid "Navy and saffron with an editorial serif, roomy sections for a story-led draw. Self-hosted fonts."
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:339
+#: inc/class-wpraffle-theme-settings.php:393
+msgid "Arcade"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:340
+msgid "Tech and gaming"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:341
+msgid "Loud neon on deep navy with pixel headings and chunky cards. Self-hosted fonts."
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:345
+#: inc/class-wpraffle-theme-control-center.php:630
+msgid "WPRaffle"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:346
+msgid "Bold modern competition site"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:347
+msgid "The balanced all-purpose WPRaffle look with strong yellow conversion accents."
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:351
+#: inc/class-wpraffle-theme-settings.php:419
+msgid "Golf"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:352
+msgid "Premium golf competitions"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:353
+msgid "Clubhouse greens, fairway details and competition-first cards for golf prizes."
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:358
+msgid "Automotive giveaway platform"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:359
+msgid "Graphite showroom surfaces, racing accents and telemetry-inspired competition UI."
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:363
+msgid "Gaming"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:364
+msgid "Gaming and arcade competitions"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:365
+msgid "RGB gaming energy, HUD progress and arcade details for gaming and hobby prizes."
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:369
+#: inc/class-wpraffle-theme-settings.php:406
+msgid "Diamond"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:370
+msgid "Premium black and gold"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:371
+msgid "Gold-led premium competition styling with strong winner and trust presentation."
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:375
+#: inc/class-wpraffle-theme-settings.php:458
+msgid "Elite"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:376
+msgid "High-ticket luxury competitions"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:377
+msgid "Restrained obsidian, platinum and champagne styling for homes, supercars and watches."
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:385
+msgid "You do not have permission to perform this action."
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:412
+msgid "Replace this placeholder with your business-specific content. This theme does not provide legal advice or legally sufficient terms."
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:443
+msgid "WPRaffle Primary"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:491
+msgid "You do not have permission to install plugins."
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:626
+msgid "WordPress"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:627
+msgid "PHP"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:629
+msgid "WooCommerce"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:629
+#: inc/class-wpraffle-theme-control-center.php:630
+msgid "Not active"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:630
+msgid "Legacy / active"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:631
+msgid "Elementor"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:631
+msgid "Optional / inactive"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:632
+msgid "HTTPS"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:632
+msgid "Enabled"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:632
+msgid "Not detected"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:633
+msgid "Memory limit"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:634
+msgid "Permalinks"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:634
+msgid "Plain"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:674
+msgid "WPRaffle Child"
+msgstr ""
+
+#. translators: %d: number of the saved look.
+#: inc/class-wpraffle-theme-customise.php:80
+#, php-format
+msgid "Look %d"
+msgstr ""
+
+#: inc/class-wpraffle-theme-customise.php:94
+#: inc/class-wpraffle-theme-preview.php:45
+msgid "Administrator access required."
+msgstr ""
+
+#. translators: %d: photo number.
+#: inc/class-wpraffle-theme-design-content.php:39
+#, php-format
+msgid "Photo %d"
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:57
+#: inc/class-wpraffle-theme-design-content.php:107
+msgid "Bonus prizes"
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:73
+msgid "What you win"
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:74
+msgid "The car"
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:75
+#: template-parts/designs/fairway.php:26
+msgid "What's in the bag"
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:76
+msgid "The piece"
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:77
+msgid "The property"
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:78
+msgid "Full spec"
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:98
+msgid "Theme details (optional)"
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:102
+msgid "Short line"
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:103
+msgid "e.g. Full service history, two keys"
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:104
+msgid "Key facts"
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:106
+msgid "One per line as Name | Value. Shown as the spec strip, \"what's in the bag\" or property facts, depending on the theme."
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:108
+msgid "£1,000 cash | Enter by 31 January"
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:109
+msgid "Prize | Condition, one per line, for early-bird or bonus prizes. These are shown only: you draw and award them yourself, so put the rules in the competition terms."
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:110
+msgid "Story sections"
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:111
+msgid "Mornings by the water | Full-width doors open on to the terrace."
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:112
+msgid "Heading | Text, one per line. The Residence homepage pairs each with one of your extra photos."
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:113
+msgid "More photos"
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:114
+msgid "One image address per line"
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:115
+msgid "Floor plan image"
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:212
+#: template-parts/designs/fairway.php:57
+msgid "Winner"
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:272
+#: template-parts/countdown.php:30
+#: template-parts/hero-showcase.php:57
+msgid "Days"
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:272
+#: template-parts/countdown.php:31
+#: template-parts/hero-showcase.php:58
+msgid "Hrs"
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:272
+#: template-parts/countdown.php:32
+#: template-parts/hero-showcase.php:59
+msgid "Mins"
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:272
+#: template-parts/countdown.php:33
+#: template-parts/hero-showcase.php:60
+msgid "Secs"
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:280
+#: template-parts/hero-showcase.php:66
+msgid "Tickets sold"
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:310
+msgid "Filter competitions"
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:310
+msgid "All"
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:320
+msgid "Pick a competition"
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:321
+msgid "Answer the question, or post free"
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:322
+msgid "Watch the draw and check it"
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:331
+msgid "Tour"
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:338
+msgid "Photos"
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:341
+msgid "Floor plan"
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:343
+msgid "No purchase necessary: a free postal entry route is available for every draw."
+msgstr ""
+
+#: inc/class-wpraffle-theme-design-content.php:347
+msgid "Rules"
+msgstr ""
+
+#. translators: %d: percent.
+#: inc/class-wpraffle-theme-designs.php:90
+#: template-parts/designs/fairway.php:46
+msgid "Enter now"
+msgstr ""
+
+#: inc/class-wpraffle-theme-elementor-importer.php:29
+msgid "Competition Archive"
+msgstr ""
+
+#: inc/class-wpraffle-theme-elementor-importer.php:30
+msgid "Single Competition"
+msgstr ""
+
+#: inc/class-wpraffle-theme-elementor-importer.php:31
+msgid "Single Charity"
+msgstr ""
+
+#: inc/class-wpraffle-theme-elementor-importer.php:32
+msgid "Basket"
+msgstr ""
+
+#: inc/class-wpraffle-theme-elementor-importer.php:33
+msgid "Checkout"
+msgstr ""
+
+#: inc/class-wpraffle-theme-elementor-importer.php:34
+#: inc/template-tags.php:302
+#: template-parts/header.php:40
+msgid "My Account"
+msgstr ""
+
+#: inc/class-wpraffle-theme-elementor-importer.php:35
+msgid "Search Results"
+msgstr ""
+
+#: inc/class-wpraffle-theme-elementor-importer.php:36
+#: inc/class-wpraffle-theme-settings.php:589
+msgid "404 Page"
+msgstr ""
+
+#: inc/class-wpraffle-theme-elementor-importer.php:40
+msgid "Winners Carousel"
+msgstr ""
+
+#: inc/class-wpraffle-theme-elementor-importer.php:44
+msgid "Stats"
+msgstr ""
+
+#: inc/class-wpraffle-theme-elementor-importer.php:46
+msgid "FAQ"
+msgstr ""
+
+#: inc/class-wpraffle-theme-elementor-importer.php:48
+msgid "Instant Payouts / Trust"
+msgstr ""
+
+#: inc/class-wpraffle-theme-elementor-importer.php:71
+msgid "Unknown WPRaffle Elementor template."
+msgstr ""
+
+#: inc/class-wpraffle-theme-elementor-importer.php:74
+msgid "Elementor must be active before templates can be imported."
+msgstr ""
+
+#: inc/class-wpraffle-theme-elementor-importer.php:78
+msgid "The bundled template file could not be read."
+msgstr ""
+
+#: inc/class-wpraffle-theme-elementor-importer.php:82
+msgid "The bundled Elementor template is invalid."
+msgstr ""
+
+#: inc/class-wpraffle-theme-elementor-importer.php:115
+#: inc/class-wpraffle-theme-elementor-importer.php:125
+msgid "Permission denied."
+msgstr ""
+
+#: inc/class-wpraffle-theme-elementor-tags.php:68
+msgid "Raffle ID (current product)"
+msgstr ""
+
+#: inc/class-wpraffle-theme-elementor-tags.php:84
+msgid "Ticket Price (current raffle)"
+msgstr ""
+
+#: inc/class-wpraffle-theme-elementor-tags.php:103
+msgid "Draw Date (current raffle)"
+msgstr ""
+
+#: inc/class-wpraffle-theme-elementor-tags.php:122
+msgid "Charity Total Raised"
+msgstr ""
+
+#: inc/class-wpraffle-theme-features.php:187
+msgid "recently"
+msgstr ""
+
+#: inc/class-wpraffle-theme-features.php:193
+msgid "Someone"
+msgstr ""
+
+#: inc/class-wpraffle-theme-features.php:227
+msgid "Version"
+msgstr ""
+
+#: inc/class-wpraffle-theme-features.php:229
+msgid "Update available!"
+msgstr ""
+
+#: inc/class-wpraffle-theme-features.php:236
+#: inc/class-wpraffle-theme-settings.php:518
+msgid "Theme Options"
+msgstr ""
+
+#: inc/class-wpraffle-theme-features.php:360
+#: template-parts/hero.php:146
+#: template-parts/hero.php:156
+#: template-parts/testimonials.php:44
+msgid "Trustpilot"
+msgstr ""
+
+#: inc/class-wpraffle-theme-features.php:383
+msgid "Back to top"
+msgstr ""
+
+#: inc/class-wpraffle-theme-features.php:384
+msgid "Quick view"
+msgstr ""
+
+#: inc/class-wpraffle-theme-features.php:385
+#: template-parts/countdown.php:36
+#: template-parts/featured-competition.php:113
+#: template-parts/mobile-cta.php:16
+#: template-parts/sticky-entry-bar.php:38
+msgid "Enter Now"
+msgstr ""
+
+#: inc/class-wpraffle-theme-features.php:386
+#: template-parts/quickview-modal.php:34
+msgid "Loading…"
+msgstr ""
+
+#: inc/class-wpraffle-theme-features.php:387
+#: template-parts/active-competitions.php:34
+msgid "Retry"
+msgstr ""
+
+#: inc/class-wpraffle-theme-features.php:388
+msgid "Loading competition…"
+msgstr ""
+
+#: inc/class-wpraffle-theme-features.php:389
+msgid "Could not load this competition."
+msgstr ""
+
+#: inc/class-wpraffle-theme-features.php:406
+msgid "Chat on WhatsApp"
+msgstr ""
+
+#: inc/class-wpraffle-theme-features.php:411
+#: inc/class-wpraffle-theme-features.php:418
+msgid "Live chat"
+msgstr ""
+
+#: inc/class-wpraffle-theme-integration.php:157
+msgid "Colour styling is managed by the WPRaffle Theme — see Appearance → Theme Options → Style."
+msgstr ""
+
+#: inc/class-wpraffle-theme-integration.php:159
+msgid "Go to Theme Options"
+msgstr ""
+
+#: inc/class-wpraffle-theme-preview.php:49
+msgid "Unknown theme."
+msgstr ""
+
+#: inc/class-wpraffle-theme-preview.php:78
+msgid "Preview unsaved changes"
+msgstr ""
+
+#: inc/class-wpraffle-theme-preview.php:78
+msgid "Refresh the preview to view changes without publishing. The private preview expires after 15 minutes."
+msgstr ""
+
+#: inc/class-wpraffle-theme-preview.php:78
+msgid "Refresh live preview"
+msgstr ""
+
+#: inc/class-wpraffle-theme-preview.php:78
+msgid "Homepage preview"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:315
+msgid "Default"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:432
+msgid "Car"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:445
+msgid "Retro"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:517
+msgid "WPRaffle Theme Options"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:540
+msgid "Customise, live preview, theme, colours, fonts, homepage order, saved looks"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:541
+msgid "Style, colours, presets, branding, theme variation"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:542
+msgid "Typography, fonts, headings, body text, font size"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:543
+msgid "Header, navigation, mobile menu, sticky header, dark mode"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:544
+msgid "Footer, newsletter, Instagram, footer CTA"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:545
+msgid "Competition cards, product cards, grid, progress, image ratio"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:546
+msgid "Homepage, hero, winners, sections, live draw, featured competition"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:547
+msgid "Elementor templates, template library, header template, footer template"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:548
+msgid "Recommended plugins, WooCommerce, WPRaffle, Elementor, Pro Elements, plugin manager"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:549
+msgid "Setup, pages, menus, onboarding, recommended pages"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:550
+msgid "Tools, export, import, backup, child theme, developer"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:551
+msgid "System status, diagnostics, report, WooCommerce, WPRaffle, PHP"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:567
+msgid "Dashboard"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:568
+msgid "Customise"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:569
+msgid "Setup"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:573
+msgid "Style"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:574
+msgid "Typography"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:575
+msgid "Buttons"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:578
+msgid "Product Cards"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:580
+msgid "Blog"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:581
+#: inc/class-wpraffle-theme-settings.php:636
+msgid "Content"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:584
+msgid "Promo Bar"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:585
+msgid "Social Proof"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:586
+msgid "Age Gate"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:587
+msgid "Maintenance"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:588
+msgid "Login Page"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:591
+msgid "Optimization"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:592
+msgid "Advanced"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:593
+msgid "Features"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:594
+msgid "Tools"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:633
+#: inc/class-wpraffle-theme-settings.php:655
+msgid "Control Centre"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:634
+msgid "Design"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:635
+msgid "Pages"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:637
+msgid "Marketing"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:638
+msgid "Developer"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:645
+#: inc/class-wpraffle-theme-settings.php:691
+msgid "Settings"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:661
+msgid "Find a setting…"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:719
+msgid "Save Changes"
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:736
+msgid "Settings saved."
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:739
+msgid "Preset applied. Save changes to confirm."
+msgstr ""
+
+#: inc/class-wpraffle-theme-settings.php:742
+msgid "All settings have been reset to defaults."
+msgstr ""
+
+#: inc/class-wpraffle-theme-setup.php:90
+msgid "Primary Menu"
+msgstr ""
+
+#: inc/class-wpraffle-theme-setup.php:91
+msgid "Top Bar Menu"
+msgstr ""
+
+#: inc/class-wpraffle-theme-setup.php:92
+msgid "Footer Menu"
+msgstr ""
+
+#: inc/class-wpraffle-theme-setup.php:93
+msgid "Mobile Menu"
+msgstr ""
+
+#: inc/class-wpraffle-theme-setup.php:94
+msgid "Account Menu"
+msgstr ""
+
+#: inc/class-wpraffle-theme-setup.php:205
+msgid "Blog Sidebar"
+msgstr ""
+
+#: inc/class-wpraffle-theme-setup.php:207
+msgid "Widgets shown alongside blog posts and archives."
+msgstr ""
+
+#: inc/class-wpraffle-theme-setup.php:215
+msgid "Footer Column 1"
+msgstr ""
+
+#: inc/class-wpraffle-theme-setup.php:223
+msgid "Footer Column 2"
+msgstr ""
+
+#: inc/class-wpraffle-theme-setup.php:231
+msgid "Footer Column 3"
+msgstr ""
+
+#: inc/class-wpraffle-theme-setup.php:241
+msgid "Before Homepage Sections"
+msgstr ""
+
+#: inc/class-wpraffle-theme-setup.php:243
+msgid "Appears above the first homepage section (great for promo banners)."
+msgstr ""
+
+#: inc/class-wpraffle-theme-setup.php:250
+msgid "After Hero"
+msgstr ""
+
+#: inc/class-wpraffle-theme-setup.php:252
+msgid "Appears directly after the homepage hero."
+msgstr ""
+
+#: inc/class-wpraffle-theme-setup.php:257
+msgid "Before Competitions"
+msgstr ""
+
+#: inc/class-wpraffle-theme-setup.php:259
+msgid "Appears above the Active Competitions section."
+msgstr ""
+
+#: inc/class-wpraffle-theme-setup.php:264
+msgid "After Homepage Sections"
+msgstr ""
+
+#: inc/class-wpraffle-theme-setup.php:266
+msgid "Appears after the last homepage section (above the footer)."
+msgstr ""
+
+#: inc/class-wpraffle-theme-updater.php:246
+msgid "A premium WordPress theme for the WPRaffles plugin."
+msgstr ""
+
+#: inc/class-wpraffle-theme-woocommerce.php:103
+msgid "Prefer not to pay? Enter free by post →"
+msgstr ""
+
+#: inc/template-tags.php:281
+msgid "View cart"
+msgstr ""
+
+#: inc/template-tags.php:302
+msgid "Login"
+msgstr ""
+
+#: inc/template-tags.php:395
+msgid "Main Prize Winner"
+msgstr ""
+
+#: inc/template-tags.php:396
+msgid "Instant Winner"
+msgstr ""
+
+#. translators: %1$s: year, %2$s: site name.
+#: inc/template-tags.php:415
+#, php-format
+msgid "© %1$s %2$s. All rights reserved."
+msgstr ""
+
+#. Template Name of the theme
+msgid "WPRaffle — About"
+msgstr ""
+
+#: page-about.php:12
+msgid "About us"
+msgstr ""
+
+#. Template Name of the theme
+msgid "WPRaffle — Charities"
+msgstr ""
+
+#: page-charities.php:12
+msgid "Giving back"
+msgstr ""
+
+#: page-charities.php:12
+msgid "Every ticket purchased helps support great causes."
+msgstr ""
+
+#: page-charities.php:16
+msgid "Total raised"
+msgstr ""
+
+#: page-charities.php:19
+msgid "Charities will appear here."
+msgstr ""
+
+#: page-charities.php:19
+msgid "Activate WPRaffle to display supported charities."
+msgstr ""
+
+#. Template Name of the theme
+msgid "WPRaffle — Competitions"
+msgstr ""
+
+#: page-competitions.php:11
+#: page.php:22
+msgid "Choose your next competition"
+msgstr ""
+
+#. Template Name of the theme
+msgid "WPRaffle — Contact"
+msgstr ""
+
+#: page-contact.php:11
+msgid "We are here to help"
+msgstr ""
+
+#: page-contact.php:12
+msgid "Add your contact form or support details."
+msgstr ""
+
+#: page-contact.php:12
+msgid "Edit this page and insert a form block, shortcode or your preferred contact details."
+msgstr ""
+
+#. Template Name of the theme
+msgid "WPRaffle — Draw Results"
+msgstr ""
+
+#: page-draw-results.php:11
+msgid "Verified winners and completed competitions"
+msgstr ""
+
+#: page-draw-results.php:17
+msgid "Draw results will appear here."
+msgstr ""
+
+#: page-draw-results.php:17
+msgid "Publish completed competitions or add your preferred results content to this page."
+msgstr ""
+
+#. Template Name of the theme
+msgid "WPRaffle — FAQ"
+msgstr ""
+
+#: page-faq.php:11
+msgid "Help centre"
+msgstr ""
+
+#. Template Name of the theme
+msgid "WPRaffle — Full Width"
+msgstr ""
+
+#: page-full-width.php:12
+msgid "Discover more"
+msgstr ""
+
+#. Template Name of the theme
+msgid "WPRaffle — How It Works"
+msgstr ""
+
+#: page-how-it-works.php:11
+msgid "Simple. Transparent. Built for competitions."
+msgstr ""
+
+#. Template Name of the theme
+msgid "WPRaffle — Instant Wins"
+msgstr ""
+
+#: page-instant-wins.php:12
+msgid "Instant wins"
+msgstr ""
+
+#: page-instant-wins.php:12
+msgid "Explore competitions with prizes that can be won instantly."
+msgstr ""
+
+#: page-instant-wins.php:15
+msgid "Instant-win competitions will appear here."
+msgstr ""
+
+#: page-instant-wins.php:15
+msgid "Activate WPRaffle and publish an instant-win competition."
+msgstr ""
+
+#. Template Name of the theme
+msgid "WPRaffle — Legal & Policy"
+msgstr ""
+
+#: page-legal.php:11
+msgid "Policy"
+msgstr ""
+
+#: page-legal.php:11
+#, php-format
+msgid "Last updated %s"
+msgstr ""
+
+#. Template Name of the theme
+msgid "WPRaffle — Winners"
+msgstr ""
+
+#: page-winners.php:12
+msgid "Real winners"
+msgstr ""
+
+#: page-winners.php:12
+#: template-parts/winners-carousel.php:24
+msgid "Real prizes, real people, paid out instantly."
+msgstr ""
+
+#: page-winners.php:17
+msgid "All draw results"
+msgstr ""
+
+#: page-winners.php:22
+msgid "Winners will appear here."
+msgstr ""
+
+#: page-winners.php:22
+msgid "Activate WPRaffle and complete a competition to populate the winners wall."
+msgstr ""
+
+#: page.php:27
+msgid "Explore prizes and review entry details."
+msgstr ""
+
+#. translators: %s: search query.
+#: search.php:20
+#, php-format
+msgid "Search results for: %s"
+msgstr ""
+
+#: searchform.php:13
+msgid "Search for:"
+msgstr ""
+
+#: searchform.php:15
+msgid "Search…"
+msgstr ""
+
+#: searchform.php:16
+#: template-parts/search-toggle.php:12
+msgid "Search"
+msgstr ""
+
+#: template-parts/active-competitions.php:12
+msgid "Find your next competition."
+msgstr ""
+
+#: template-parts/active-competitions.php:12
+msgid "View all competitions"
+msgstr ""
+
+#: template-parts/active-competitions.php:14
+msgid "Competition filters"
+msgstr ""
+
+#: template-parts/active-competitions.php:14
+msgid "Loading competitions…"
+msgstr ""
+
+#: template-parts/active-competitions.php:14
+msgid "Could not update results. Previous results are still shown."
+msgstr ""
+
+#: template-parts/active-competitions.php:14
+msgid "No competitions match these filters."
+msgstr ""
+
+#: template-parts/active-competitions.php:14
+#: template-parts/active-competitions.php:27
+msgid "Clear filters"
+msgstr ""
+
+#: template-parts/active-competitions.php:14
+#, php-format
+msgid "%d competitions found."
+msgstr ""
+
+#: template-parts/active-competitions.php:14
+#: template-parts/active-competitions.php:40
+#, php-format
+msgid "Page %d of %d"
+msgstr ""
+
+#: template-parts/active-competitions.php:14
+msgid "Remove filter:"
+msgstr ""
+
+#: template-parts/active-competitions.php:18
+msgid "Status"
+msgstr ""
+
+#: template-parts/active-competitions.php:18
+msgid "Open"
+msgstr ""
+
+#: template-parts/active-competitions.php:18
+msgid "Upcoming"
+msgstr ""
+
+#: template-parts/active-competitions.php:18
+msgid "Ended"
+msgstr ""
+
+#: template-parts/active-competitions.php:19
+msgid "Closing"
+msgstr ""
+
+#: template-parts/active-competitions.php:19
+msgid "Any date"
+msgstr ""
+
+#: template-parts/active-competitions.php:19
+msgid "Within 24 hours"
+msgstr ""
+
+#: template-parts/active-competitions.php:19
+msgid "Within 7 days"
+msgstr ""
+
+#: template-parts/active-competitions.php:20
+msgid "Availability"
+msgstr ""
+
+#: template-parts/active-competitions.php:20
+msgid "Any availability"
+msgstr ""
+
+#: template-parts/active-competitions.php:20
+msgid "Tickets remaining"
+msgstr ""
+
+#: template-parts/active-competitions.php:20
+msgid "Sold out"
+msgstr ""
+
+#: template-parts/active-competitions.php:21
+msgid "Sort by"
+msgstr ""
+
+#: template-parts/active-competitions.php:21
+msgid "Newest"
+msgstr ""
+
+#: template-parts/active-competitions.php:21
+msgid "Closing soon"
+msgstr ""
+
+#: template-parts/active-competitions.php:21
+msgid "Price: low to high"
+msgstr ""
+
+#: template-parts/active-competitions.php:21
+msgid "Price: high to low"
+msgstr ""
+
+#: template-parts/active-competitions.php:21
+msgid "Fewest tickets remaining"
+msgstr ""
+
+#: template-parts/active-competitions.php:27
+msgid "Apply filters"
+msgstr ""
+
+#: template-parts/active-competitions.php:28
+msgid "Filters"
+msgstr ""
+
+#: template-parts/active-competitions.php:29
+msgid "Category"
+msgstr ""
+
+#: template-parts/active-competitions.php:29
+msgid "All categories"
+msgstr ""
+
+#: template-parts/active-competitions.php:30
+msgid "Minimum price"
+msgstr ""
+
+#: template-parts/active-competitions.php:30
+msgid "Maximum price"
+msgstr ""
+
+#: template-parts/active-competitions.php:32
+msgid "Selected filters"
+msgstr ""
+
+#: template-parts/active-competitions.php:39
+msgid "No competitions match these filters. Clear filters or try a wider price range."
+msgstr ""
+
+#: template-parts/active-competitions.php:40
+msgid "Competition pages"
+msgstr ""
+
+#: template-parts/active-competitions.php:40
+msgid "Competition pages without JavaScript"
+msgstr ""
+
+#: template-parts/active-competitions.php:43
+msgid "Activate WPRaffle and WooCommerce to show competitions."
+msgstr ""
+
+#: template-parts/charity-donations.php:17
+msgid "Supporting Great Causes"
+msgstr ""
+
+#: template-parts/charity-donations.php:18
+msgid "See the causes supported by participating competitions."
+msgstr ""
+
+#: template-parts/charity-donations.php:20
+msgid "View all charities"
+msgstr ""
+
+#: template-parts/charity-donations.php:24
+msgid "Giving Back"
+msgstr ""
+
+#: template-parts/charity-donations.php:26
+#: template-parts/hero.php:155
+#: template-parts/stats-counter.php:31
+msgid "Raised for Charity"
+msgstr ""
+
+#: template-parts/charity-donations.php:34
+msgid "Activate the WPRaffles plugin to show the charities you support."
+msgstr ""
+
+#: template-parts/content-none.php:15
+msgid "Nothing found"
+msgstr ""
+
+#: template-parts/content-none.php:16
+msgid "No content matches your search. Try again with different keywords."
+msgstr ""
+
+#. translators: %s: privacy policy link.
+#: template-parts/content.php:30
+#: template-parts/cookie-consent.php:37
+msgid "Read more"
+msgstr ""
+
+#: template-parts/cookie-consent.php:32
+msgid "Cookie consent"
+msgstr ""
+
+#: template-parts/cookie-consent.php:44
+msgid "Reject"
+msgstr ""
+
+#: template-parts/cookie-consent.php:45
+msgid "Accept"
+msgstr ""
+
+#: template-parts/countdown.php:27
+msgid "Next Draw"
+msgstr ""
+
+#: template-parts/countdown.php:28
+msgid "Closing Soon"
+msgstr ""
+
+#. translators: %s: draw time.
+#: template-parts/designs/arcade.php:19
+#, php-format
+msgid "★ Next draw %s ★ Free entry route ★"
+msgstr ""
+
+#. translators: %s: amount.
+#: template-parts/designs/arcade.php:25
+#, php-format
+msgid "or %s"
+msgstr ""
+
+#. translators: %s: price.
+#: template-parts/designs/arcade.php:26
+#, php-format
+msgid "Press start · %s"
+msgstr ""
+
+#: template-parts/designs/arcade.php:31
+msgid "Next draw"
+msgstr ""
+
+#: template-parts/designs/arcade.php:33
+msgid "Watch"
+msgstr ""
+
+#: template-parts/designs/arcade.php:38
+msgid "All drops"
+msgstr ""
+
+#: template-parts/designs/arcade.php:44
+msgid "Last"
+msgstr ""
+
+#: template-parts/designs/arcade.php:44
+msgid "Hot"
+msgstr ""
+
+#: template-parts/designs/arcade.php:44
+msgid "New"
+msgstr ""
+
+#. translators: %d: percent.
+#. translators: %d: percent sold.
+#: template-parts/designs/arcade.php:50
+#: template-parts/designs/fairway.php:45
+#: template-parts/designs/jackpot.php:33
+#, php-format
+msgid "%d%% sold"
+msgstr ""
+
+#. translators: %d: percent.
+#: template-parts/designs/arcade.php:50
+msgid "Play"
+msgstr ""
+
+#: template-parts/designs/arcade.php:54
+#: template-parts/designs/fairway.php:50
+#: template-parts/designs/jackpot.php:40
+#: template-parts/designs/motor.php:53
+msgid "All competitions"
+msgstr ""
+
+#: template-parts/designs/arcade.php:58
+msgid "How to play"
+msgstr ""
+
+#: template-parts/designs/arcade.php:63
+msgid "Instant loot"
+msgstr ""
+
+#. translators: %d: left.
+#: template-parts/designs/arcade.php:64
+#, php-format
+msgid "%d left"
+msgstr ""
+
+#. translators: %d: left.
+#: template-parts/designs/arcade.php:64
+msgid "All won"
+msgstr ""
+
+#: template-parts/designs/arcade.php:72
+msgid "High scores"
+msgstr ""
+
+#: template-parts/designs/fairway.php:21
+msgid "This week at the clubhouse"
+msgstr ""
+
+#. translators: 1: price, 2: cash.
+#: template-parts/designs/fairway.php:29
+#, php-format
+msgid "%1$s a ticket · or %2$s cash"
+msgstr ""
+
+#. translators: %s: price.
+#: template-parts/designs/fairway.php:29
+#, php-format
+msgid "%s a ticket"
+msgstr ""
+
+#: template-parts/designs/fairway.php:31
+msgid "Enter the draw"
+msgstr ""
+
+#: template-parts/designs/fairway.php:35
+msgid "On the tee"
+msgstr ""
+
+#: template-parts/designs/fairway.php:56
+msgid "Honours board"
+msgstr ""
+
+#: template-parts/designs/fairway.php:57
+msgid "Prize"
+msgstr ""
+
+#: template-parts/designs/fairway.php:57
+msgid "Ticket"
+msgstr ""
+
+#. translators: %s: draw time.
+#: template-parts/designs/jackpot.php:19
+#, php-format
+msgid "Next draw · %s · Free postal entry"
+msgstr ""
+
+#: template-parts/designs/jackpot.php:24
+msgid "Drawn next"
+msgstr ""
+
+#. translators: %d: percent sold.
+#: template-parts/designs/jackpot.php:34
+#: template-parts/designs/motor.php:48
+#: template-parts/mobile-cta.php:19
+msgid "Enter"
+msgstr ""
+
+#: template-parts/designs/jackpot.php:39
+msgid "New competitions are on the way."
+msgstr ""
+
+#: template-parts/designs/jackpot.php:51
+msgid "Just won"
+msgstr ""
+
+#: template-parts/designs/jackpot.php:53
+msgid "See all winners"
+msgstr ""
+
+#. translators: 1: competition number, 2: draw date.
+#: template-parts/designs/maison.php:23
+#, php-format
+msgid "Draw No. %1$d · %2$s"
+msgstr ""
+
+#. translators: %s: price.
+#: template-parts/designs/maison.php:26
+#, php-format
+msgid "Enter · %s"
+msgstr ""
+
+#: template-parts/designs/maison.php:31
+msgid "The collection"
+msgstr ""
+
+#. translators: %s: tickets left.
+#: template-parts/designs/maison.php:39
+#, php-format
+msgid "%s remaining"
+msgstr ""
+
+#. translators: %s: tickets left.
+#: template-parts/designs/maison.php:40
+msgid "View"
+msgstr ""
+
+#: template-parts/designs/maison.php:44
+msgid "View all"
+msgstr ""
+
+#: template-parts/designs/maison.php:49
+msgid "Most recent recipient"
+msgstr ""
+
+#. translators: 1: prize, 2: ticket.
+#: template-parts/designs/maison.php:51
+#, php-format
+msgid "%1$s · ticket %2$s"
+msgstr ""
+
+#. translators: 1: prize, 2: ticket.
+#: template-parts/designs/maison.php:52
+#: template-parts/designs/motor.php:62
+msgid "All winners"
+msgstr ""
+
+#. translators: %s: draw time.
+#: template-parts/designs/motor.php:23
+#, php-format
+msgid "Ends %s"
+msgstr ""
+
+#. translators: %s: amount.
+#. translators: %s: cash alternative amount.
+#: template-parts/designs/motor.php:25
+#: template-parts/hero-showcase.php:42
+#, php-format
+msgid "or %s cash"
+msgstr ""
+
+#. translators: %s: price.
+#: template-parts/designs/motor.php:32
+#: template-parts/designs/residence.php:25
+#, php-format
+msgid "Enter from %s"
+msgstr ""
+
+#: template-parts/designs/motor.php:38
+msgid "On the forecourt"
+msgstr ""
+
+#. translators: %s: draw day.
+#: template-parts/designs/motor.php:46
+#, php-format
+msgid "Draw %s"
+msgstr ""
+
+#. translators: %d: percent sold.
+#: template-parts/designs/motor.php:48
+#, php-format
+msgid "per entry · %d%% sold"
+msgstr ""
+
+#: template-parts/designs/motor.php:59
+msgid "Handed over"
+msgstr ""
+
+#. translators: 1: winner, 2: prize, 3: ticket.
+#: template-parts/designs/motor.php:60
+#, php-format
+msgid "%1$s · %2$s · Ticket %3$s"
+msgstr ""
+
+#. translators: 1: winner, 2: prize, 3: ticket.
+#: template-parts/designs/motor.php:61
+#: template-parts/winner-card.php:61
+#: template-parts/winner-card.php:81
+msgid "Watch the draw"
+msgstr ""
+
+#. translators: %s: amount.
+#: template-parts/designs/residence.php:24
+#, php-format
+msgid "or take %s in cash"
+msgstr ""
+
+#. translators: %s: closing date.
+#: template-parts/designs/residence.php:26
+#, php-format
+msgid "Closes %s · free postal entry available"
+msgstr ""
+
+#: template-parts/designs/residence.php:40
+msgid "More to win in this draw"
+msgstr ""
+
+#. translators: %d: prizes left.
+#: template-parts/designs/residence.php:41
+#, php-format
+msgid "%d left · instant win"
+msgstr ""
+
+#: template-parts/designs/residence.php:48
+msgid "Also open"
+msgstr ""
+
+#: template-parts/designs/residence.php:63
+msgid "Previous winners"
+msgstr ""
+
+#: template-parts/draw-details.php:50
+msgid "Computer-randomised draw (auto)"
+msgstr ""
+
+#: template-parts/draw-details.php:51
+msgid "Live video draw"
+msgstr ""
+
+#: template-parts/draw-details.php:52
+msgid "Manual operator draw"
+msgstr ""
+
+#: template-parts/draw-details.php:54
+msgid "Computer-randomised draw"
+msgstr ""
+
+#: template-parts/draw-details.php:67
+msgid "Draw details & odds of winning"
+msgstr ""
+
+#: template-parts/draw-details.php:71
+msgid "Odds (1 ticket)"
+msgstr ""
+
+#: template-parts/draw-details.php:76
+msgid "Tickets"
+msgstr ""
+
+#: template-parts/draw-details.php:82
+msgid "Max entries / person"
+msgstr ""
+
+#: template-parts/draw-details.php:87
+msgid "Draw method"
+msgstr ""
+
+#: template-parts/draw-details.php:92
+msgid "Prizes are awarded in accordance with the laws of chance. No purchase necessary — a free postal entry route is available with equal winning odds."
+msgstr ""
+
+#: template-parts/draw-details.php:94
+msgid "Read the full terms & conditions →"
+msgstr ""
+
+#: template-parts/faq.php:26
+msgid "Frequently Asked Questions"
+msgstr ""
+
+#: template-parts/faq.php:27
+msgid "Everything you need to know about how we run our competitions."
+msgstr ""
+
+#: template-parts/featured-competition.php:94
+msgid "Draws:"
+msgstr ""
+
+#: template-parts/featured-competition.php:102
+#, php-format
+msgid "%d sold"
+msgstr ""
+
+#: template-parts/featured-competition.php:103
+#, php-format
+msgid "%d ticket left"
+msgid_plural "%d tickets left"
+msgstr[0] ""
+msgstr[1] ""
+
+#: template-parts/footer.php:34
+msgid "Luxury prizes won every week. Play fair, win big, support great causes."
+msgstr ""
+
+#: template-parts/footer.php:48
+msgid "Get the latest competitions in your inbox"
+msgstr ""
+
+#: template-parts/footer.php:50
+msgid "Your email address"
+msgstr ""
+
+#: template-parts/footer.php:51
+msgid "Subscribe"
+msgstr ""
+
+#: template-parts/footer.php:69
+#, php-format
+msgid "Follow us on Instagram %s"
+msgstr ""
+
+#: template-parts/footer.php:73
+msgid "Instagram post"
+msgstr ""
+
+#: template-parts/footer.php:78
+msgid "Connect a real Instagram feed via the Instagram Basic Display API, or replace these placeholders with an oEmbed widget."
+msgstr ""
+
+#: template-parts/header.php:20
+msgid "Toggle menu"
+msgstr ""
+
+#: template-parts/header.php:26
+msgid "Primary"
+msgstr ""
+
+#. translators: %s: draw date and time.
+#: template-parts/hero-showcase.php:34
+#, php-format
+msgid "Draws %s"
+msgstr ""
+
+#. translators: %d: number of instant win prizes.
+#: template-parts/hero-showcase.php:50
+#, php-format
+msgid "Plus %d instant win"
+msgid_plural "Plus %d instant wins"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: percentage sold, 2: total tickets.
+#: template-parts/hero-showcase.php:70
+#, php-format
+msgid "%1$d%% of %2$s tickets sold"
+msgstr ""
+
+#. translators: %s: ticket price.
+#: template-parts/hero-showcase.php:76
+#, php-format
+msgid "Enter now · %s"
+msgstr ""
+
+#: template-parts/hero-showcase.php:79
+msgid "No purchase necessary. Free postal entry available."
+msgstr ""
+
+#: template-parts/hero.php:59
+msgid "Pause hero video"
+msgstr ""
+
+#: template-parts/hero.php:66
+msgid "Luxury Prize Competitions"
+msgstr ""
+
+#: template-parts/hero.php:69
+msgid "Win incredible prizes <span class=\"accent\">every week</span>"
+msgstr ""
+
+#: template-parts/hero.php:72
+msgid "Browse current competitions and review the prize, entry price and closing date."
+msgstr ""
+
+#: template-parts/how-it-works.php:19
+msgid "Four simple steps to your next win."
+msgstr ""
+
+#: template-parts/how-it-works.php:25
+msgid "Pick a Competition"
+msgstr ""
+
+#: template-parts/how-it-works.php:26
+msgid "Browse our live draws and choose the prize you love."
+msgstr ""
+
+#: template-parts/how-it-works.php:30
+msgid "Answer the Question"
+msgstr ""
+
+#: template-parts/how-it-works.php:31
+msgid "Answer a simple skill question and choose your tickets."
+msgstr ""
+
+#: template-parts/how-it-works.php:35
+msgid "Wait for the Draw"
+msgstr ""
+
+#: template-parts/how-it-works.php:36
+msgid "Watch the live draw or get notified the moment it closes."
+msgstr ""
+
+#: template-parts/how-it-works.php:40
+msgid "Win!"
+msgstr ""
+
+#: template-parts/how-it-works.php:41
+msgid "Winners are paid out instantly — no waiting around."
+msgstr ""
+
+#: template-parts/instant-payouts.php:16
+msgid "Play With Confidence"
+msgstr ""
+
+#: template-parts/instant-payouts.php:17
+msgid "Secure, transparent and fully verified."
+msgstr ""
+
+#: template-parts/instant-payouts.php:23
+msgid "Secure Payments"
+msgstr ""
+
+#: template-parts/instant-payouts.php:24
+msgid "Bank-grade encryption on every transaction. Your details are never stored."
+msgstr ""
+
+#: template-parts/instant-payouts.php:28
+msgid "Free Entry Route"
+msgstr ""
+
+#: template-parts/instant-payouts.php:29
+msgid "Every competition has a no-purchase-necessary postal entry option."
+msgstr ""
+
+#: template-parts/instant-payouts.php:33
+msgid "Verified Draws"
+msgstr ""
+
+#: template-parts/instant-payouts.php:34
+msgid "All draws are independently verified and recorded for full transparency."
+msgstr ""
+
+#: template-parts/live-draw.php:14
+msgid "Watch Live"
+msgstr ""
+
+#: template-parts/maintenance.php:41
+msgid "Enter your email"
+msgstr ""
+
+#: template-parts/maintenance.php:42
+msgid "Notify Me"
+msgstr ""
+
+#: template-parts/notification-bell.php:47
+msgid "Notifications"
+msgstr ""
+
+#: template-parts/notification-bell.php:51
+msgid "Recent notifications"
+msgstr ""
+
+#: template-parts/notification-bell.php:53
+msgid "No new competitions since your last visit."
+msgstr ""
+
+#: template-parts/promo-bar.php:34
+msgid "Dismiss"
+msgstr ""
+
+#: template-parts/quickview-modal.php:30
+msgid "Close quick view"
+msgstr ""
+
+#: template-parts/responsible-play.php:37
+msgid "Player protection information"
+msgstr ""
+
+#: template-parts/responsible-play.php:39
+msgid "Play responsibly. Gambling problem?"
+msgstr ""
+
+#: template-parts/responsible-play.php:40
+msgid "BeGambleAware"
+msgstr ""
+
+#: template-parts/responsible-play.php:42
+msgid "GamCare"
+msgstr ""
+
+#: template-parts/responsible-play.php:45
+msgid "Your spend limits"
+msgstr ""
+
+#: template-parts/stats-counter.php:45
+msgid "Average Rating"
+msgstr ""
+
+#: template-parts/sticky-entry-bar.php:34
+msgid "Quick entry"
+msgstr ""
+
+#: template-parts/testimonials.php:32
+msgid "What Our Players Say"
+msgstr ""
+
+#: template-parts/testimonials.php:33
+msgid "Real reviews from real winners."
+msgstr ""
+
+#: template-parts/top-bar.php:18
+msgid "Review prize details and entry rules before you enter"
+msgstr ""
+
+#: template-parts/winner-card-placeholder.php:19
+msgid "Your Winner Here"
+msgstr ""
+
+#: template-parts/winner-card-placeholder.php:20
+msgid "Activate WPRaffles to showcase recent winners."
+msgstr ""
+
+#: template-parts/winner-card.php:68
+#, php-format
+msgid "Won: %s"
+msgstr ""
+
+#: template-parts/winner-card.php:77
+#, php-format
+msgid "Drawn %s"
+msgstr ""
+
+#: template-parts/winners-carousel.php:26
+msgid "View all winners"
+msgstr ""
+
+#: woocommerce/archive-product.php:17
+msgid "Live Now"
+msgstr ""
+
+#: woocommerce/archive-product.php:22
+msgid "Explore prizes, entry prices and draw dates."
+msgstr ""

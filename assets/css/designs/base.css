@@ -270,3 +270,14 @@ body.wprt-design .woocommerce-info a, body.wprt-design .woocommerce-message a, b
 body.wprt-design a.raffle-entry-list-download-btn { background: var(--d-accent) !important; color: var(--d-on-accent) !important; }
 body.wprt-design .raffle-complaint button[type="submit"], body.wprt-design form button.wp-element-button { background: var(--d-accent); color: var(--d-on-accent); }
 body.wprt-design [style*="--wpr-success-bg"] span[style*="--wpr-text-muted"] { color: #2f3b33 !important; }
+/* Contrast: small badges and card labels need to stay readable on every design. */
+body.wprt-design .raffle-bundle-badge { background: #1b6b42 !important; color: #fff !important; }
+body.wprt-design .wpr-cart-count { color: var(--d-on-accent); }
+body.wprt-design .raffle-instant-wins-section span[style*="--wpr-draw-color"] { background: #6b5620 !important; }
+body.wprt-design[class] .rc-card__price-label, body.wprt-design[class] .rc-card__progress-stats, body.wprt-design[class] .rc-card__charity { color: var(--d-card-muted); opacity: 1; }
+body.wprt-design .raffle-instant-wins-section span[style*="--wpr-draw-color"] { color: #fff !important; }
+body.wprt-design .wprt-responsible-play__age { background: #b3262c !important; }
+body.wpr-preset-fairway .eyebrow:not(.wprt-dark-eyebrow), body.wpr-preset-maison .eyebrow:not(.wprt-dark-eyebrow), body.wpr-preset-residence .eyebrow:not(.wprt-dark-eyebrow) { color: var(--d-link, #5c5850) !important; }
+/* The pulsing "Available" pill fades its own text, so it holds still here. */
+body.wprt-design .raffle-instant-wins-section span[style*="--wpr-draw-color"] { animation: none !important; }
+body.wpr-preset-fairway .wpr-shop-hero .container .eyebrow, body.wpr-preset-residence .wpr-shop-hero .container .eyebrow { color: var(--d-link) !important; opacity: 1 !important; }
