@@ -534,6 +534,7 @@ final class WPRaffle_Theme_Settings {
 		wp_enqueue_style( 'wp-color-picker' );
 		wp_enqueue_media();
 		wp_enqueue_style( 'wpraffle-theme-admin', WPRAFFLE_THEME_URI . '/admin/css/wpraffle-theme-admin.css', array( 'wp-color-picker' ), WPRAFFLE_THEME_VERSION );
+		wp_enqueue_style( 'wpraffle-theme-premium', WPRAFFLE_THEME_URI . '/admin/css/wpraffle-theme-premium.css', array( 'wpraffle-theme-admin' ), WPRAFFLE_THEME_VERSION );
 		wp_enqueue_script( 'wpraffle-theme-admin', WPRAFFLE_THEME_URI . '/admin/js/wpraffle-theme-admin.js', array( 'jquery', 'wp-color-picker' ), WPRAFFLE_THEME_VERSION, true );
 		wp_localize_script( 'wpraffle-theme-admin', 'WPRaffleThemeAdmin', array(
 			'searchIndex' => array(
@@ -628,6 +629,39 @@ final class WPRaffle_Theme_Settings {
 			'status'        => 'yes-alt',
 		);
 
+		// One line under each page title.
+		$tab_intros = array(
+			'dashboard'     => __( 'Where your site stands and what to do next.', 'wpraffle-theme' ),
+			'customise'     => __( 'Try changes with a live preview. Nothing is public until you publish.', 'wpraffle-theme' ),
+			'setup'         => __( 'Get the essentials in place.', 'wpraffle-theme' ),
+			'starter-sites' => __( 'Six complete designs and six colour styles.', 'wpraffle-theme' ),
+			'templates'     => __( 'Page templates included with the theme.', 'wpraffle-theme' ),
+			'plugins'       => __( 'What the theme works with.', 'wpraffle-theme' ),
+			'style'         => __( 'Colours used across the whole site.', 'wpraffle-theme' ),
+			'typography'    => __( 'Fonts, weights and sizes.', 'wpraffle-theme' ),
+			'buttons'       => __( 'The shape and weight of every main button.', 'wpraffle-theme' ),
+			'header'        => __( 'Logo, navigation and what happens on scroll.', 'wpraffle-theme' ),
+			'footer'        => __( 'Columns, sign-up and the strip above them.', 'wpraffle-theme' ),
+			'product-cards' => __( 'How competitions look in a list.', 'wpraffle-theme' ),
+			'homepage'      => __( 'Choose the sections and put them in order.', 'wpraffle-theme' ),
+			'blog'          => __( 'Layout of news and article pages.', 'wpraffle-theme' ),
+			'content'       => __( 'Headings, text and page links.', 'wpraffle-theme' ),
+			'faqs'          => __( 'Questions and answers shown to visitors.', 'wpraffle-theme' ),
+			'testimonials'  => __( 'What your customers say.', 'wpraffle-theme' ),
+			'promo'         => __( 'A banner you can schedule.', 'wpraffle-theme' ),
+			'social-proof'  => __( 'Recent entry notifications.', 'wpraffle-theme' ),
+			'age-gate'      => __( 'Ask visitors to confirm their age.', 'wpraffle-theme' ),
+			'maintenance'   => __( 'Close the site while you work on it.', 'wpraffle-theme' ),
+			'login'         => __( 'Your branding on the sign-in screen.', 'wpraffle-theme' ),
+			'error404'      => __( 'What visitors see when a page is missing.', 'wpraffle-theme' ),
+			'custom-code'   => __( 'Your own CSS and JavaScript.', 'wpraffle-theme' ),
+			'optimization'  => __( 'Loading and performance.', 'wpraffle-theme' ),
+			'advanced'      => __( 'Settings for unusual cases.', 'wpraffle-theme' ),
+			'enhancements'  => __( 'Extra features you can switch on.', 'wpraffle-theme' ),
+			'tools'         => __( 'Back up, move or extend your setup.', 'wpraffle-theme' ),
+			'status'        => __( 'Checks on your server and plugins.', 'wpraffle-theme' ),
+		);
+
 		// Grouped navigation.
 		$tab_groups = array(
 			__( 'Control Centre', 'wpraffle-theme' ) => array( 'dashboard', 'customise', 'setup', 'starter-sites', 'templates', 'plugins' ),
@@ -686,10 +720,14 @@ final class WPRaffle_Theme_Settings {
 				<?php $this->maybe_show_notice(); ?>
 
 				<div class="wprt-admin__content-header">
-					<h1>
-						<span class="dashicons dashicons-<?php echo esc_attr( isset( $tab_icons[ $current_tab ] ) ? $tab_icons[ $current_tab ] : 'admin-generic' ); ?>"></span>
-						<?php echo esc_html( isset( $tab_labels[ $current_tab ] ) ? $tab_labels[ $current_tab ] : __( 'Settings', 'wpraffle-theme' ) ); ?>
-					</h1>
+					<div class="wprt-page-title">
+						<h1><?php echo esc_html( isset( $tab_labels[ $current_tab ] ) ? $tab_labels[ $current_tab ] : __( 'Settings', 'wpraffle-theme' ) ); ?></h1>
+						<?php if ( isset( $tab_intros[ $current_tab ] ) ) : ?><p><?php echo esc_html( $tab_intros[ $current_tab ] ); ?></p><?php endif; ?>
+					</div>
+					<div class="wprt-page-actions">
+						<a class="button" href="<?php echo esc_url( home_url( '/' ) ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'View site', 'wpraffle-theme' ); ?></a>
+						<?php if ( 'customise' !== $current_tab ) : ?><a class="button button-primary" href="<?php echo esc_url( admin_url( 'themes.php?page=wpraffle-theme-settings&tab=customise' ) ); ?>"><?php esc_html_e( 'Live customiser', 'wpraffle-theme' ); ?></a><?php endif; ?>
+					</div>
 				</div>
 
 				<?php
@@ -714,6 +752,7 @@ final class WPRaffle_Theme_Settings {
 
 					<?php if ( ! $is_action_tab ) : ?>
 					<div class="wprt-admin__savebar">
+						<span class="wprt-savebar__state" role="status" data-dirty="<?php esc_attr_e( 'You have unsaved changes', 'wpraffle-theme' ); ?>"></span>
 						<button type="submit" class="button button-primary button-large">
 							<span class="dashicons dashicons-saved" style="vertical-align:text-top;"></span>
 							<?php esc_html_e( 'Save Changes', 'wpraffle-theme' ); ?>

@@ -69,7 +69,12 @@ $setup_complete = ! empty( $setup_status['complete'] );
 
 	<section class="wpr-panel wprt-dashboard-card">
 		<div class="wprt-card-heading"><div><span class="dashicons dashicons-admin-appearance"></span><h2><?php esc_html_e( 'Current style', 'wpraffle-theme' ); ?></h2></div><a href="<?php echo esc_url( admin_url( 'themes.php?page=wpraffle-theme-settings&tab=starter-sites' ) ); ?>"><?php esc_html_e( 'Change', 'wpraffle-theme' ); ?> →</a></div>
+		<?php $shot = WPRaffle_Theme_Control_Center::preview_image( $preset ); ?>
+		<?php if ( $shot ) : ?>
+			<img class="wprt-shot wprt-shot--framed" src="<?php echo esc_url( $shot ); ?>" alt="" width="720" height="450">
+		<?php else : ?>
 		<div class="wprt-mini-style <?php echo esc_attr( isset( $starters[ $preset ]['class'] ) ? $starters[ $preset ]['class'] : 'is-default' ); ?>"><div class="wprt-mini-browser"><i></i><i></i><i></i><span></span></div><div class="wprt-mini-hero"><b>WIN BIG.</b><em></em></div><div class="wprt-mini-cards"><i></i><i></i><i></i></div></div>
+		<?php endif; ?>
 		<h3><?php echo esc_html( isset( $starters[ $preset ]['name'] ) ? $starters[ $preset ]['name'] : ucfirst( $preset ) ); ?></h3>
 		<p><?php echo esc_html( isset( $starters[ $preset ]['description'] ) ? $starters[ $preset ]['description'] : '' ); ?></p>
 	</section>

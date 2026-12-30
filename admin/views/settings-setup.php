@@ -48,12 +48,23 @@ $current = isset( $current['preset'] ) ? $current['preset'] : 'default';
 		<input type="text" class="regular-text" id="wprt_site_name" name="site_name" value="<?php echo esc_attr( get_option( 'blogname' ) ); ?>"></p>
 		<fieldset>
 			<legend><strong><?php esc_html_e( 'Look', 'wpraffle-theme' ); ?></strong></legend>
-			<p><label><input type="radio" name="preset" value="" checked> <?php esc_html_e( 'Keep my current look', 'wpraffle-theme' ); ?></label></p>
-			<?php foreach ( WPRaffle_Theme_Control_Center::starter_sites() as $key => $starter ) : ?>
-				<?php if ( isset( WPRaffle_Theme_Designs::DESIGNS[ $key ] ) && $key !== $current ) : ?>
-					<p><label><input type="radio" name="preset" value="<?php echo esc_attr( $key ); ?>"> <strong><?php echo esc_html( $starter['name'] ); ?></strong> · <?php echo esc_html( $starter['tagline'] ); ?></label></p>
-				<?php endif; ?>
-			<?php endforeach; ?>
+			<div class="wprt-looks">
+				<label class="wprt-look">
+					<input type="radio" name="preset" value="" checked>
+					<span class="wprt-look__keep"><span class="dashicons dashicons-yes" aria-hidden="true"></span></span>
+					<strong><?php esc_html_e( 'Keep my current look', 'wpraffle-theme' ); ?></strong>
+				</label>
+				<?php foreach ( WPRaffle_Theme_Control_Center::starter_sites() as $key => $starter ) : ?>
+					<?php if ( isset( WPRaffle_Theme_Designs::DESIGNS[ $key ] ) && $key !== $current ) : ?>
+						<label class="wprt-look">
+							<input type="radio" name="preset" value="<?php echo esc_attr( $key ); ?>">
+							<img class="wprt-shot" src="<?php echo esc_url( WPRaffle_Theme_Control_Center::preview_image( $key ) ); ?>" alt="" width="720" height="450" loading="lazy">
+							<strong><?php echo esc_html( $starter['name'] ); ?></strong>
+							<small><?php echo esc_html( $starter['tagline'] ); ?></small>
+						</label>
+					<?php endif; ?>
+				<?php endforeach; ?>
+			</div>
 		</fieldset>
 		<p><label><input type="checkbox" name="pages" value="1" checked> <?php esc_html_e( 'Create any missing pages (legal pages start as placeholders for your own wording)', 'wpraffle-theme' ); ?></label></p>
 		<p><label><input type="checkbox" name="menu" value="1" checked> <?php esc_html_e( 'Create a main menu if I don\'t have one', 'wpraffle-theme' ); ?></label></p>

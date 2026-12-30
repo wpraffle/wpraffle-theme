@@ -309,6 +309,12 @@ final class WPRaffle_Theme_Control_Center {
 		$this->redirect( 'setup', array( 'setup_reopened' => 1 ) );
 	}
 
+	/** Screenshot of a full design, or '' for the colour-only styles. */
+	public static function preview_image( $key ) {
+		$file = '/admin/img/designs/' . sanitize_key( $key ) . '.webp';
+		return file_exists( WPRAFFLE_THEME_DIR . $file ) ? WPRAFFLE_THEME_URI . $file : '';
+	}
+
 	public static function starter_sites() {
 		return array(
 			'jackpot' => array(

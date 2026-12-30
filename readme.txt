@@ -6,7 +6,7 @@ Tested up to: 7.1
 Requires PHP: 8.1
 WC requires at least: 8.0
 WC tested up to: 11.2
-Stable tag: 1.4.7
+Stable tag: 1.5.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -117,6 +117,13 @@ Before production, verify existing settings/child-theme upgrades, every importan
 GPL-2.0-or-later. Preserve bundled third-party license notices. This package does not certify raffle legality, independent draw fairness or every extension's compatibility.
 
 == Changelog ==
+
+= 1.5.0 =
+* Six new designs: Jackpot, Motor, Fairway, Maison, Residence and Arcade, each with its own homepage and competition layout.
+* Live customiser with preview, saved looks and publish.
+* Theme details for competitions: tagline, specification, photos, story sections and bonus prizes (display only).
+* Quick setup and a restyled Control Centre.
+* Readability and translation fixes across customer pages.
 
 = 1.4.7 =
 * Fixed the upgrade step that deleted saved theme values. Values already deleted must be restored from a backup.

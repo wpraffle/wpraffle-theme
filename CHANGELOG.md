@@ -1,5 +1,13 @@
 # wpraffle-theme — Changelog
 
+## [1.5.0] — 2026-12-30
+
+- Six new designs: Jackpot, Motor, Fairway, Maison, Residence and Arcade, each with its own homepage and competition layout.
+- Live customiser with preview, saved looks and publish.
+- Theme details for competitions: tagline, specification, photos, story sections and bonus prizes (display only).
+- Quick setup and a restyled Control Centre.
+- Readability and translation fixes across customer pages.
+
 ## [1.4.7] — 2026-12-30
 
 ### Fixed

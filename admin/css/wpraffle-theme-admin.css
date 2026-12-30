@@ -47,7 +47,7 @@
 	font-size: 28px;
 	width: 28px;
 	height: 28px;
-	color: var(--wprt-accent, #e4678a);
+	color: var(--wprt-accent, #14161a);
 	background: rgba(255, 255, 255, 0.06);
 	border-radius: 6px;
 	padding: 6px;
@@ -77,7 +77,7 @@
 .wprt-admin__nav::-webkit-scrollbar { width: 8px; }
 .wprt-admin__nav::-webkit-scrollbar-track { background: #1d2327; }
 .wprt-admin__nav::-webkit-scrollbar-thumb { background: #50575e; border-radius: 4px; border: 2px solid #1d2327; }
-.wprt-admin__nav::-webkit-scrollbar-thumb:hover { background: var(--wprt-accent, #e4678a); }
+.wprt-admin__nav::-webkit-scrollbar-thumb:hover { background: var(--wprt-accent, #14161a); }
 .wprt-admin__group { margin-bottom: 0.5rem; }
 .wprt-admin__group-label {
 	display: block;
@@ -115,9 +115,9 @@
 .wprt-admin__nav-item.is-active {
 	background: rgba(255, 255, 255, 0.08);
 	color: #fff;
-	border-left-color: var(--wprt-accent, #e4678a);
+	border-left-color: var(--wprt-accent, #14161a);
 }
-.wprt-admin__nav-item.is-active .dashicons { color: var(--wprt-accent, #e4678a); }
+.wprt-admin__nav-item.is-active .dashicons { color: var(--wprt-accent, #14161a); }
 
 /* Sidebar footer (version). */
 .wprt-admin__sidebar-footer {
@@ -155,7 +155,7 @@
 	color: #1d2327;
 }
 .wprt-admin__content-header .dashicons {
-	color: var(--wprt-accent, #e4678a);
+	color: var(--wprt-accent, #14161a);
 	font-size: 22px;
 	width: 22px;
 	height: 22px;
@@ -211,9 +211,9 @@
 	transition: border-color 0.15s ease, transform 0.15s ease;
 	min-width: 110px;
 }
-.wpr-preset:hover { border-color: var(--wprt-accent, #e4678a); transform: translateY(-2px); }
+.wpr-preset:hover { border-color: var(--wprt-accent, #14161a); transform: translateY(-2px); }
 .wpr-preset.is-active {
-	border-color: var(--wprt-accent, #e4678a);
+	border-color: var(--wprt-accent, #14161a);
 	box-shadow: 0 0 0 3px rgba(228, 103, 138, 0.15);
 }
 .wpr-preset-swatches { display: flex; gap: 2px; width: 100%; border-radius: 4px; overflow: hidden; }
@@ -293,7 +293,7 @@
 		border-bottom: 3px solid transparent;
 		white-space: nowrap;
 	}
-	.wprt-admin__nav-item.is-active { border-left-color: transparent; border-bottom-color: var(--wprt-accent, #e4678a); }
+	.wprt-admin__nav-item.is-active { border-left-color: transparent; border-bottom-color: var(--wprt-accent, #14161a); }
 	.wprt-admin__sidebar-footer { display: none; }
 	.wprt-admin .wpr-form { padding: 1rem; }
 	.wprt-admin__content-header { padding: 1rem; }
@@ -331,7 +331,7 @@
 /* Placeholder (the gap left behind while dragging). */
 .wprt-homepage-builder .ui-sortable-placeholder {
 	visibility: visible !important;
-	background: #e4678a !important;
+	background: #14161a !important;
 	border: 2px dashed #fff;
 	box-sizing: border-box;
 }
@@ -366,7 +366,7 @@
 	font-size: 20px;
 	width: 20px;
 	height: 20px;
-	color: #e4678a;
+	color: #14161a;
 }
 .wprt-builder-row.is-disabled .wprt-builder-row__icon { color: #bbb; }
 /* Title + description. */
@@ -401,9 +401,9 @@
 	box-shadow: 0 1px 3px rgba(0,0,0,0.3);
 	transition: transform 0.2s ease;
 }
-.wprt-builder-toggle input:checked + .wprt-builder-toggle__track { background: #e4678a; }
+.wprt-builder-toggle input:checked + .wprt-builder-toggle__track { background: #14161a; }
 .wprt-builder-toggle input:checked + .wprt-builder-toggle__track .wprt-builder-toggle__thumb { transform: translateX(16px); }
-.wprt-builder-toggle input:focus-visible + .wprt-builder-toggle__track { outline: 2px solid #e4678a; outline-offset: 2px; }
+.wprt-builder-toggle input:focus-visible + .wprt-builder-toggle__track { outline: 2px solid #14161a; outline-offset: 2px; }
 
 /* ===================================================================
    v1.4.0 — Premium Control Centre

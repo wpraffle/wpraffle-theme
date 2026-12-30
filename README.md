@@ -1,6 +1,6 @@
 # WPRaffle Theme
 
-Version 1.4.7
+Version 1.5.0
 
 The companion WordPress theme for WPRaffle includes competition pages, WooCommerce layouts, customer account styling and configurable homepage sections.
 
@@ -9,7 +9,7 @@ The companion WordPress theme for WPRaffle includes competition pages, WooCommer
 - WordPress 6.5 or later
 - PHP 8.1 or later
 - WooCommerce 8.0 or later
-- WPRaffle 1.4.7
+- WPRaffle 1.5.0
 
 Elementor is optional for native pages. Elementor templates require the relevant builder features.
 
@@ -25,6 +25,14 @@ Elementor is optional for native pages. Elementor templates require the relevant
 - Mobile entry controls and sticky entry bars
 - Optional Elementor templates, widgets and dynamic tags
 - Settings import and export
+
+## What's new in 1.5.0
+
+- Six new designs: Jackpot, Motor, Fairway, Maison, Residence and Arcade, each with its own homepage and competition layout.
+- Live customiser with preview, saved looks and publish.
+- Theme details for competitions: tagline, specification, photos, story sections and bonus prizes (display only).
+- Quick setup and a restyled Control Centre.
+- Readability and translation fixes across customer pages.
 
 ## What's new in 1.4.7
 
@@ -49,8 +57,8 @@ Elementor is optional for native pages. Elementor templates require the relevant
 ## Installation
 
 1. Back up your files, database and theme settings.
-2. Install and activate WooCommerce and WPRaffle 1.4.7.
-3. Upload `wpraffle-theme-1.4.7.zip` through Appearance → Themes → Add New → Upload Theme.
+2. Install and activate WooCommerce and WPRaffle 1.5.0.
+3. Upload `wpraffle-theme-1.5.0.zip` through Appearance → Themes → Add New → Upload Theme.
 4. Activate the theme and open Theme Options or the Control Centre.
 5. Configure your preset, menus, homepage sections, site identity and images.
 6. Clear caches and check the competition, cart, checkout and account pages.

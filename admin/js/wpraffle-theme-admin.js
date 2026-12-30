@@ -23,6 +23,34 @@
 				$( '.wprt-admin__mobile-toggle' ).attr( 'aria-expanded', 'false' );
 			}
 		} );
+		// Say when a form has changes that are not saved yet.
+		var $form = $( 'form.wpr-form' ), dirty = false;
+		if ( $form.length && $form.find( '.wprt-savebar__state' ).length ) {
+			var markDirty = function () {
+				if ( dirty ) { return; }
+				dirty = true;
+				var $state = $form.find( '.wprt-savebar__state' );
+				$state.text( $state.data( 'dirty' ) );
+				$form.addClass( 'is-dirty' );
+			};
+			// Ready-time scripts fire their own change events, so listen after them.
+			window.setTimeout( function () {
+				$form.on( 'input change', 'input, select, textarea', markDirty );
+				$form.on( 'sortupdate', markDirty );
+				$form.on( 'click', '[data-wprt-move], .wpr-preset', markDirty );
+			}, 300 );
+			$form.on( 'submit', function () { dirty = false; } );
+			$( window ).on( 'beforeunload', function ( e ) {
+				if ( dirty ) { e.preventDefault(); return ''; }
+			} );
+			$( document ).on( 'keydown', function ( e ) {
+				if ( ( e.ctrlKey || e.metaKey ) && 's' === String( e.key ).toLowerCase() ) {
+					e.preventDefault();
+					$form.find( '.wprt-admin__savebar [type="submit"]' ).trigger( 'click' );
+				}
+			} );
+		}
+
 		// WP colour pickers.
 		$( '.wpr-color-picker' ).wpColorPicker();
 
