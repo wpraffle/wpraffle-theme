@@ -3,6 +3,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 final class WPRaffle_Theme_Preview {
     public static function init() {
         add_action( 'wp_ajax_wprt_preview', array( __CLASS__, 'create' ) );
+        add_action( 'admin_post_wprt_preview_style', array( __CLASS__, 'preview_style' ) );
         add_filter( 'wpraffle_theme_settings', array( __CLASS__, 'settings' ) );
         add_action( 'template_redirect', static function() { if ( isset( $_GET['wprt_preview'] ) ) { nocache_headers(); header( 'X-Robots-Tag: noindex, nofollow', true ); } }, 1 );
     }
@@ -23,6 +24,18 @@ final class WPRaffle_Theme_Preview {
         foreach ( array( 'hero_primary_new_tab','hero_secondary_new_tab' ) as $key ) { if ( isset( $posted[ $key ] ) ) { $clean[ $key ] = 'on' === $posted[ $key ] ? 'on' : ''; } }
         if ( isset( $posted['card_fields'] ) ) { $clean['card_fields'] = self::card_fields( $posted['card_fields'] ); }
         return $clean;
+    }
+    /** Opens the site in a theme the owner has not applied yet, for them alone. */
+    public static function preview_style() {
+        if ( ! current_user_can( 'manage_options' ) ) { wp_die( esc_html__( 'Administrator access required.', 'wpraffle-theme' ), '', 403 ); }
+        check_admin_referer( 'wprt_preview_style' );
+        $preset  = isset( $_GET['preset'] ) ? sanitize_key( wp_unslash( $_GET['preset'] ) ) : '';
+        $presets = WPRaffle_Theme_Settings::get_presets();
+        if ( ! isset( $presets[ $preset ] ) ) { wp_die( esc_html__( 'Unknown theme.', 'wpraffle-theme' ), '', 400 ); }
+        $token = wp_generate_uuid4();
+        set_transient( 'wprt_preview_' . get_current_user_id(), array( 'token' => $token, 'settings' => array_merge( $presets[ $preset ]['colours'], array( 'preset' => $preset ) ) ), 15 * MINUTE_IN_SECONDS );
+        wp_safe_redirect( add_query_arg( 'wprt_preview', $token, home_url( '/' ) ) );
+        exit;
     }
     public static function card_fields( $fields ) {
         $allowed = array( 'title','image','draw','countdown','cash','price','progress','charity','cta' );

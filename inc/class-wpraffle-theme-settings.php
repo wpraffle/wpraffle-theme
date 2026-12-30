@@ -324,6 +324,32 @@ final class WPRaffle_Theme_Settings {
 					'body'     => '#111113',
 				),
 			),
+			'jackpot' => array(
+				'name'    => __( 'Jackpot', 'wpraffle-theme' ),
+				'colours' => array(
+					'accent'   => '#ffe600',
+					'accent_2' => '#e1001a',
+					'dark'     => '#111013',
+					'light'    => '#f3f2f6',
+					'success'  => '#2ea86a',
+					'danger'   => '#e1001a',
+					'warning'  => '#ffc107',
+					'body'     => '#111013',
+				),
+			),
+			'motor' => array(
+				'name'    => __( 'Motor', 'wpraffle-theme' ),
+				'colours' => array(
+					'accent'   => '#ff6a2b',
+					'accent_2' => '#ffa26b',
+					'dark'     => '#0b0c0e',
+					'light'    => '#f2f3f5',
+					'success'  => '#3fbf7f',
+					'danger'   => '#e5484d',
+					'warning'  => '#ffb224',
+					'body'     => '#0b0c0e',
+				),
+			),
 			'diamond' => array(
 				'name'    => __( 'Diamond', 'wpraffle-theme' ),
 				'colours' => array(
@@ -800,7 +826,8 @@ final class WPRaffle_Theme_Settings {
 		if ( $preset && isset( $presets[ $preset ] ) ) {
 			$saved['preset']   = $preset;
 			$saved = array_merge( $saved, $presets[ $preset ]['colours'] );
-		} elseif ( isset( $posted['preset'] ) ) {
+		} elseif ( isset( $posted['preset'] ) && ! isset( WPRaffle_Theme_Designs::DESIGNS[ $saved['preset'] ?? '' ] ) ) {
+			// Recolouring a full design keeps its layout; only the colours change.
 			$saved['preset'] = 'custom';
 		}
 
@@ -1054,7 +1081,7 @@ final class WPRaffle_Theme_Settings {
 
 		// Enforce enumerated fields after generic sanitisation.
 		$enums = array(
-			'preset' => array( 'default','diamond','golf','retro','car','elite' ),
+			'preset' => array( 'default','diamond','golf','retro','car','elite','jackpot','motor' ),
 			'dark_mode' => array( 'off','auto','manual' ),
 			'hero_primary_link_type' => array( 'shop','page','custom' ),
 			'hero_secondary_link_type' => array( 'winners-section','winners-page','page','custom' ),
@@ -1450,6 +1477,14 @@ final class WPRaffle_Theme_Settings {
 		}
 
 		$fonts   = array_filter( array_unique( array( $s['heading_font'], $s['body_font'] ) ) );
+		$design  = WPRaffle_Theme_Designs::current();
+		if ( $design ) {
+			// The design supplies its own self-hosted type; only fetch fonts the owner picked.
+			$defaults = self::get_defaults();
+			$fonts    = array_filter( $fonts, static function( $font ) use ( $defaults ) {
+				return $font !== $defaults['heading_font'] && ! isset( WPRaffle_Theme_Designs::FONTS[ $font ] );
+			} );
+		}
 		if ( empty( $fonts ) ) {
 			return;
 		}

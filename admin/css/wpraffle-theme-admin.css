@@ -1194,3 +1194,6 @@
 		width: 100%;
 	}
 }
+
+/* 1.5.0 design previews */
+.is-jackpot .wprt-mini-browser,.is-jackpot .wprt-mini-hero{background:#111013}.is-jackpot .wprt-mini-hero{background:#e1001a}.is-jackpot .wprt-mini-hero em{background:#ffe600;border-radius:999px}.is-motor .wprt-mini-browser,.is-motor .wprt-mini-hero{background:#0b0c0e}.is-motor .wprt-mini-hero em{background:#ff6a2b;border-radius:0}.is-motor .wprt-mini-cards i{border-radius:0;background:#14161a}

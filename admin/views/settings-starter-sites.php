@@ -14,6 +14,9 @@ if ( isset( $_GET['starter_applied'] ) ) { echo '<div class="notice notice-succe
 			<div class="wprt-starter-preview"><div class="wprt-mini-browser"><i></i><i></i><i></i><span></span></div><div class="wprt-mini-hero"><b><?php echo esc_html( strtoupper( $starter['name'] ) ); ?></b><em></em></div><div class="wprt-mini-cards"><i></i><i></i><i></i></div></div>
 			<div class="wprt-starter-body"><div class="wprt-starter-title"><div><h3><?php echo esc_html( $starter['name'] ); ?></h3><small><?php echo esc_html( $starter['tagline'] ); ?></small></div><?php if ( $current === $slug ) : ?><span class="wprt-current-pill"><?php esc_html_e( 'Current', 'wpraffle-theme' ); ?></span><?php endif; ?></div><p><?php echo esc_html( $starter['description'] ); ?></p>
 			<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>"><input type="hidden" name="action" value="wprt_apply_starter"><input type="hidden" name="preset" value="<?php echo esc_attr( $slug ); ?>"><?php wp_nonce_field( 'wprt_apply_starter' ); ?><button class="button <?php echo $current === $slug ? '' : 'button-primary'; ?>" <?php disabled( $current, $slug ); ?>><?php echo $current === $slug ? esc_html__( 'Active', 'wpraffle-theme' ) : esc_html__( 'Use This Style', 'wpraffle-theme' ); ?></button></form>
+			<?php if ( $current !== $slug ) : ?>
+				<p><a href="<?php echo esc_url( wp_nonce_url( admin_url( 'admin-post.php?action=wprt_preview_style&preset=' . $slug ), 'wprt_preview_style' ) ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'Preview on my site', 'wpraffle-theme' ); ?></a></p>
+			<?php endif; ?>
 			</div>
 		</article>
 	<?php endforeach; ?>

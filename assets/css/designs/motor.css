@@ -1,0 +1,41 @@
+/* Motor: a dark showroom with square edges. For cars and bikes. */
+body.wprt-design.wpr-preset-motor {
+	--d-bg: #0b0c0e;
+	--d-surface: #14161a;
+	--d-raised: #191c21;
+	--d-line: #2a2d33;
+	--d-text: #f5f6f8;
+	--d-muted: #a7acb5;
+	--d-radius: 0px;
+	--d-radius-lg: 0px;
+	--d-radius-pill: 0px;
+	--d-fill: var(--wpr-accent);
+	--d-card: #14161a;
+	--d-card-text: #f5f6f8;
+	--d-card-muted: #a7acb5;
+	--d-card-line: #2a2d33;
+	--d-bar: #1f2228;
+	--d-bar-text: #f5f6f8;
+	--d-cta: var(--wpr-accent);
+	--d-cta-text: var(--wprt-action-text, #000);
+	--d-panel: #14161a;
+	--d-panel-text: #f5f6f8;
+	--d-panel-line: #3a3f47;
+	--d-pick: var(--wpr-accent);
+	--d-pick-text: var(--wprt-action-text, #000);
+	--d-board: #14161a;
+	--d-board-text: #f5f6f8;
+	--d-board-line: #2a2d33;
+}
+.wpr-preset-motor .wpr-logo__text { text-transform: uppercase; letter-spacing: .12em; }
+.wpr-preset-motor .wprt-showcase__when { display: inline-block; background: var(--wpr-accent); color: var(--wprt-action-text, #000); padding: 4px 10px; letter-spacing: .2em; }
+.wpr-preset-motor .wprt-showcase__title { font-weight: 800; line-height: .95; }
+.wpr-preset-motor .wprt-showcase__cash { color: var(--wpr-accent); font-family: var(--wpr-font-head); font-size: 28px; font-weight: 800; text-transform: uppercase; }
+.wpr-preset-motor .wprt-showcase__progress { height: 4px; background: var(--d-line); }
+.wpr-preset-motor .wprt-showcase__progress span { background: var(--wpr-accent); }
+.wpr-preset-motor a.wprt-showcase__cta { letter-spacing: .08em; }
+.wpr-preset-motor .raffle-list-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr)) !important; }
+.wpr-preset-motor .rc-card__title { font-size: 24px; font-weight: 800; }
+.wpr-preset-motor .rc-card__progress-bar { height: 4px; }
+.wpr-preset-motor .rc-card a.rc-card__cta { font-family: var(--wpr-font-head); font-size: 17px; letter-spacing: .08em; }
+.wpr-preset-motor .raffle-title-main { font-weight: 800; }

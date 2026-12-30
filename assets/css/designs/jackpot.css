@@ -1,0 +1,50 @@
+/* Jackpot: loud, bright and fast. For cash, instant wins and mixed prizes. */
+body.wprt-design.wpr-preset-jackpot {
+	--d-bg: var(--wpr-jackpot-bg, #111013);
+	--d-surface: #1d1b22;
+	--d-raised: #24222a;
+	--d-line: #3a3840;
+	--d-text: #ffffff;
+	--d-muted: #c9c6d1;
+	--d-radius: 12px;
+	--d-radius-lg: 20px;
+	--d-radius-pill: 999px;
+	--d-fill: var(--wpr-accent-2, #e1001a);
+	--d-card: #ffffff;
+	--d-card-text: #111013;
+	--d-card-muted: #56535e;
+	--d-card-line: #e7e5ec;
+	--d-bar: var(--wpr-accent-2, #e1001a);
+	--d-bar-text: #ffffff;
+	--d-cta: #111013;
+	--d-cta-text: var(--wpr-accent);
+	--d-panel: #ffffff;
+	--d-panel-text: #111013;
+	--d-panel-line: #d9d6e0;
+	--d-pick: #111013;
+	--d-pick-text: #ffffff;
+	--d-board: var(--wpr-accent);
+	--d-board-text: #111013;
+	--d-board-line: #111013;
+}
+.wpr-preset-jackpot .wprt-showcase__body { background: var(--wpr-accent-2, #e1001a); color: #fff; }
+.wpr-preset-jackpot .wprt-showcase .wprt-showcase__title { color: #fff; }
+.wpr-preset-jackpot .wprt-showcase__instant { color: #fff; }
+.wpr-preset-jackpot .wprt-showcase__countdown .rc-card__cd-unit { background: #111013 !important; border-color: #111013 !important; }
+.wpr-preset-jackpot .wprt-showcase__countdown .rc-card__cd-num, .wpr-preset-jackpot .wprt-showcase__countdown .rc-card__cd-label { color: #fff !important; }
+.wpr-preset-jackpot .wprt-showcase__progress { background: rgba(0,0,0,.35); border-radius: 999px; }
+.wpr-preset-jackpot .wprt-showcase__progress span { background: var(--wpr-accent); }
+.wpr-preset-jackpot a.wprt-showcase__cta { border-radius: 999px; }
+@media (max-width: 899px) {
+	.wpr-preset-jackpot .wprt-showcase { margin: 0 12px; border-radius: 24px; }
+}
+@media (min-width: 900px) {
+	.wpr-preset-jackpot .wprt-showcase__media img, .wpr-preset-jackpot .wprt-showcase__body { border-radius: 24px; }
+}
+@media (max-width: 599px) {
+	.wpr-preset-jackpot .raffle-list-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 10px !important; }
+	.wpr-preset-jackpot .raffle-list-grid .rc-card__title { font-size: 15px; padding: 10px 10px 2px; }
+	.wpr-preset-jackpot .raffle-list-grid .rc-card__price, .wpr-preset-jackpot .raffle-list-grid .rc-card__progress { padding-left: 10px; padding-right: 10px; }
+	.wpr-preset-jackpot .raffle-list-grid .rc-card__countdown { display: none; }
+	.wpr-preset-jackpot .raffle-list-grid .rc-card a.rc-card__cta { font-size: 12px; margin-left: 8px; margin-right: 8px; }
+}

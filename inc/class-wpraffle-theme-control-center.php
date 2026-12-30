@@ -305,6 +305,18 @@ final class WPRaffle_Theme_Control_Center {
 
 	public static function starter_sites() {
 		return array(
+			'jackpot' => array(
+				'name' => __( 'Jackpot', 'wpraffle-theme' ),
+				'tagline' => __( 'Cash, instant wins and mixed prizes', 'wpraffle-theme' ),
+				'description' => __( 'Loud red and yellow, a next-draw hero, two-up cards and a bright instant-wins board. Self-hosted fonts.', 'wpraffle-theme' ),
+				'class' => 'is-jackpot',
+			),
+			'motor' => array(
+				'name' => __( 'Motor', 'wpraffle-theme' ),
+				'tagline' => __( 'Cars and bikes', 'wpraffle-theme' ),
+				'description' => __( 'Near-black showroom, full-width prize photography, square edges and orange actions. Self-hosted fonts.', 'wpraffle-theme' ),
+				'class' => 'is-motor',
+			),
 			'default' => array(
 				'name' => __( 'WPRaffle', 'wpraffle-theme' ),
 				'tagline' => __( 'Bold modern competition site', 'wpraffle-theme' ),
@@ -496,6 +508,8 @@ final class WPRaffle_Theme_Control_Center {
 		$saved = array_merge( $saved, $presets[ $preset ]['colours'] );
 
 		$layout_defaults = array(
+			'jackpot' => array( 'card_ratio' => 'square', 'card_progress' => 'thick', 'card_hover' => 'lift', 'header_scroll' => 'shrink' ),
+			'motor'   => array( 'card_ratio' => '16-9', 'card_progress' => 'thin', 'card_hover' => 'zoom', 'header_scroll' => 'shrink' ),
 			'default' => array( 'card_ratio' => '4-3', 'card_progress' => 'thick', 'card_hover' => 'lift', 'header_scroll' => 'shrink' ),
 			'golf'    => array( 'card_ratio' => '4-3', 'card_progress' => 'thick', 'card_hover' => 'lift', 'header_scroll' => 'shrink' ),
 			'car'     => array( 'card_ratio' => '16-9', 'card_progress' => 'thick', 'card_hover' => 'zoom', 'header_scroll' => 'shrink' ),

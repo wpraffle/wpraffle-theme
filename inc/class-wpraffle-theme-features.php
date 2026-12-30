@@ -336,7 +336,7 @@ final class WPRaffle_Theme_Features {
 			'pct'        => $pct,
 			'sold'       => $sold,
 			'remain'     => $remain,
-			'draw_iso'   => $r->draw_date ? gmdate( 'Y-m-d\TH:i:s\Z', strtotime( $r->draw_date ) ) : '',
+			'draw_iso'   => $r->draw_date ? get_gmt_from_date( $r->draw_date, 'Y-m-d\TH:i:s\Z' ) : '',
 			'draw_label' => $r->draw_date ? date_i18n( get_option( 'date_format' ), strtotime( $r->draw_date ) ) : '',
 		) );
 	}

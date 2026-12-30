@@ -71,7 +71,7 @@ $remain   = max( 0, $total - $sold );
 $pct      = $total > 0 ? min( 100, round( ( $sold / $total ) * 100 ) ) : 0;
 
 // Countdown target (ISO for JS if the theme countdown script is reused).
-$draw_iso = $raffle->draw_date ? gmdate( 'Y-m-d\TH:i:s\Z', strtotime( $raffle->draw_date ) ) : '';
+$draw_iso = $raffle->draw_date ? get_gmt_from_date( $raffle->draw_date, 'Y-m-d\TH:i:s\Z' ) : '';
 ?>
 
 <section id="featured" class="section section--tint">

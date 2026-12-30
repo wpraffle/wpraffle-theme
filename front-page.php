@@ -32,6 +32,11 @@ $section_map = array(
 	'featured'     => 'featured-competition',
 );
 
+// Full designs lead with the next competition to draw, when there is one.
+if ( WPRaffle_Theme_Designs::current() && WPRaffle_Theme_Designs::hero_raffle() ) {
+	$section_map['hero'] = 'hero-showcase';
+}
+
 $sections = wpraffle_theme_get_homepage_sections();
 ?>
 <main id="main" class="site-main">

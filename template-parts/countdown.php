@@ -20,7 +20,7 @@ if ( ! $next ) {
 	return;
 }
 
-$iso = gmdate( 'Y-m-d\TH:i:s\Z', strtotime( $next ) );
+$iso = get_gmt_from_date( $next, 'Y-m-d\TH:i:s\Z' );
 ?>
 <section id="countdown" class="section section--dark wprt-dark-section--compact">
 	<div class="container text-center">
