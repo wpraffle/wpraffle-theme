@@ -2,6 +2,8 @@
 
 ## [1.5.0] — 2026-12-30
 
+- New theme preview image showing the six designs, and refreshed style thumbnails (classic themes now have them too).
+- Style pickers are split into New designs and Classic themes; every style stays selectable.
 - Designs: phone headers and menu matched to each mock-up; competition page reordered (countdown, entry card, instant wins); Fairway and Maison homepages rebuilt.
 - Fixed: unreadable menu, question and FAQ text on some designs; FAQ answers never appeared.
 

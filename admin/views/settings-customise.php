@@ -76,8 +76,10 @@ if ( isset( $messages[ $done ] ) ) {
 	<div class="wprt-cc__controls">
 		<details open>
 			<summary><?php esc_html_e( 'Theme', 'wpraffle-theme' ); ?></summary>
+			<?php foreach ( WPRaffle_Theme_Control_Center::style_groups( $order ) as $group ) : ?>
+			<p class="wprt-group-title"><?php echo esc_html( $group['label'] ); ?></p>
 			<div class="wprt-cc__themes">
-				<?php foreach ( $order as $slug ) : $p = $presets[ $slug ]; ?>
+				<?php foreach ( $group['keys'] as $slug ) : $p = $presets[ $slug ]; ?>
 					<label class="wprt-cc__theme">
 						<input type="radio" name="wpr_settings[preset]" value="<?php echo esc_attr( $slug ); ?>" <?php checked( $state['preset'], $slug ); ?>
 							data-accent="<?php echo esc_attr( $p['colours']['accent'] ); ?>"
@@ -93,6 +95,7 @@ if ( isset( $messages[ $done ] ) ) {
 					</label>
 				<?php endforeach; ?>
 			</div>
+			<?php endforeach; ?>
 		</details>
 
 		<details open>

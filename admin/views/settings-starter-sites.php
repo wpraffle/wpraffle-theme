@@ -8,8 +8,11 @@ if ( isset( $_GET['starter_applied'] ) ) { echo '<div class="notice notice-succe
 <section class="wpr-panel">
 	<div class="wprt-card-heading"><div><span class="dashicons dashicons-layout"></span><h2><?php esc_html_e( 'Starter Sites', 'wpraffle-theme' ); ?></h2></div></div>
 	<p class="wpr-panel-intro"><?php esc_html_e( 'Each starter applies the real theme preset plus sensible layout defaults. It does not import fake competitions or overwrite page content.', 'wpraffle-theme' ); ?></p>
+	<?php foreach ( WPRaffle_Theme_Control_Center::style_groups( array_keys( $starters ) ) as $group ) : ?>
+	<h3 class="wprt-group-title"><?php echo esc_html( $group['label'] ); ?></h3>
+	<p class="wprt-group-intro"><?php echo esc_html( $group['intro'] ); ?></p>
 	<div class="wprt-starter-grid">
-	<?php foreach ( $starters as $slug => $starter ) : ?>
+	<?php foreach ( $group['keys'] as $slug ) : $starter = $starters[ $slug ]; ?>
 		<article class="wprt-starter-card <?php echo esc_attr( $starter['class'] ); ?> <?php echo $current === $slug ? 'is-active' : ''; ?>">
 			<?php $shot = WPRaffle_Theme_Control_Center::preview_image( $slug ); ?>
 			<?php if ( $shot ) : ?>
@@ -26,4 +29,5 @@ if ( isset( $_GET['starter_applied'] ) ) { echo '<div class="notice notice-succe
 		</article>
 	<?php endforeach; ?>
 	</div>
+	<?php endforeach; ?>
 </section>

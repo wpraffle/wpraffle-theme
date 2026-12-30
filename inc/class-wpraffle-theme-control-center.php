@@ -315,6 +315,33 @@ final class WPRaffle_Theme_Control_Center {
 		return file_exists( WPRAFFLE_THEME_DIR . $file ) ? WPRAFFLE_THEME_URI . $file : '';
 	}
 
+	/**
+	 * Split style keys into the new designs and the classic themes.
+	 *
+	 * @param array $keys Style keys.
+	 * @return array
+	 */
+	public static function style_groups( $keys ) {
+		$designs = array_keys( WPRaffle_Theme_Designs::DESIGNS );
+		return array_filter(
+			array(
+				'new'     => array(
+					'label' => __( 'New designs', 'wpraffle-theme' ),
+					'intro' => __( 'Full layouts with their own header, homepage, competition page and fonts.', 'wpraffle-theme' ),
+					'keys'  => array_values( array_intersect( $designs, $keys ) ),
+				),
+				'classic' => array(
+					'label' => __( 'Classic themes', 'wpraffle-theme' ),
+					'intro' => __( 'The earlier colour styles on the standard layout. Still fully supported.', 'wpraffle-theme' ),
+					'keys'  => array_values( array_diff( $keys, $designs ) ),
+				),
+			),
+			static function ( $group ) {
+				return ! empty( $group['keys'] );
+			}
+		);
+	}
+
 	public static function starter_sites() {
 		return array(
 			'jackpot' => array(

@@ -111,3 +111,8 @@
 .wprt-admin .wprt-card-builder .button { flex: 0 0 34px; }
 @media (max-width: 600px) { .wprt-page-actions { width: 100%; } .wprt-admin .wprt-page-actions .button { flex: 1; text-align: center; } }
 .wprt-admin__content > .notice { margin: 16px 32px; }
+
+/* Style pickers: new designs and classic themes. */
+.wprt-admin .wprt-group-title { margin: 18px 0 4px; padding: 0; border: 0; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--wprt-ink); }
+.wprt-admin .wprt-group-intro { margin: 0 0 10px; color: var(--wprt-muted); }
+.wprt-admin .wprt-cc__controls .wprt-group-title { margin: 12px 0 6px; }

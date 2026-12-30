@@ -28,8 +28,11 @@ $fields = array(
 	<p class="wpr-panel-intro"><?php esc_html_e( 'Pick colours to re-theme the whole site. These drive both the theme and the WPRaffles plugin components. Derived shades (darker, lighter, borders) are generated automatically.', 'wpraffle-theme' ); ?></p>
 
 	<h3><?php esc_html_e( 'Presets', 'wpraffle-theme' ); ?></h3>
+	<?php foreach ( WPRaffle_Theme_Control_Center::style_groups( array_keys( $presets ) ) as $group ) : ?>
+	<h4 class="wprt-group-title"><?php echo esc_html( $group['label'] ); ?></h4>
+	<p class="wprt-group-intro"><?php echo esc_html( $group['intro'] ); ?></p>
 	<div class="wpr-presets">
-		<?php foreach ( $presets as $slug => $preset ) : ?>
+		<?php foreach ( $group['keys'] as $slug ) : $preset = $presets[ $slug ]; ?>
 			<a href="<?php echo esc_url( wp_nonce_url( admin_url( 'themes.php?page=wpraffle-theme-settings&tab=style&preset=' . $slug ), 'wprt_apply_preset', 'wprt_preset_nonce' ) ); ?>"
 				class="wpr-preset <?php echo $current_preset === $slug ? 'is-active' : ''; ?>"
 				data-preset="<?php echo esc_attr( $slug ); ?>">
@@ -42,6 +45,7 @@ $fields = array(
 			</a>
 		<?php endforeach; ?>
 	</div>
+	<?php endforeach; ?>
 
 	<h3><?php esc_html_e( 'Custom Colours', 'wpraffle-theme' ); ?></h3>
 	<table class="form-table" role="presentation">

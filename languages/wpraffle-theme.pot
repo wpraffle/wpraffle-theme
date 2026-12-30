@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-30T17:34:19+00:00\n"
+"POT-Creation-Date: 2026-12-30T17:45:57+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: wpraffle-theme\n"
@@ -31,7 +31,7 @@ msgstr ""
 
 #. Description of the theme
 #: style.css
-msgid "WPRaffle Theme — a premium WordPress theme designed specifically for the WPRaffles plugin. Ships multiple colour presets (Default, Diamond, Golf, Car, Retro, Elite) switchable from Appearance → Theme Options. Pairs a polished native WordPress baseline with a full Elementor Theme Builder template set (Pro Elements compatible). Built on Bootstrap 5.3, Swiper, Fancybox and Font Awesome."
+msgid "WPRaffle Theme — a premium WordPress theme designed specifically for the WPRaffles plugin. Ships six full designs (Jackpot, Motor, Fairway, Maison, Residence, Arcade) and six classic colour themes (Default, Diamond, Golf, Car, Retro, Elite), switchable from Appearance → Theme Options. Pairs a polished native WordPress baseline with a full Elementor Theme Builder template set (Pro Elements compatible). Built on Bootstrap 5.3, Swiper, Fancybox and Font Awesome."
 msgstr ""
 
 #. Author of the theme
@@ -210,7 +210,7 @@ msgid "Title"
 msgstr ""
 
 #: admin/views/settings-age-gate.php:22
-#: admin/views/settings-customise.php:108
+#: admin/views/settings-customise.php:111
 #: admin/views/settings-error404.php:20
 #: admin/views/settings-maintenance.php:22
 msgid "Body text"
@@ -605,131 +605,131 @@ msgid "Publish"
 msgstr ""
 
 #: admin/views/settings-customise.php:78
-#: inc/class-wpraffle-theme-control-center.php:689
+#: inc/class-wpraffle-theme-control-center.php:716
 msgid "Theme"
 msgstr ""
 
-#: admin/views/settings-customise.php:92
+#: admin/views/settings-customise.php:94
 msgid "Full design"
 msgstr ""
 
-#: admin/views/settings-customise.php:92
+#: admin/views/settings-customise.php:94
 msgid "Colour style"
 msgstr ""
 
-#: admin/views/settings-customise.php:99
+#: admin/views/settings-customise.php:102
 msgid "Colours"
 msgstr ""
 
-#: admin/views/settings-customise.php:100
+#: admin/views/settings-customise.php:103
 msgid "Main accent"
 msgstr ""
 
-#: admin/views/settings-customise.php:101
+#: admin/views/settings-customise.php:104
 msgid "Second accent"
 msgstr ""
 
-#: admin/views/settings-customise.php:102
+#: admin/views/settings-customise.php:105
 msgid "The main accent is hard to see against this theme’s background. Try a lighter or darker shade."
 msgstr ""
 
-#: admin/views/settings-customise.php:103
+#: admin/views/settings-customise.php:106
 msgid "Reset to the theme’s colours and fonts"
 msgstr ""
 
-#: admin/views/settings-customise.php:107
+#: admin/views/settings-customise.php:110
 msgid "Fonts"
 msgstr ""
 
-#: admin/views/settings-customise.php:108
+#: admin/views/settings-customise.php:111
 #: admin/views/settings-typography.php:31
 msgid "Headings"
 msgstr ""
 
-#: admin/views/settings-customise.php:111
+#: admin/views/settings-customise.php:114
 msgid "Theme’s own"
 msgstr ""
 
-#: admin/views/settings-customise.php:121
+#: admin/views/settings-customise.php:124
 msgid "These fonts are served from your own site."
 msgstr ""
 
-#: admin/views/settings-customise.php:125
+#: admin/views/settings-customise.php:128
 #: inc/class-wpraffle-theme-features.php:234
 msgid "Homepage sections"
 msgstr ""
 
-#: admin/views/settings-customise.php:126
+#: admin/views/settings-customise.php:129
 msgid "Drag, or use the arrows, to reorder. Full designs always show competitions before winners."
 msgstr ""
 
 #. translators: %s: section name.
-#: admin/views/settings-customise.php:133
+#: admin/views/settings-customise.php:136
 #: admin/views/settings-product-cards.php:49
 #, php-format
 msgid "Move %s up"
 msgstr ""
 
 #. translators: %s: section name.
-#: admin/views/settings-customise.php:134
+#: admin/views/settings-customise.php:137
 #: admin/views/settings-product-cards.php:49
 #, php-format
 msgid "Move %s down"
 msgstr ""
 
-#: admin/views/settings-customise.php:141
+#: admin/views/settings-customise.php:144
 msgid "Competition cards"
 msgstr ""
 
-#: admin/views/settings-customise.php:142
+#: admin/views/settings-customise.php:145
 msgid "Applies to the standard cards. Image, title and price always show."
 msgstr ""
 
-#: admin/views/settings-customise.php:152
+#: admin/views/settings-customise.php:155
 msgid "Saved looks"
 msgstr ""
 
-#: admin/views/settings-customise.php:153
+#: admin/views/settings-customise.php:156
 msgid "Save what you see here to try again later. Saving does not publish."
 msgstr ""
 
-#: admin/views/settings-customise.php:155
+#: admin/views/settings-customise.php:158
 msgid "Name for this look"
 msgstr ""
 
-#: admin/views/settings-customise.php:155
+#: admin/views/settings-customise.php:158
 msgid "e.g. Summer sale"
 msgstr ""
 
-#: admin/views/settings-customise.php:156
+#: admin/views/settings-customise.php:159
 msgid "Save look"
 msgstr ""
 
-#: admin/views/settings-customise.php:162
+#: admin/views/settings-customise.php:165
 msgid "Load"
 msgstr ""
 
-#: admin/views/settings-customise.php:163
+#: admin/views/settings-customise.php:166
 msgid "Delete"
 msgstr ""
 
-#: admin/views/settings-customise.php:172
+#: admin/views/settings-customise.php:175
 msgid "Page to preview"
 msgstr ""
 
-#: admin/views/settings-customise.php:178
+#: admin/views/settings-customise.php:181
 msgid "Desktop"
 msgstr ""
 
-#: admin/views/settings-customise.php:179
+#: admin/views/settings-customise.php:182
 msgid "Phone"
 msgstr ""
 
-#: admin/views/settings-customise.php:183
+#: admin/views/settings-customise.php:186
 msgid "Live preview of your site"
 msgstr ""
 
-#: admin/views/settings-customise.php:185
+#: admin/views/settings-customise.php:188
 msgid "Only you can see this preview. Visitors see nothing until you publish."
 msgstr ""
 
@@ -1589,7 +1589,7 @@ msgid "Load Swiper carousel library."
 msgstr ""
 
 #: admin/views/settings-optimization.php:29
-#: inc/class-wpraffle-theme-control-center.php:369
+#: inc/class-wpraffle-theme-control-center.php:396
 msgid "Performance"
 msgstr ""
 
@@ -1649,8 +1649,8 @@ msgid "Bundled"
 msgstr ""
 
 #: admin/views/settings-plugins.php:95
-#: admin/views/settings-starter-sites.php:21
-#: inc/class-wpraffle-theme-control-center.php:691
+#: admin/views/settings-starter-sites.php:24
+#: inc/class-wpraffle-theme-control-center.php:718
 msgid "Active"
 msgstr ""
 
@@ -1795,79 +1795,79 @@ msgstr ""
 msgid "Keep my current look"
 msgstr ""
 
-#: admin/views/settings-setup.php:69
+#: admin/views/settings-setup.php:75
 msgid "Create any missing pages (legal pages start as placeholders for your own wording)"
 msgstr ""
 
-#: admin/views/settings-setup.php:70
+#: admin/views/settings-setup.php:76
 msgid "Create a main menu if I don't have one"
 msgstr ""
 
-#: admin/views/settings-setup.php:71
+#: admin/views/settings-setup.php:77
 msgid "Set up my site"
 msgstr ""
 
-#: admin/views/settings-setup.php:76
+#: admin/views/settings-setup.php:82
 msgid "Step by step"
 msgstr ""
 
-#: admin/views/settings-setup.php:77
+#: admin/views/settings-setup.php:83
 msgid "Use these safe setup actions to create the site framework. Existing pages are never overwritten."
 msgstr ""
 
-#: admin/views/settings-setup.php:79
+#: admin/views/settings-setup.php:85
 msgid "Branding"
 msgstr ""
 
-#: admin/views/settings-setup.php:79
+#: admin/views/settings-setup.php:85
 msgid "Upload your logo and site icon using WordPress Site Identity."
 msgstr ""
 
-#: admin/views/settings-setup.php:79
+#: admin/views/settings-setup.php:85
 msgid "Open Site Identity"
 msgstr ""
 
-#: admin/views/settings-setup.php:80
+#: admin/views/settings-setup.php:86
 msgid "Choose your visual direction"
 msgstr ""
 
-#: admin/views/settings-setup.php:80
+#: admin/views/settings-setup.php:86
 msgid "Pick one of the included starter styles and apply its recommended card/layout defaults."
 msgstr ""
 
-#: admin/views/settings-setup.php:80
+#: admin/views/settings-setup.php:86
 msgid "Choose Starter Site"
 msgstr ""
 
-#: admin/views/settings-setup.php:81
+#: admin/views/settings-setup.php:87
 msgid "Create core pages"
 msgstr ""
 
-#: admin/views/settings-setup.php:81
+#: admin/views/settings-setup.php:87
 msgid "Creates Home, Competitions, Winners, How It Works, FAQ, Complaints, Draw Results, Contact and placeholder legal pages, then sets Home as the static homepage."
 msgstr ""
 
-#: admin/views/settings-setup.php:82
+#: admin/views/settings-setup.php:88
 msgid "Create Recommended Pages"
 msgstr ""
 
-#: admin/views/settings-setup.php:84
+#: admin/views/settings-setup.php:90
 msgid "Create primary navigation"
 msgstr ""
 
-#: admin/views/settings-setup.php:84
+#: admin/views/settings-setup.php:90
 msgid "Builds a clean Home / Competitions / Winners / How It Works / FAQ menu from pages that already exist and assigns it to Primary Menu."
 msgstr ""
 
-#: admin/views/settings-setup.php:85
+#: admin/views/settings-setup.php:91
 msgid "Create Primary Menu"
 msgstr ""
 
-#: admin/views/settings-setup.php:91
+#: admin/views/settings-setup.php:97
 msgid "Core pages"
 msgstr ""
 
-#: admin/views/settings-setup.php:94
+#: admin/views/settings-setup.php:100
 msgid "Edit"
 msgstr ""
 
@@ -1904,20 +1904,20 @@ msgid "Each starter applies the real theme preset plus sensible layout defaults.
 msgstr ""
 
 #. translators: %s: design name.
-#: admin/views/settings-starter-sites.php:16
+#: admin/views/settings-starter-sites.php:19
 #, php-format
 msgid "%s homepage with sample prizes"
 msgstr ""
 
-#: admin/views/settings-starter-sites.php:20
+#: admin/views/settings-starter-sites.php:23
 msgid "Current"
 msgstr ""
 
-#: admin/views/settings-starter-sites.php:21
+#: admin/views/settings-starter-sites.php:24
 msgid "Use This Style"
 msgstr ""
 
-#: admin/views/settings-starter-sites.php:23
+#: admin/views/settings-starter-sites.php:26
 msgid "Preview on my site"
 msgstr ""
 
@@ -1977,7 +1977,7 @@ msgstr ""
 msgid "Presets"
 msgstr ""
 
-#: admin/views/settings-style.php:46
+#: admin/views/settings-style.php:50
 msgid "Custom Colours"
 msgstr ""
 
@@ -2371,226 +2371,242 @@ msgstr ""
 msgid "A menu is assigned to the Primary Menu location."
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:321
+#: inc/class-wpraffle-theme-control-center.php:329
+msgid "New designs"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:330
+msgid "Full layouts with their own header, homepage, competition page and fonts."
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:334
+msgid "Classic themes"
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:335
+msgid "The earlier colour styles on the standard layout. Still fully supported."
+msgstr ""
+
+#: inc/class-wpraffle-theme-control-center.php:348
 #: inc/class-wpraffle-theme-settings.php:328
 msgid "Jackpot"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:322
+#: inc/class-wpraffle-theme-control-center.php:349
 msgid "Cash, instant wins and mixed prizes"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:323
+#: inc/class-wpraffle-theme-control-center.php:350
 msgid "Loud red and yellow, a next-draw hero, two-up cards and a bright instant-wins board. Self-hosted fonts."
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:327
+#: inc/class-wpraffle-theme-control-center.php:354
 #: inc/class-wpraffle-theme-settings.php:341
 msgid "Motor"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:328
+#: inc/class-wpraffle-theme-control-center.php:355
 msgid "Cars and bikes"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:329
+#: inc/class-wpraffle-theme-control-center.php:356
 msgid "Near-black showroom, full-width prize photography, square edges and orange actions. Self-hosted fonts."
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:333
+#: inc/class-wpraffle-theme-control-center.php:360
 #: inc/class-wpraffle-theme-settings.php:354
 msgid "Fairway"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:334
+#: inc/class-wpraffle-theme-control-center.php:361
 msgid "Golf and sporting prizes"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:335
+#: inc/class-wpraffle-theme-control-center.php:362
 msgid "Clubhouse green and gold on cream, centred headings and two-up cards. Self-hosted fonts."
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:339
+#: inc/class-wpraffle-theme-control-center.php:366
 #: inc/class-wpraffle-theme-settings.php:367
 msgid "Maison"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:340
+#: inc/class-wpraffle-theme-control-center.php:367
 msgid "Watches and luxury"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:341
+#: inc/class-wpraffle-theme-control-center.php:368
 msgid "Quiet ivory gallery, fine serif type, one prize at a time and thin progress lines. Self-hosted fonts."
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:345
+#: inc/class-wpraffle-theme-control-center.php:372
 #: inc/class-wpraffle-theme-settings.php:380
 msgid "Residence"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:346
+#: inc/class-wpraffle-theme-control-center.php:373
 msgid "House draws"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:347
+#: inc/class-wpraffle-theme-control-center.php:374
 msgid "Navy and saffron with an editorial serif, roomy sections for a story-led draw. Self-hosted fonts."
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:351
+#: inc/class-wpraffle-theme-control-center.php:378
 #: inc/class-wpraffle-theme-settings.php:393
 msgid "Arcade"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:352
+#: inc/class-wpraffle-theme-control-center.php:379
 msgid "Tech and gaming"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:353
+#: inc/class-wpraffle-theme-control-center.php:380
 msgid "Loud neon on deep navy with pixel headings and chunky cards. Self-hosted fonts."
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:357
-#: inc/class-wpraffle-theme-control-center.php:691
+#: inc/class-wpraffle-theme-control-center.php:384
+#: inc/class-wpraffle-theme-control-center.php:718
 msgid "WPRaffle"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:358
+#: inc/class-wpraffle-theme-control-center.php:385
 msgid "Bold modern competition site"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:359
+#: inc/class-wpraffle-theme-control-center.php:386
 msgid "The balanced all-purpose WPRaffle look with strong yellow conversion accents."
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:363
+#: inc/class-wpraffle-theme-control-center.php:390
 #: inc/class-wpraffle-theme-settings.php:419
 msgid "Golf"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:364
+#: inc/class-wpraffle-theme-control-center.php:391
 msgid "Premium golf competitions"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:365
+#: inc/class-wpraffle-theme-control-center.php:392
 msgid "Clubhouse greens, fairway details and competition-first cards for golf prizes."
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:370
+#: inc/class-wpraffle-theme-control-center.php:397
 msgid "Automotive giveaway platform"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:371
+#: inc/class-wpraffle-theme-control-center.php:398
 msgid "Graphite showroom surfaces, racing accents and telemetry-inspired competition UI."
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:375
+#: inc/class-wpraffle-theme-control-center.php:402
 msgid "Gaming"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:376
+#: inc/class-wpraffle-theme-control-center.php:403
 msgid "Gaming and arcade competitions"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:377
+#: inc/class-wpraffle-theme-control-center.php:404
 msgid "RGB gaming energy, HUD progress and arcade details for gaming and hobby prizes."
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:381
+#: inc/class-wpraffle-theme-control-center.php:408
 #: inc/class-wpraffle-theme-settings.php:406
 msgid "Diamond"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:382
+#: inc/class-wpraffle-theme-control-center.php:409
 msgid "Premium black and gold"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:383
+#: inc/class-wpraffle-theme-control-center.php:410
 msgid "Gold-led premium competition styling with strong winner and trust presentation."
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:387
+#: inc/class-wpraffle-theme-control-center.php:414
 #: inc/class-wpraffle-theme-settings.php:458
 msgid "Elite"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:388
+#: inc/class-wpraffle-theme-control-center.php:415
 msgid "High-ticket luxury competitions"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:389
+#: inc/class-wpraffle-theme-control-center.php:416
 msgid "Restrained obsidian, platinum and champagne styling for homes, supercars and watches."
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:397
+#: inc/class-wpraffle-theme-control-center.php:424
 msgid "You do not have permission to perform this action."
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:434
+#: inc/class-wpraffle-theme-control-center.php:461
 msgid "Replace this placeholder with your business-specific content. This theme does not provide legal advice or legally sufficient terms."
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:471
+#: inc/class-wpraffle-theme-control-center.php:498
 msgid "WPRaffle Primary"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:518
+#: inc/class-wpraffle-theme-control-center.php:545
 msgid "You do not have permission to install plugins."
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:687
+#: inc/class-wpraffle-theme-control-center.php:714
 msgid "WordPress"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:688
+#: inc/class-wpraffle-theme-control-center.php:715
 msgid "PHP"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:690
+#: inc/class-wpraffle-theme-control-center.php:717
 msgid "WooCommerce"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:690
-#: inc/class-wpraffle-theme-control-center.php:691
+#: inc/class-wpraffle-theme-control-center.php:717
+#: inc/class-wpraffle-theme-control-center.php:718
 msgid "Not active"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:691
+#: inc/class-wpraffle-theme-control-center.php:718
 msgid "Legacy / active"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:692
+#: inc/class-wpraffle-theme-control-center.php:719
 msgid "Elementor"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:692
+#: inc/class-wpraffle-theme-control-center.php:719
 msgid "Optional / inactive"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:693
+#: inc/class-wpraffle-theme-control-center.php:720
 msgid "HTTPS"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:693
+#: inc/class-wpraffle-theme-control-center.php:720
 msgid "Enabled"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:693
+#: inc/class-wpraffle-theme-control-center.php:720
 msgid "Not detected"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:694
+#: inc/class-wpraffle-theme-control-center.php:721
 msgid "Memory limit"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:695
+#: inc/class-wpraffle-theme-control-center.php:722
 msgid "Permalinks"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:695
+#: inc/class-wpraffle-theme-control-center.php:722
 msgid "Plain"
 msgstr ""
 
-#: inc/class-wpraffle-theme-control-center.php:735
+#: inc/class-wpraffle-theme-control-center.php:762
 msgid "WPRaffle Child"
 msgstr ""
 
