@@ -25,7 +25,7 @@ define( 'WPRAFFLE_THEME_URI', get_template_directory_uri() );
  * counterpart inside the `theme_mods` option row. Gated by a flag so it only
  * runs once; old keys are removed only after the new key is written, so no
  * saved value can be lost. The companion wpraffle_theme_mod() reader falls
- * back to the old key for one release as a belt-and-braces safety net.
+ * back to the old diamond_* key for one release as a belt-and-braces safety net.
  */
 function wpraffle_theme_migrate_settings() {
 	// 1. Old option key → new option key.
@@ -36,35 +36,27 @@ function wpraffle_theme_migrate_settings() {
 		delete_option( 'wpr_style_settings' );
 	}
 
-	// 2. Rename wpr_* theme_mods → wpr_* (one-time, flag-gated).
-	if ( ! get_option( 'wpraffle_theme_migrated_diamond_mods_v1' ) ) {
-		$mods = get_option( 'theme_mods_' . get_stylesheet(), array() );
-		if ( is_array( $mods ) ) {
-			$changed = false;
-			foreach ( $mods as $key => $value ) {
-				if ( is_string( $key ) && 0 === strpos( $key, 'wpr_' ) ) {
-					$new_key = 'wpr_' . substr( $key, strlen( 'wpr_' ) );
-					if ( ! isset( $mods[ $new_key ] ) ) {
-						$mods[ $new_key ] = $value;
-					}
-					unset( $mods[ $key ] );
-					$changed = true;
+	// 2. Copy legacy diamond_* theme_mods to their wpr_* names (one-time). The
+	// old keys are left in place, so nothing can be lost by running this.
+	if ( ! get_option( 'wpraffle_theme_migrated_diamond_mods_v2' ) ) {
+		foreach ( (array) get_theme_mods() as $key => $value ) {
+			if ( is_string( $key ) && 0 === strpos( $key, 'diamond_' ) && '' !== $value && 0 !== $value ) {
+				$new_key = 'wpr_' . substr( $key, strlen( 'diamond_' ) );
+				if ( ! get_theme_mod( $new_key ) ) {
+					set_theme_mod( $new_key, $value );
 				}
 			}
-			if ( $changed ) {
-				update_option( 'theme_mods_' . get_stylesheet(), $mods );
-			}
 		}
-		update_option( 'wpraffle_theme_migrated_diamond_mods_v1', 1 );
+		update_option( 'wpraffle_theme_migrated_diamond_mods_v2', 1 );
 	}
 }
 add_action( 'after_setup_theme', 'wpraffle_theme_migrate_settings' );
 
 /**
- * Read a theme_mod with a one-release fallback to the legacy `wpr_*` key.
+ * Read a theme_mod with a one-release fallback to the legacy `diamond_*` key.
  *
  * After the diamond → wpr prefix rename, any value that was saved under the
- * old key (and somehow not caught by the migrator) is still readable. Use this
+ * old diamond_* key (and somehow not caught by the migrator) is still readable. Use this
  * helper instead of get_theme_mod() for keys that were renamed.
  *
  * @param string $new_key The new wpr_* theme_mod key.
@@ -76,8 +68,8 @@ function wpraffle_theme_mod( $new_key, $default = false ) {
 	if ( false !== $val ) {
 		return $val;
 	}
-	// Fall back to the legacy wpr_* key if the new key is unset.
-	$legacy = 'wpr_' . substr( $new_key, strlen( 'wpr_' ) );
+	// Fall back to the legacy diamond_* key if the new key is unset.
+	$legacy = 'diamond_' . substr( $new_key, strlen( 'wpr_' ) );
 	return get_theme_mod( $legacy, $default );
 }
 

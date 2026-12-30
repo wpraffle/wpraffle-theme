@@ -898,35 +898,37 @@ final class WPRaffle_Theme_Settings {
 		$posted = is_array( $posted ) ? $posted : array();
 
 		$text_fields = array(
-			'diamond_hero_eyebrow', 'diamond_hero_title', 'diamond_hero_lead', 'diamond_hero_bg',
-			'diamond_stat_winners', 'diamond_stat_raised', 'diamond_stat_rating',
-			'diamond_topbar_text',
-			'diamond_active_title', 'diamond_active_subtitle',
-			'diamond_winners_title', 'diamond_winners_subtitle',
-			'diamond_charity_title', 'diamond_charity_subtitle',
-			'diamond_trust_title', 'diamond_trust_subtitle',
+			'wpr_hero_eyebrow', 'wpr_hero_title', 'wpr_hero_lead', 'wpr_hero_bg',
+			'wpr_stat_winners', 'wpr_stat_raised', 'wpr_stat_rating',
+			'wpr_topbar_text',
+			'wpr_active_title', 'wpr_active_subtitle',
+			'wpr_winners_title', 'wpr_winners_subtitle',
+			'wpr_charity_title', 'wpr_charity_subtitle',
+			'wpr_trust_title', 'wpr_trust_subtitle',
 			'wpraffle_theme_footer_about',
-			'diamond_social_facebook', 'diamond_social_instagram', 'diamond_social_x', 'diamond_social_tiktok', 'diamond_social_youtube',
+			'wpr_social_facebook', 'wpr_social_instagram', 'wpr_social_x', 'wpr_social_tiktok', 'wpr_social_youtube',
 		);
 
 		foreach ( $text_fields as $key ) {
 			if ( isset( $posted[ $key ] ) ) {
 				$val = $posted[ $key ];
 				// URLs vs text.
-				if ( false !== strpos( $key, '_social_' ) || 'diamond_hero_bg' === $key ) {
+				if ( false !== strpos( $key, '_social_' ) || 'wpr_hero_bg' === $key ) {
 					set_theme_mod( $key, esc_url_raw( $val ) );
 				} else {
-					set_theme_mod( $key, sanitize_text_field( $val ) );
+					// The hero title documents <span class="accent">, so keep safe HTML there.
+					set_theme_mod( $key, 'wpr_hero_title' === $key ? wp_kses_post( $val ) : sanitize_text_field( $val ) );
 				}
 			}
 		}
 
 		// Page assignments (dropdowns). Stored as theme_mods so the resolvers
 		// in template-tags.php find them via get_theme_mod().
-		$page_keys = array( 'diamond_page_competitions', 'diamond_page_winners', 'diamond_page_charities' );
+		$page_keys = array( 'wpr_page_competitions', 'wpr_page_winners', 'wpr_page_charities' );
 		foreach ( $page_keys as $key ) {
-			$val = isset( $posted[ $key ] ) ? absint( $posted[ $key ] ) : 0;
-			set_theme_mod( $key, $val );
+			if ( isset( $posted[ $key ] ) ) {
+				set_theme_mod( $key, absint( $posted[ $key ] ) );
+			}
 		}
 	}
 
@@ -986,6 +988,16 @@ final class WPRaffle_Theme_Settings {
 				continue;
 			}
 			$value = $input[ $key ];
+
+			// Code fields keep their line breaks.
+			if ( in_array( $key, array( 'custom_css', 'admin_custom_css', 'login_custom_css' ), true ) ) {
+				$clean[ $key ] = wp_strip_all_tags( (string) $value );
+				continue;
+			}
+			if ( 'custom_js' === $key ) {
+				$clean[ $key ] = current_user_can( 'unfiltered_html' ) ? (string) $value : ( get_option( self::OPTION, array() )['custom_js'] ?? '' );
+				continue;
+			}
 
 			if ( 'sections' === $key ) {
 				$sections = is_array( $value ) ? $value : array();
@@ -1145,7 +1157,11 @@ final class WPRaffle_Theme_Settings {
 		// locked down (wp_kses_post strips script wrappers, but raw JS in the
 		// footer is intentional here — admin-only capability gates this).
 		$saved['custom_css']       = isset( $posted['custom_css'] ) ? wp_strip_all_tags( $posted['custom_css'] ) : '';
-		$saved['custom_js']        = isset( $posted['custom_js'] ) ? wp_strip_all_tags( $posted['custom_js'] ) : '';
+		// Stripping tags would corrupt code such as "a<b". Instead, only users
+		// who may publish scripts can change it.
+		if ( isset( $posted['custom_js'] ) && current_user_can( 'unfiltered_html' ) ) {
+			$saved['custom_js'] = (string) $posted['custom_js'];
+		}
 		$saved['admin_custom_css'] = isset( $posted['admin_custom_css'] ) ? wp_strip_all_tags( $posted['admin_custom_css'] ) : '';
 		return $saved;
 	}
@@ -1418,7 +1434,7 @@ final class WPRaffle_Theme_Settings {
 		// Custom JS in the footer.
 		if ( ! empty( $s['custom_js'] ) ) {
 			add_action( 'wp_footer', function() use ( $s ) {
-				echo "\n<script>\n/* Custom JS */\n" . $s['custom_js'] . "\n</script>\n"; // phpcs:ignore WordPress.Security.OutputNotEscaped
+				echo "\n<script>\n/* Custom JS */\n" . str_ireplace( '</script', '<\/script', $s['custom_js'] ) . "\n</script>\n"; // phpcs:ignore WordPress.Security.OutputNotEscaped
 			}, 999 );
 		}
 	}

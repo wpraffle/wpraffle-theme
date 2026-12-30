@@ -65,8 +65,6 @@ final class WPRaffle_Theme_Features {
 		add_action( 'wp_dashboard_setup', array( $this, 'register_dashboard_widget' ) );
 
 		// Import/Export handlers.
-		add_action( 'admin_init', array( $this, 'handle_export' ) );
-		add_action( 'admin_init', array( $this, 'handle_import' ) );
 
 		// Mega menu walker filter.
 		add_filter( 'wp_nav_menu_args', array( $this, 'mega_menu_walker' ) );
@@ -149,7 +147,9 @@ final class WPRaffle_Theme_Features {
 	public function ajax_social_proof() {
 		check_ajax_referer( 'wpr_nonce', 'nonce' );
 
-		if ( ! wpraffle_theme_has_plugin() ) {
+		// This returns real buyers' first names, so honour the off switch.
+		$s = WPRaffle_Theme_Settings::instance()->get_settings();
+		if ( 'on' !== $s['social_proof'] || ! wpraffle_theme_has_plugin() ) {
 			wp_send_json_error();
 		}
 
@@ -237,71 +237,6 @@ final class WPRaffle_Theme_Features {
 			</p>
 		</div>
 		<?php
-	}
-
-	/* ---------------------------------------------------------------------
-	 * Import / Export
-	 * ------------------------------------------------------------------- */
-
-	/**
-	 * Handle the export action (downloads a JSON file).
-	 */
-	public function handle_export() {
-		if ( ! isset( $_GET['wprt_export'] ) || ! current_user_can( 'manage_options' ) ) {
-			return;
-		}
-		check_admin_referer( 'wprt_export' );
-
-		$settings = get_option( 'wpraffle_theme_settings', array() );
-		$json     = wp_json_encode( $settings );
-
-		header( 'Content-Type: application/json' );
-		header( 'Content-Disposition: attachment; filename="wpraffle-theme-settings.json"' );
-		header( 'Cache-Control: no-cache' );
-		echo $json; // phpcs:ignore WordPress.Security.OutputNotEscaped
-		exit;
-	}
-
-	/**
-	 * Handle the import action (uploads + applies a JSON file).
-	 */
-	public function handle_import() {
-		if ( ! isset( $_POST['wprt_import_submit'] ) || ! current_user_can( 'manage_options' ) ) {
-			return;
-		}
-		check_admin_referer( 'wprt_import' );
-
-		if (
-			empty( $_FILES['wprt_import_file']['tmp_name'] )
-			|| ! is_uploaded_file( $_FILES['wprt_import_file']['tmp_name'] )
-			|| ! isset( $_FILES['wprt_import_file']['error'] )
-			|| UPLOAD_ERR_OK !== (int) $_FILES['wprt_import_file']['error']
-		) {
-			wp_safe_redirect( admin_url( 'themes.php?page=wpraffle-theme-settings&tab=advanced&import=error' ) );
-			exit;
-		}
-		if ( ! empty( $_FILES['wprt_import_file']['size'] ) && (int) $_FILES['wprt_import_file']['size'] > 1048576 ) {
-			wp_safe_redirect( admin_url( 'themes.php?page=wpraffle-theme-settings&tab=advanced&import=size' ) );
-			exit;
-		}
-		$filename = isset( $_FILES['wprt_import_file']['name'] ) ? sanitize_file_name( wp_unslash( $_FILES['wprt_import_file']['name'] ) ) : '';
-		if ( 'json' !== strtolower( pathinfo( $filename, PATHINFO_EXTENSION ) ) ) {
-			wp_safe_redirect( admin_url( 'themes.php?page=wpraffle-theme-settings&tab=advanced&import=type' ) );
-			exit;
-		}
-
-		$json = file_get_contents( $_FILES['wprt_import_file']['tmp_name'] ); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput
-		$data = json_decode( $json, true );
-
-		if ( ! is_array( $data ) ) {
-			wp_safe_redirect( admin_url( 'themes.php?page=wpraffle-theme-settings&tab=advanced&import=error' ) );
-			exit;
-		}
-
-		$data = WPRaffle_Theme_Settings::sanitize_imported_settings( $data );
-		update_option( WPRaffle_Theme_Settings::OPTION, $data );
-		wp_safe_redirect( admin_url( 'themes.php?page=wpraffle-theme-settings&tab=advanced&import=success' ) );
-		exit;
 	}
 
 	/* ---------------------------------------------------------------------

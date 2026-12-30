@@ -41,7 +41,9 @@ final class WPRaffle_Theme_Updater {
 	public function __construct() {
 		add_filter( 'pre_set_site_transient_update_themes', array( $this, 'check_for_update' ) );
 		add_filter( 'themes_api', array( $this, 'themes_api_info' ), 10, 3 );
-		add_filter( 'upgrader_post_install', array( $this, 'after_install' ), 10, 3 );
+		add_filter( 'upgrader_source_selection', array( $this, 'fix_folder_name' ), 10, 4 );
+		add_filter( 'upgrader_pre_download', array( $this, 'verify_download' ), 10, 3 );
+		add_filter( 'auto_update_theme', array( $this, 'maybe_auto_update' ), 10, 2 );
 		add_action( 'admin_init', array( $this, 'handle_manual_check' ) );
 
 		// Cron-driven cache refresh (mirrors the plugin's twicedaily schedule).
@@ -101,10 +103,12 @@ final class WPRaffle_Theme_Updater {
 
 		// Pick the download URL: first .zip asset, else the zipball.
 		$download_url = '';
+		$digest       = '';
 		if ( ! empty( $body['assets'] ) && is_array( $body['assets'] ) ) {
 			foreach ( $body['assets'] as $asset ) {
 				if ( ! empty( $asset['browser_download_url'] ) && preg_match( '/\.zip$/i', $asset['name'] ) ) {
 					$download_url = $asset['browser_download_url'];
+					$digest       = $asset['digest'] ?? '';
 					break;
 				}
 			}
@@ -116,6 +120,7 @@ final class WPRaffle_Theme_Updater {
 		return array(
 			'version'      => ltrim( $body['tag_name'], 'v' ),
 			'download_url' => $download_url,
+			'digest'       => $digest,
 			'released_at'  => isset( $body['published_at'] ) ? $body['published_at'] : '',
 			'changelog'    => isset( $body['body'] ) ? $body['body'] : '',
 			'name'         => isset( $body['name'] ) ? $body['name'] : $body['tag_name'],
@@ -164,7 +169,7 @@ final class WPRaffle_Theme_Updater {
 			$transient = new stdClass();
 		}
 
-		$stylesheet = get_stylesheet();
+		$stylesheet = get_template();
 
 		// No need to re-check if an update is already known.
 		if ( isset( $transient->response[ $stylesheet ] ) ) {
@@ -216,7 +221,7 @@ final class WPRaffle_Theme_Updater {
 		if ( 'theme_information' !== $action ) {
 			return $result;
 		}
-		$stylesheet = get_stylesheet();
+		$stylesheet = get_template();
 		$slug       = isset( $args->slug ) ? $args->slug : '';
 		if ( $slug !== $stylesheet && 'wpraffle-theme' !== $slug && 'diamond' !== $slug ) {
 			return $result;
@@ -246,37 +251,55 @@ final class WPRaffle_Theme_Updater {
 	}
 
 	/**
-	 * After install: ensure the theme folder is named correctly.
+	 * Honour the "install updates automatically" checkbox.
 	 *
-	 * GitHub's zipball extracts to a folder like "wpraffle-wpraffle-theme-abc123".
-	 * Rename it to the stylesheet slug so WordPress finds the theme after update.
-	 *
-	 * @param bool  $response   Install success.
-	 * @param array $hook_extra Extra args (contains 'theme').
-	 * @param array $result     Install result.
-	 * @return array
+	 * @param bool|null $update Current decision.
+	 * @param object    $item   Update offer.
+	 * @return bool|null
 	 */
-	public function after_install( $response, $hook_extra, $result ) {
+	public function maybe_auto_update( $update, $item ) {
+		if ( isset( $item->theme ) && get_template() === $item->theme ) {
+			return $this->auto_update_enabled();
+		}
+		return $update;
+	}
+
+	/**
+	 * Check a release asset against the SHA-256 that GitHub publishes for it.
+	 */
+	public function verify_download( $reply, $package, $upgrader ) {
+		$release = get_transient( 'wpraffle_theme_release_info' );
+		if ( false !== $reply || empty( $release['digest'] ) || $package !== $release['download_url'] || 0 !== strpos( $release['digest'], 'sha256:' ) ) {
+			return $reply;
+		}
+		$file = download_url( $package );
+		if ( is_wp_error( $file ) ) {
+			return $file;
+		}
+		if ( ! hash_equals( substr( $release['digest'], 7 ), (string) hash_file( 'sha256', $file ) ) ) {
+			wp_delete_file( $file );
+			return new WP_Error( 'checksum_mismatch', 'The downloaded theme package does not match its published checksum.' );
+		}
+		return $file;
+	}
+
+	/**
+	 * GitHub zips unpack to a versioned folder. Rename it before install so the
+	 * theme keeps its current folder.
+	 *
+	 * @return string|WP_Error
+	 */
+	public function fix_folder_name( $source, $remote_source, $upgrader, $hook_extra = array() ) {
+		$slug = get_template();
+		if ( is_wp_error( $source ) || ( $hook_extra['theme'] ?? '' ) !== $slug ) {
+			return $source;
+		}
 		global $wp_filesystem;
-
-		$stylesheet = get_stylesheet();
-		if ( ! isset( $hook_extra['theme'] ) || $hook_extra['theme'] !== $stylesheet ) {
-			return $result;
+		$desired = trailingslashit( $remote_source ) . $slug . '/';
+		if ( trailingslashit( $source ) === $desired ) {
+			return $source;
 		}
-
-		$destination = isset( $result['destination'] ) ? $result['destination'] : '';
-		if ( ! $destination ) {
-			return $result;
-		}
-
-		$new_destination = trailingslashit( $wp_filesystem->wp_content_dir() . 'themes' ) . $stylesheet;
-
-		if ( $destination !== $new_destination && isset( $wp_filesystem ) ) {
-			$wp_filesystem->move( $destination, $new_destination );
-			$result['destination'] = $new_destination;
-		}
-
-		return $result;
+		return $wp_filesystem->move( $source, $desired ) ? $desired : new WP_Error( 'rename_failed', 'Could not prepare the theme update folder.' );
 	}
 
 	/* ---------------------------------------------------------------------

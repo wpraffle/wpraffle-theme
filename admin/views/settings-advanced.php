@@ -115,38 +115,7 @@ $s = WPRaffle_Theme_Settings::instance()->get_settings();
 	<hr>
 
 	<h3><?php esc_html_e( 'Import / Export', 'wpraffle-theme' ); ?></h3>
-	<p class="description" style="margin-bottom:1rem;"><?php esc_html_e( 'Back up or transfer your theme settings between sites.', 'wpraffle-theme' ); ?></p>
-	<table class="form-table" role="presentation"><tbody>
-		<tr>
-			<th scope="row"><?php esc_html_e( 'Export settings', 'wpraffle-theme' ); ?></th>
-			<td>
-				<a href="<?php echo esc_url( wp_nonce_url( admin_url( '?wprt_export=1' ), 'wprt_export' ) ); ?>" class="button button-secondary">
-					<span class="dashicons dashicons-download" style="vertical-align:text-top;"></span>
-					<?php esc_html_e( 'Download settings (JSON)', 'wpraffle-theme' ); ?>
-				</a>
-			</td>
-		</tr>
-		<tr>
-			<th scope="row"><?php esc_html_e( 'Import settings', 'wpraffle-theme' ); ?></th>
-			<td>
-				<form method="post" enctype="multipart/form-data" style="display:inline;">
-					<?php wp_nonce_field( 'wprt_import' ); ?>
-					<input type="file" name="wprt_import_file" accept=".json" style="vertical-align:baseline;">
-					<button type="submit" name="wprt_import_submit" value="1" class="button button-secondary">
-						<span class="dashicons dashicons-upload" style="vertical-align:text-top;"></span>
-						<?php esc_html_e( 'Upload & Apply', 'wpraffle-theme' ); ?>
-					</button>
-				</form>
-				<?php if ( isset( $_GET['import'] ) ) : // phpcs:ignore WordPress.Security.NonceVerification.Recommended ?>
-					<?php if ( 'success' === $_GET['import'] ) : ?>
-						<p style="color:#00a32a;font-weight:600;"><?php esc_html_e( '✓ Settings imported successfully.', 'wpraffle-theme' ); ?></p>
-					<?php elseif ( 'error' === $_GET['import'] ) : ?>
-						<p style="color:#d63638;font-weight:600;"><?php esc_html_e( '✗ Import failed. Please check the file is a valid settings JSON.', 'wpraffle-theme' ); ?></p>
-					<?php endif; ?>
-				<?php endif; ?>
-			</td>
-		</tr>
-	</tbody></table>
+	<p class="description"><?php esc_html_e( 'Export and import now live on the Tools tab of the theme Control Center.', 'wpraffle-theme' ); ?></p>
 
 	<hr>
 

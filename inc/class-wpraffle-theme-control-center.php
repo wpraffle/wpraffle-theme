@@ -394,10 +394,10 @@ final class WPRaffle_Theme_Control_Center {
 			update_option( 'page_on_front', (int) $ids['home'] );
 		}
 		if ( ! empty( $ids['competitions'] ) ) {
-			set_theme_mod( 'diamond_page_competitions', (int) $ids['competitions'] );
+			set_theme_mod( 'wpr_page_competitions', (int) $ids['competitions'] );
 		}
 		if ( ! empty( $ids['winners'] ) ) {
-			set_theme_mod( 'diamond_page_winners', (int) $ids['winners'] );
+			set_theme_mod( 'wpr_page_winners', (int) $ids['winners'] );
 		}
 		$this->redirect( 'setup', array( 'pages_created' => $created ) );
 	}
@@ -543,6 +543,9 @@ final class WPRaffle_Theme_Control_Center {
 		}
 		$raw = file_get_contents( $_FILES['settings_file']['tmp_name'] ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_get_contents_file_get_contents
 		$data = json_decode( $raw, true );
+		if ( is_array( $data ) && ! isset( $data['settings'] ) && array_intersect_key( $data, WPRaffle_Theme_Settings::get_defaults() ) ) {
+			$data = array( 'settings' => $data );
+		}
 		if ( ! is_array( $data ) || empty( $data['settings'] ) || ! is_array( $data['settings'] ) ) {
 			$this->redirect( 'tools', array( 'import_error' => 'invalid' ) );
 		}
@@ -550,24 +553,25 @@ final class WPRaffle_Theme_Control_Center {
 		update_option( WPRaffle_Theme_Settings::OPTION, $settings );
 
 		if ( isset( $data['theme_mods'] ) && is_array( $data['theme_mods'] ) ) {
-			$allowed_mods = array(
-				'custom_logo', 'nav_menu_locations', 'diamond_page_competitions', 'diamond_page_winners', 'diamond_page_charities',
-				'diamond_hero_heading', 'diamond_hero_subheading', 'diamond_hero_cta_label', 'diamond_hero_bg',
+			$numbers = array( 'custom_logo', 'wpr_page_competitions', 'wpr_page_winners', 'wpr_page_charities' );
+			$urls    = array( 'wpr_hero_bg', 'wpr_social_facebook', 'wpr_social_instagram', 'wpr_social_x', 'wpr_social_tiktok', 'wpr_social_youtube' );
+			$texts   = array(
+				'wpr_hero_eyebrow', 'wpr_hero_title', 'wpr_hero_lead', 'wpr_stat_winners', 'wpr_stat_raised', 'wpr_stat_rating', 'wpr_topbar_text',
+				'wpr_active_title', 'wpr_active_subtitle', 'wpr_winners_title', 'wpr_winners_subtitle', 'wpr_charity_title', 'wpr_charity_subtitle',
+				'wpr_trust_title', 'wpr_trust_subtitle', 'wpraffle_theme_footer_about',
 			);
-			foreach ( $allowed_mods as $mod ) {
-				if ( ! array_key_exists( $mod, $data['theme_mods'] ) ) {
-					continue;
+			foreach ( $data['theme_mods'] as $mod => $value ) {
+				// Files exported by older versions use the diamond_ prefix.
+				$mod = preg_replace( '/^diamond_/', 'wpr_', (string) $mod );
+				if ( 'nav_menu_locations' === $mod ) {
+					set_theme_mod( $mod, array_map( 'absint', (array) $value ) );
+				} elseif ( in_array( $mod, $numbers, true ) ) {
+					set_theme_mod( $mod, absint( $value ) );
+				} elseif ( in_array( $mod, $urls, true ) ) {
+					set_theme_mod( $mod, esc_url_raw( (string) $value ) );
+				} elseif ( in_array( $mod, $texts, true ) ) {
+					set_theme_mod( $mod, 'wpr_hero_title' === $mod ? wp_kses_post( (string) $value ) : sanitize_text_field( (string) $value ) );
 				}
-				$value = $data['theme_mods'][ $mod ];
-				if ( in_array( $mod, array( 'custom_logo', 'diamond_page_competitions', 'diamond_page_winners', 'diamond_page_charities', 'diamond_hero_bg' ), true ) ) {
-					$value = absint( $value );
-				} elseif ( 'nav_menu_locations' === $mod ) {
-					$locations = is_array( $value ) ? $value : array();
-					$value = array_map( 'absint', $locations );
-				} else {
-					$value = sanitize_text_field( $value );
-				}
-				set_theme_mod( $mod, $value );
 			}
 		}
 		$this->redirect( 'tools', array( 'imported' => 1 ) );

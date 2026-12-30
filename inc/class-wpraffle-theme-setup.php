@@ -42,6 +42,8 @@ final class WPRaffle_Theme_Setup {
 		add_action( 'after_setup_theme', array( $this, 'setup' ), 11 );
 		add_action( 'wp_enqueue_scripts', array( $this, 'enqueue_styles' ), 5 );
 		add_action( 'wp_enqueue_scripts', array( $this, 'enqueue_scripts' ) );
+		add_filter( 'style_loader_tag', array( $this, 'add_integrity' ), 10, 3 );
+		add_filter( 'script_loader_tag', array( $this, 'add_integrity' ), 10, 3 );
 		add_action( 'widgets_init', array( $this, 'register_sidebars' ) );
 		add_filter( 'body_class', array( $this, 'body_classes' ) );
 
@@ -115,10 +117,10 @@ final class WPRaffle_Theme_Setup {
 		// Each is conditional on the Optimization tab toggles (v1.1.0).
 		wp_enqueue_style( 'bootstrap', 'https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css', array(), '5.3.3' );
 		if ( 'on' === $s['load_swiper'] ) {
-			wp_enqueue_style( 'swiper', 'https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css', array(), '11.1.14' );
+			wp_enqueue_style( 'swiper', 'https://cdn.jsdelivr.net/npm/swiper@11.2.10/swiper-bundle.min.css', array(), '11.2.10' );
 		}
 		if ( 'on' === $s['load_fancybox'] ) {
-			wp_enqueue_style( 'fancybox', 'https://cdn.jsdelivr.net/npm/@fancyapps/ui@6/dist/fancybox/fancybox.css', array(), '6.0' );
+			wp_enqueue_style( 'fancybox', 'https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1.15/dist/fancybox/fancybox.css', array(), '6.1.15' );
 		}
 		if ( 'on' === $s['load_font_awesome'] ) {
 			wp_enqueue_style( 'font-awesome', 'https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css', array(), '6.5.2' );
@@ -158,10 +160,10 @@ final class WPRaffle_Theme_Setup {
 
 		wp_enqueue_script( 'bootstrap', 'https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js', array( 'jquery' ), '5.3.3', true );
 		if ( 'on' === $s['load_swiper'] ) {
-			wp_enqueue_script( 'swiper', 'https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js', array(), '11.1.14', true );
+			wp_enqueue_script( 'swiper', 'https://cdn.jsdelivr.net/npm/swiper@11.2.10/swiper-bundle.min.js', array(), '11.2.10', true );
 		}
 		if ( 'on' === $s['load_fancybox'] ) {
-			wp_enqueue_script( 'fancybox', 'https://cdn.jsdelivr.net/npm/@fancyapps/ui@6/dist/fancybox/fancybox.umd.js', array(), '6.0', true );
+			wp_enqueue_script( 'fancybox', 'https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1.15/dist/fancybox/fancybox.umd.js', array(), '6.1.15', true );
 		}
 
 		$deps = array( 'jquery', 'bootstrap' );
@@ -393,4 +395,28 @@ final class WPRaffle_Theme_Setup {
 			echo '<link rel="preload" as="image" href="' . esc_url( $bg ) . '">' . "\n";
 		}
 	}
+
+	/**
+	 * Add Subresource Integrity to the pinned CDN files.
+	 */
+	public function add_integrity( $tag, $handle, $src ) {
+		$hashes = array(
+			'bootstrap@5.3.3/dist/css/bootstrap.min.css' => 'sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH',
+			'bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js' => 'sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz',
+			'swiper@11.2.10/swiper-bundle.min.css' => 'sha384-gAPqlBuTCdtVcYt9ocMOYWrnBZ4XSL6q+4eXqwNycOr4iFczhNKtnYhF3NEXJM51',
+			'swiper@11.2.10/swiper-bundle.min.js' => 'sha384-2UI1PfnXFjVMQ7/ZDEF70CR943oH3v6uZrFQGGqJYlvhh4g6z6uVktxYbOlAczav',
+			'@fancyapps/ui@6.1.15/dist/fancybox/fancybox.css' => 'sha384-oOjnLKEcFZy/fmb/tXEU2ZKyVF+6ZSG3Fq40EWlBMaa7Rsdz+QmhRIUgvXe3el+1',
+			'@fancyapps/ui@6.1.15/dist/fancybox/fancybox.umd.js' => 'sha384-ThiZs7+W5OWR8IucGysN8RNoIOwhdPPkElaT26hqa1aeF76S49TRH9F2xZw9mWGp',
+			'@fortawesome/fontawesome-free@6.5.2/css/all.min.css' => 'sha384-PPIZEGYM1v8zp5Py7UjFb79S58UeqCL9pYVnVPURKEqvioPROaVAJKKLzvH2rDnI',
+		);
+		$path = preg_replace( '/\?.*$/', '', str_replace( 'https://cdn.jsdelivr.net/npm/', '', $src ) );
+		if ( ! isset( $hashes[ $path ] ) || false !== strpos( $tag, 'integrity=' ) ) {
+			return $tag;
+		}
+		$attr = ' integrity="' . esc_attr( $hashes[ $path ] ) . '" crossorigin="anonymous"';
+		// Only the element that loads the file; inline snippets may share the tag string.
+		$url = preg_quote( explode( '?', $src )[0], '#' );
+		return preg_replace( '#(<(?:script|link)\b(?=[^>]*' . $url . '))#', '$1' . $attr, $tag, 1 );
+	}
+
 }

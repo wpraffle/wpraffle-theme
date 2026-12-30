@@ -60,7 +60,7 @@ final class WPRaffle_Theme_TGM {
 		 */
 		$bundled_proelements = WPRAFFLE_THEME_DIR . '/lib/proelements/proelements.zip';
 		if ( file_exists( $bundled_proelements ) ) {
-			$proelements_source = get_stylesheet_directory_uri() . '/lib/proelements/proelements.zip';
+			$proelements_source = get_template_directory_uri() . '/lib/proelements/proelements.zip';
 		} else {
 			$proelements_source = 'https://github.com/proelements/proelements/releases/latest/download/proelements.zip';
 		}
