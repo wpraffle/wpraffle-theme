@@ -65,6 +65,10 @@ if ( $design && wpraffle_theme_has_plugin() ) {
 		$show = ( 'winners' === $section_key && $design && wpraffle_theme_has_plugin() )
 			? (bool) WPRaffle_Theme_Design_Content::winners( 1 )
 			: wpraffle_theme_section_should_show( $section_key );
+		// A design leaves out the charity block until there is a cause to show in it.
+		if ( 'charity' === $section_key && $design && class_exists( 'Raffle_Charity' ) && ! Raffle_Charity::get_active_charities() ) {
+			$show = false;
+		}
 		if ( ! $show ) {
 			continue;
 		}

@@ -66,3 +66,17 @@ body.wpr-preset-residence a.wprt-rs-item { display: grid; grid-template-columns:
 body.wpr-preset-residence .raffle-qty-pills-row { flex-direction: column; }
 body.wpr-preset-residence .raffle-qty-pills-row > * { flex: none; width: 100%; min-height: 52px; flex-direction: row; justify-content: space-between; align-items: center; padding: 0 16px; border-radius: 14px; }
 .wpr-preset-residence [class*="charit"] .eyebrow { color: #14233c !important; }
+
+body.wpr-preset-residence a.wprt-header-cta { display: inline-flex; align-items: center; min-height: 40px; padding: 0 16px; background: var(--wpr-accent); color: var(--wprt-action-text, #000); border-radius: 999px; font-weight: 700; font-size: 14px; text-decoration: none; white-space: nowrap; }
+.wpr-preset-residence .wprt-rs-story { display: grid; gap: 16px; margin-top: 30px; }
+.wpr-preset-residence .wprt-rs-story img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 16px; }
+.wpr-preset-residence .wprt-rs-story h2 { font-size: 28px; margin: 0 0 8px; }
+@media (min-width: 900px) { .wpr-preset-residence .wprt-rs-story { grid-template-columns: 1fr 1fr; align-items: center; } .wpr-preset-residence .wprt-rs-story:nth-of-type(even) img { order: 2; } }
+body.wpr-preset-residence .raffle-bundle-pill { display: grid !important; grid-template-columns: 1fr auto; text-align: left; padding: 12px 16px !important; }
+body.wpr-preset-residence .raffle-bundle-unit { display: block; grid-column: 1; font-size: 12px; color: var(--d-muted); }
+body.wpr-preset-residence .raffle-bundle-qty { grid-column: 1; grid-row: 1; }
+body.wpr-preset-residence .raffle-bundle-price { grid-column: 2; grid-row: 1 / span 2; align-self: center; font-size: 20px; }
+body.wpr-preset-residence .raffle-bundle-badge { grid-column: 1 / -1; }
+body.wpr-preset-residence .wpr-charity { background: #e7efe9; }
+body.wpr-preset-residence .wpr-charity__total { color: #14233b; }
+body.wpr-preset-residence .wpr-charity__label, body.wpr-preset-residence .wpr-charity .eyebrow { color: #3b4a63 !important; }

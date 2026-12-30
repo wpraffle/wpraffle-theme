@@ -45,6 +45,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 			</nav>
 
 			<div class="wpr-header__actions">
+				<?php do_action( 'wpraffle_theme_header_actions' ); ?>
 				<?php if ( class_exists( 'WooCommerce' ) ) : ?>
 					<?php get_template_part( 'template-parts/search-toggle' ); ?>
 					<?php

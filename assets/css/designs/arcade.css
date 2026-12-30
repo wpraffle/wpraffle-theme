@@ -86,3 +86,7 @@ body.wpr-preset-arcade a.wprt-ar-card:hover, body.wpr-preset-arcade a.wprt-ar-ca
 .wpr-preset-arcade .wprt-ar-spec dt::before { content: "> "; }
 body.wpr-preset-arcade span[style*="--wpr-draw-color"] { color: #0a0e2a !important; }
 body.wpr-preset-arcade [class*="charit"] .eyebrow { color: #0a0e2a !important; }
+
+.wpr-preset-arcade .wprt-ar-ticker { margin: 0; padding: 8px 12px; background: var(--wpr-accent-2); color: #0a0e2a; font: 9px/1.8 var(--wpr-font-head); text-align: center; text-transform: uppercase; }
+.wpr-preset-arcade .wprt-ar-card__foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 12px; color: var(--d-muted); }
+.wpr-preset-arcade .wprt-ar-card i { padding: 9px 10px; background: var(--wpr-accent); color: #0a0e2a; border-radius: 6px; font: normal 9px var(--wpr-font-head); text-transform: uppercase; }

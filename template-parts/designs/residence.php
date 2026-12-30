@@ -29,6 +29,13 @@ if ( 'hero' === $part && $lead ) :
 	<div class="container wprt-block">
 		<?php $c::specs( $d['specs'], 'wprt-rs-tiles', 6 ); ?>
 		<?php $c::property_tabs( $lead ); ?>
+		<?php foreach ( $d['story'] as $i => $s ) : ?>
+			<div class="wprt-rs-story">
+				<?php if ( isset( $d['photos'][ $i ] ) ) : ?><img src="<?php echo esc_url( $d['photos'][ $i ] ); ?>" alt="" loading="lazy"><?php endif; ?>
+				<div><h2><?php echo esc_html( $s[0] ); ?></h2><p><?php echo esc_html( $s[1] ); ?></p></div>
+			</div>
+		<?php endforeach; ?>
+		<?php $c::bonus( $lead ); ?>
 		<?php $prizes = $c::instant_wins( $lead->id ); if ( $prizes ) : ?>
 			<h2 class="wprt-h"><?php esc_html_e( 'More to win in this draw', 'wpraffle-theme' ); ?></h2>
 			<ul class="wprt-rs-prizes"><?php foreach ( $prizes as $name => $n ) : ?><li><strong><?php echo esc_html( $name ); ?></strong><span><?php /* translators: %d: prizes left. */ echo esc_html( sprintf( __( '%d left · instant win', 'wpraffle-theme' ), $n['left'] ) ); ?></span></li><?php endforeach; ?></ul>

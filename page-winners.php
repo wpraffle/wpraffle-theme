@@ -12,7 +12,7 @@ get_header();
 	<section class="wprt-page-hero"><div class="container"><span class="wprt-page-kicker"><?php esc_html_e( 'Real winners', 'wpraffle-theme' ); ?></span><h1><?php the_title(); ?></h1><p><?php echo esc_html( has_excerpt() ? get_the_excerpt() : __( 'Real prizes, real people, paid out instantly.', 'wpraffle-theme' ) ); ?></p></div></section>
 	<section class="wprt-page-content"><div class="container">
 		<?php if ( trim( get_the_content() ) ) : ?><div class="wprt-reading-width wprt-page-intro"><?php the_content(); ?></div><?php endif; ?>
-		<?php if ( wpraffle_theme_has_plugin() && shortcode_exists( 'wpraffle_winners' ) ) : ?>
+		<?php if ( wpraffle_theme_has_plugin() && shortcode_exists( 'wpraffle_winners' ) && ! has_shortcode( get_the_content(), 'wpraffle_winners' ) ) : ?>
 			<?php echo do_shortcode( '[wpraffle_winners]' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
 			<h2 class="wprt-results-heading"><?php esc_html_e( 'All draw results', 'wpraffle-theme' ); ?></h2>
 		<?php endif; ?>

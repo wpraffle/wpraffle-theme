@@ -20,7 +20,7 @@ if ( 'hero' === $part && $lead ) :
 	<section class="wprt-ms-hero" aria-labelledby="wprt-ms-title">
 		<div class="wprt-ms-hero__media"><?php $c::image( $lead, true ); ?></div>
 		<div class="wprt-ms-hero__text">
-			<p class="wprt-ms-kicker"><?php /* translators: %s: draw date. */ echo esc_html( sprintf( __( 'Drawn %s', 'wpraffle-theme' ), $c::draw_time( $lead, 'j F' ) ) ); ?></p>
+			<p class="wprt-ms-kicker"><?php echo esc_html( sprintf( /* translators: 1: competition number, 2: draw date. */ __( 'Draw No. %1$d · %2$s', 'wpraffle-theme' ), $lead->id, $c::draw_time( $lead, 'j F' ) ) ); ?></p>
 			<h1 id="wprt-ms-title"><?php echo esc_html( $lead->title ); ?></h1>
 			<?php if ( $d['tagline'] ) : ?><p class="wprt-ms-ref"><?php echo esc_html( $d['tagline'] ); ?></p><?php endif; ?>
 			<a class="wprt-cta" href="<?php echo esc_url( $c::url( $lead ) ); ?>"><?php /* translators: %s: price. */ echo esc_html( sprintf( __( 'Enter · %s', 'wpraffle-theme' ), wpr_price( $lead->ticket_price ) ) ); ?></a>

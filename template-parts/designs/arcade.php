@@ -16,6 +16,7 @@ $lead  = WPRaffle_Theme_Designs::hero_raffle();
 $comps = 'active' === $part ? $c::open_raffles() : array();
 
 if ( 'hero' === $part && $lead ) : ?>
+	<p class="wprt-ar-ticker"><?php /* translators: %s: draw time. */ echo esc_html( sprintf( __( '★ Next draw %s ★ Free entry route ★', 'wpraffle-theme' ), $c::draw_time( $lead, 'D g:ia' ) ) ); ?></p>
 	<section class="container wprt-ar-hero" aria-labelledby="wprt-ar-title">
 		<div class="wprt-ar-cabinet">
 			<div class="wprt-ar-screen"><?php $c::image( $lead, true ); ?></div>
@@ -46,6 +47,7 @@ if ( 'hero' === $part && $lead ) : ?>
 					<strong><?php echo esc_html( $r->title ); ?></strong>
 					<em><?php echo esc_html( wpr_price( $r->ticket_price ) ); ?></em>
 					<?php $c::progress( $r ); ?>
+					<span class="wprt-ar-card__foot"><span><?php /* translators: %d: percent. */ echo esc_html( sprintf( __( '%d%% sold', 'wpraffle-theme' ), $p ) ); ?></span><i><?php esc_html_e( 'Play', 'wpraffle-theme' ); ?></i></span>
 				</a>
 			<?php endforeach; ?>
 		</div>

@@ -177,7 +177,7 @@ body.wprt-design .raffle-right-col { padding-inline: 0; }
 body.wprt-design .wprt-page-hero { background: var(--d-surface); color: var(--d-text); padding: 36px 0; border-bottom: 1px solid var(--d-line); }
 body.wprt-design .wprt-page-hero:after { display: none; }
 body.wprt-design .wprt-page-hero h1 { color: var(--d-text); font-size: clamp(30px, 4.5vw, 52px); margin: 4px 0 0; }
-body.wprt-design .wprt-page-hero p { color: var(--d-muted); }
+body.wprt-design .wprt-page-hero p { color: color-mix(in srgb, var(--wprt-page-hero-text, var(--d-text)) 76%, transparent); }
 body.wprt-design .wprt-page-kicker { color: var(--d-kicker, var(--d-accent)); }
 
 /* Filters take the room they need rather than the whole row. */
@@ -238,3 +238,35 @@ body.wprt-design .wprt-tabs__list button[aria-selected="true"] { background: var
 body.wprt-design .wpr-trust__item { background: var(--d-surface); border: 1px solid var(--d-line); }
 body.wprt-design .wpr-trust__item h3, body.wprt-design .wpr-trust__item h4, body.wprt-design .wpr-trust__item strong { color: var(--d-text) !important; }
 body.wprt-design .wpr-trust__item p { color: var(--d-muted) !important; }
+
+.wprt-design .wprt-bonus { margin-top: 26px; }
+.wprt-design .wprt-bonus ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
+.wprt-design .wprt-bonus li { display: flex; flex-direction: column; gap: 2px; padding: 14px 16px; background: var(--d-surface); border: 1px solid var(--d-line); border-radius: var(--d-radius-lg); color: var(--d-text); }
+.wprt-design .wprt-bonus span { color: var(--d-muted); font-size: 13px; }
+
+/* ---- Customer pages ---- */
+body.wprt-design.woocommerce-account .woocommerce-MyAccount-navigation ul li a { color: var(--d-text); }
+body.wprt-design.woocommerce-account .woocommerce-MyAccount-navigation ul li a:hover { background: var(--d-raised); }
+body.wprt-design.woocommerce-account .woocommerce-MyAccount-navigation ul li.is-active a { background: var(--d-accent); color: var(--d-on-accent); }
+body.wprt-design .wprt-how-it-works__step, body.wprt-design .wprt-faq-item, body.wprt-design .wprt-empty-state { background: var(--d-surface) !important; border: 1px solid var(--d-line) !important; border-radius: var(--d-radius-lg); color: var(--d-text); }
+body.wprt-design .wprt-how-it-works__title, body.wprt-design .wprt-empty-state h2 { color: var(--d-text) !important; }
+body.wprt-design .wprt-how-it-works__text, body.wprt-design .wprt-empty-state p { color: var(--d-muted) !important; }
+body.wprt-design .wprt-how-it-works__num { color: var(--d-on-accent); }
+body.wprt-design .text-muted, body.wprt-design .woocommerce-breadcrumb, body.wprt-design .woocommerce-breadcrumb a { color: var(--d-muted) !important; }
+body.wprt-design .woocommerce-info, body.wprt-design .woocommerce-message { color: var(--d-text); }
+body.wprt-design .wpr-shop-hero { background: var(--d-surface) !important; border-bottom: 1px solid var(--d-line); padding: 36px 0 !important; }
+body.wprt-design .wpr-shop-hero h1 { color: var(--d-text) !important; }
+body.wprt-design .wpr-shop-hero .eyebrow { color: var(--d-kicker, var(--d-accent)) !important; }
+body.wprt-design .wpr-shop-hero p { color: var(--d-muted) !important; }
+body.wprt-design .woocommerce-breadcrumb { width: calc(100% - 24px); max-width: 1296px; margin: 14px auto; }
+/* Accent colours are picked for fills; as small text they need the link shade. */
+body.wprt-design .raffle-winners-tab-btn.active { color: var(--d-link, var(--d-accent)) !important; border-bottom-color: var(--d-link, var(--d-accent)) !important; }
+body.wprt-design .wpr-winner a, body.wprt-design .wc-block-components-product-name, body.wprt-design a.wpr-winner__link { color: var(--d-link, var(--d-accent)) !important; }
+body.wprt-design .raffle-thankyou__ticket { color: var(--d-text); }
+body.wprt-design .wprt-how-it-works__num { color: var(--d-on-accent) !important; }
+body.wprt-design .raffle-thankyou__title, body.wprt-design .raffle-thankyou__count { color: var(--d-on-accent) !important; }
+body.wprt-design .raffle-thankyou__header { background: var(--d-accent); color: var(--d-on-accent); }
+body.wprt-design .woocommerce-info a, body.wprt-design .woocommerce-message a, body.wprt-design .woocommerce-table a { color: var(--d-link, var(--d-accent)) !important; }
+body.wprt-design a.raffle-entry-list-download-btn { background: var(--d-accent) !important; color: var(--d-on-accent) !important; }
+body.wprt-design .raffle-complaint button[type="submit"], body.wprt-design form button.wp-element-button { background: var(--d-accent); color: var(--d-on-accent); }
+body.wprt-design [style*="--wpr-success-bg"] span[style*="--wpr-text-muted"] { color: #2f3b33 !important; }

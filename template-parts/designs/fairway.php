@@ -42,6 +42,8 @@ if ( 'hero' === $part && $lead ) :
 					<span><?php echo esc_html( $c::draw_time( $r, 'l j M' ) ); ?></span>
 					<em><?php echo esc_html( wpr_price( $r->ticket_price ) ); ?></em>
 					<?php $c::progress( $r ); ?>
+					<small><?php /* translators: %d: percent. */ echo esc_html( sprintf( __( '%d%% sold', 'wpraffle-theme' ), $c::percent( $r ) ) ); ?></small>
+					<i><?php esc_html_e( 'Enter now', 'wpraffle-theme' ); ?></i>
 				</a>
 			<?php endforeach; ?>
 		</div>

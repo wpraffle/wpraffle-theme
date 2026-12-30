@@ -15,11 +15,10 @@ get_header( 'shop' );
 <header class="wpr-shop-hero section--dark" style="padding:3.5rem 0;">
 	<div class="container">
 		<span class="eyebrow" style="color:#fff;opacity:.85;"><?php esc_html_e( 'Live Now', 'wpraffle-theme' ); ?></span>
-		<?php if ( apply_filters( 'woocommerce_show_page_title', true ) ) : ?>
-			<h1 class="mb-2" style="color:#fff;font-size:clamp(1.8rem,4vw,2.75rem);">
-				<?php woocommerce_page_title(); ?>
-			</h1>
-		<?php endif; ?>
+		<?php // This header is the page's only heading; the stock title is switched off elsewhere. ?>
+		<h1 class="mb-2" style="color:#fff;font-size:clamp(1.8rem,4vw,2.75rem);">
+			<?php woocommerce_page_title(); ?>
+		</h1>
 		<p class="mb-0" style="color:rgba(255,255,255,.85);"><?php esc_html_e( 'Explore prizes, entry prices and draw dates.', 'wpraffle-theme' ); ?></p>
 	</div>
 </header>

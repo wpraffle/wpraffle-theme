@@ -48,6 +48,19 @@ final class WPRaffle_Theme_Design_Content {
 		}
 	}
 
+	/** Early-bird and bonus prizes, exactly as the owner listed them. */
+	public static function bonus( $raffle ) {
+		$d = self::details( $raffle );
+		if ( ! $d['bonus'] ) {
+			return;
+		}
+		echo '<div class="wprt-bonus"><h2 class="wprt-h">' . esc_html__( 'Bonus prizes', 'wpraffle-theme' ) . '</h2><ul>';
+		foreach ( $d['bonus'] as $b ) {
+			echo '<li><strong>' . esc_html( $b[0] ) . '</strong><span>' . esc_html( $b[1] ) . '</span></li>';
+		}
+		echo '</ul></div>';
+	}
+
 	/** Each design presents the key facts in its own way. */
 	public static function single_details( $raffle ) {
 		$design = WPRaffle_Theme_Designs::current();
@@ -55,6 +68,7 @@ final class WPRaffle_Theme_Design_Content {
 			return;
 		}
 		$d      = self::details( $raffle );
+		self::bonus( $raffle );
 		$blocks = array(
 			'jackpot'   => array( __( 'What you win', 'wpraffle-theme' ), 'wprt-jp-facts' ),
 			'motor'     => array( __( 'The car', 'wpraffle-theme' ), 'wprt-mo-table' ),
@@ -90,6 +104,12 @@ final class WPRaffle_Theme_Design_Content {
 					<tr><th scope="row"><label for="wprt_specs"><?php esc_html_e( 'Key facts', 'wpraffle-theme' ); ?></label></th>
 						<td><textarea class="large-text" rows="6" id="wprt_specs" name="wprt_details[specs]" placeholder="BHP | 480&#10;Mileage | 6,200&#10;Gearbox | Automatic"><?php echo esc_textarea( $d['specs_text'] ); ?></textarea>
 						<p class="description"><?php esc_html_e( 'One per line as Name | Value. Shown as the spec strip, "what\'s in the bag" or property facts, depending on the theme.', 'wpraffle-theme' ); ?></p></td></tr>
+					<tr><th scope="row"><label for="wprt_bonus"><?php esc_html_e( 'Bonus prizes', 'wpraffle-theme' ); ?></label></th>
+						<td><textarea class="large-text" rows="3" id="wprt_bonus" name="wprt_details[bonus]" placeholder="<?php esc_attr_e( '£1,000 cash | Enter by 31 January', 'wpraffle-theme' ); ?>"><?php echo esc_textarea( $d['bonus_text'] ); ?></textarea>
+						<p class="description"><?php esc_html_e( 'Prize | Condition, one per line, for early-bird or bonus prizes. These are shown only: you draw and award them yourself, so put the rules in the competition terms.', 'wpraffle-theme' ); ?></p></td></tr>
+					<tr><th scope="row"><label for="wprt_story"><?php esc_html_e( 'Story sections', 'wpraffle-theme' ); ?></label></th>
+						<td><textarea class="large-text" rows="4" id="wprt_story" name="wprt_details[story]" placeholder="<?php esc_attr_e( 'Mornings by the water | Full-width doors open on to the terrace.', 'wpraffle-theme' ); ?>"><?php echo esc_textarea( $d['story_text'] ); ?></textarea>
+						<p class="description"><?php esc_html_e( 'Heading | Text, one per line. The Residence homepage pairs each with one of your extra photos.', 'wpraffle-theme' ); ?></p></td></tr>
 					<tr><th scope="row"><label for="wprt_photos"><?php esc_html_e( 'More photos', 'wpraffle-theme' ); ?></label></th>
 						<td><textarea class="large-text" rows="3" id="wprt_photos" name="wprt_details[photos]" placeholder="<?php esc_attr_e( 'One image address per line', 'wpraffle-theme' ); ?>"><?php echo esc_textarea( implode( "\n", $d['photos'] ) ); ?></textarea></td></tr>
 					<tr><th scope="row"><label for="wprt_floorplan"><?php esc_html_e( 'Floor plan image', 'wpraffle-theme' ); ?></label></th>
@@ -124,6 +144,16 @@ final class WPRaffle_Theme_Design_Content {
 				$specs[] = $parts;
 			}
 		}
+		$pairs = array();
+		foreach ( array( 'bonus' => 8, 'story' => 6 ) as $key => $max ) {
+			$pairs[ $key ] = array();
+			foreach ( preg_split( '/\r\n|\r|\n/', $text( $key ) ) as $line ) {
+				$parts = array_map( 'sanitize_text_field', explode( '|', $line, 2 ) );
+				if ( 2 === count( $parts ) && '' !== $parts[0] && '' !== $parts[1] && count( $pairs[ $key ] ) < $max ) {
+					$pairs[ $key ][] = $parts;
+				}
+			}
+		}
 		$photos = array_values( array_filter( array_map( static function ( $url ) {
 			return esc_url_raw( trim( $url ), array( 'http', 'https' ) );
 		}, preg_split( '/\r\n|\r|\n/', $text( 'photos' ) ) ) ) );
@@ -131,6 +161,8 @@ final class WPRaffle_Theme_Design_Content {
 		return array(
 			'tagline'   => sanitize_text_field( $text( 'tagline' ) ),
 			'specs'     => $specs,
+			'bonus'     => $pairs['bonus'],
+			'story'     => $pairs['story'],
 			'photos'    => array_slice( $photos, 0, 12 ),
 			'floorplan' => esc_url_raw( trim( $text( 'floorplan' ) ), array( 'http', 'https' ) ),
 		);
@@ -140,10 +172,12 @@ final class WPRaffle_Theme_Design_Content {
 
 	public static function details( $raffle ) {
 		$saved = $raffle && ! empty( $raffle->wc_product_id ) ? get_post_meta( $raffle->wc_product_id, self::META, true ) : array();
-		$d     = wp_parse_args( is_array( $saved ) ? $saved : array(), array( 'tagline' => '', 'specs' => array(), 'photos' => array(), 'floorplan' => '' ) );
-		$d['specs_text'] = implode( "\n", array_map( static function ( $s ) {
-			return $s[0] . ' | ' . $s[1];
-		}, $d['specs'] ) );
+		$d     = wp_parse_args( is_array( $saved ) ? $saved : array(), array( 'tagline' => '', 'specs' => array(), 'bonus' => array(), 'story' => array(), 'photos' => array(), 'floorplan' => '' ) );
+		foreach ( array( 'specs', 'bonus', 'story' ) as $key ) {
+			$d[ $key . '_text' ] = implode( "\n", array_map( static function ( $s ) {
+				return $s[0] . ' | ' . $s[1];
+			}, $d[ $key ] ) );
+		}
 		return $d;
 	}
 

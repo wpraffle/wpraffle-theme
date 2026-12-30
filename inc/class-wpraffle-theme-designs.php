@@ -52,6 +52,7 @@ final class WPRaffle_Theme_Designs {
 		add_filter( 'wpraffle_theme_settings', array( __CLASS__, 'settings' ), 20 );
 		add_action( 'wp_enqueue_scripts', array( __CLASS__, 'enqueue' ), 1100 );
 		add_filter( 'body_class', array( __CLASS__, 'body_class' ), 20 );
+		add_action( 'wpraffle_theme_header_actions', array( __CLASS__, 'header_cta' ) );
 	}
 
 	/** The selected design, or an empty string for every other preset. */
@@ -77,6 +78,17 @@ final class WPRaffle_Theme_Designs {
 			$classes[] = 'wprt-design';
 		}
 		return $classes;
+	}
+
+	/** Residence keeps a way into the lead draw in the header. */
+	public static function header_cta() {
+		if ( 'residence' !== self::current() ) {
+			return;
+		}
+		$lead = self::hero_raffle();
+		if ( $lead ) {
+			echo '<a class="wprt-header-cta" href="' . esc_url( WPRaffle_Theme_Design_Content::url( $lead ) ) . '">' . esc_html__( 'Enter now', 'wpraffle-theme' ) . '</a>';
+		}
 	}
 
 	public static function enqueue() {

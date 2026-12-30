@@ -80,3 +80,4 @@ body.wpr-preset-maison a.wprt-ms-item { display: grid; gap: 18px; margin: 0 auto
 .wpr-preset-maison .wprt-single-facts h2 { text-align: center; }
 .wpr-preset-maison dl.wprt-ms-table div { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding: 14px 0; border-top: 1px solid var(--d-line); }
 .wpr-preset-maison .wprt-ms-table dt { font-size: 11px; letter-spacing: .24em; text-transform: uppercase; color: var(--d-muted); font-weight: 400; }
+body.wpr-preset-maison .wprt-page-hero .wprt-page-kicker { color: var(--wprt-page-hero-text, #fff); opacity: .8; }

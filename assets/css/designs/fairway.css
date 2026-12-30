@@ -84,3 +84,7 @@ body.wpr-preset-fairway a.wprt-fw-card { display: flex; flex-direction: column; 
 .wpr-preset-fairway .wprt-fw-board th { background: var(--wpr-accent-2); color: #fff; text-align: left; padding: 10px; font: 500 14px var(--wpr-font-head); text-transform: uppercase; }
 .wpr-preset-fairway .wprt-fw-board td { padding: 10px; border-bottom: 1px solid var(--d-line); }
 .wpr-preset-fairway [class*="charit"] .eyebrow { color: #14261d !important; }
+
+body.wpr-preset-fairway .wpr-header__actions a[class*="cart"] { border: 1px solid var(--wpr-accent); border-radius: 50%; min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+.wpr-preset-fairway .wprt-fw-card small { color: var(--d-muted); }
+.wpr-preset-fairway .wprt-fw-card i { display: flex; align-items: center; justify-content: center; min-height: 40px; background: var(--wpr-accent-2); color: #fff; border-radius: 6px; font: normal 500 14px var(--wpr-font-head); text-transform: uppercase; letter-spacing: .08em; }
