@@ -1,0 +1,41 @@
+/* Residence: navy and saffron with an editorial serif. For house draws. */
+body.wprt-design.wpr-preset-residence {
+	--d-bg: #fbf8f2;
+	--d-surface: #ffffff;
+	--d-raised: #f3eee2;
+	--d-line: #e5ddca;
+	--d-text: #14233c;
+	--d-muted: #57627a;
+	--d-radius: 10px;
+	--d-radius-lg: 16px;
+	--d-radius-pill: 10px;
+	--d-fill: var(--wpr-accent);
+	--d-card: #ffffff;
+	--d-card-text: #14233c;
+	--d-card-muted: #57627a;
+	--d-card-line: #e5ddca;
+	--d-bar: #f3eee2;
+	--d-bar-text: #14233c;
+	--d-cta: var(--wpr-accent-2);
+	--d-cta-text: #ffffff;
+	--d-panel: #ffffff;
+	--d-panel-text: #14233c;
+	--d-panel-line: #e5ddca;
+	--d-pick: var(--wpr-accent-2);
+	--d-pick-text: #ffffff;
+	--d-board: var(--wpr-accent-2);
+	--d-board-text: #ffffff;
+	--d-board-line: var(--wpr-accent);
+	--d-kicker: #8a6200;
+	--d-link: #8a6200;
+}
+body.wpr-preset-residence .wprt-showcase__body { background: var(--wpr-accent-2); color: #fff; border-radius: 16px; }
+body.wpr-preset-residence .wprt-showcase__media img { border-radius: 16px; }
+body.wpr-preset-residence .wprt-showcase .wprt-showcase__title, body.wpr-preset-residence .raffle-title-main { text-transform: none; }
+body.wpr-preset-residence .wprt-showcase .wprt-showcase__title { color: #fff; }
+body.wpr-preset-residence .wprt-showcase__when { color: var(--wpr-accent); }
+body.wpr-preset-residence .wprt-showcase__countdown .rc-card__cd-unit { background: rgba(255,255,255,.08) !important; border-color: rgba(255,255,255,.16) !important; }
+body.wpr-preset-residence .wprt-showcase__countdown .rc-card__cd-num, body.wpr-preset-residence .wprt-showcase__countdown .rc-card__cd-label { color: #fff !important; }
+body.wpr-preset-residence .wprt-showcase__progress { background: rgba(255,255,255,.2); border-radius: 10px; }
+body.wpr-preset-residence .wprt-showcase__progress span { background: var(--wpr-accent); }
+body.wpr-preset-residence .raffle-list-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr)) !important; }

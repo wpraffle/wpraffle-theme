@@ -36,7 +36,9 @@ body.wprt-design.wpr-preset-jackpot {
 .wpr-preset-jackpot .wprt-showcase__progress span { background: var(--wpr-accent); }
 .wpr-preset-jackpot a.wprt-showcase__cta { border-radius: 999px; }
 @media (max-width: 899px) {
-	.wpr-preset-jackpot .wprt-showcase { margin: 0 12px; border-radius: 24px; }
+	.wpr-preset-jackpot .wprt-showcase { border-radius: 24px; }
+	.wpr-preset-jackpot .wprt-showcase__media { border-radius: 24px 24px 0 0; overflow: hidden; }
+	.wpr-preset-jackpot .wprt-showcase__body { border-radius: 0 0 24px 24px; }
 }
 @media (min-width: 900px) {
 	.wpr-preset-jackpot .wprt-showcase__media img, .wpr-preset-jackpot .wprt-showcase__body { border-radius: 24px; }

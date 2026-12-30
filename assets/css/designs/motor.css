@@ -39,3 +39,4 @@ body.wprt-design.wpr-preset-motor {
 .wpr-preset-motor .rc-card__progress-bar { height: 4px; }
 .wpr-preset-motor .rc-card a.rc-card__cta { font-family: var(--wpr-font-head); font-size: 17px; letter-spacing: .08em; }
 .wpr-preset-motor .raffle-title-main { font-weight: 800; }
+@media (max-width: 899px) { body.wprt-design.wpr-preset-motor .wprt-showcase { padding-inline: 0; max-width: none; } }

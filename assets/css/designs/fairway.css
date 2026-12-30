@@ -1,0 +1,48 @@
+/* Fairway: clubhouse green and gold on cream. For golf and sporting prizes. */
+body.wprt-design.wpr-preset-fairway {
+	--d-bg: #f7f4ea;
+	--d-surface: #ffffff;
+	--d-raised: #f0ecdd;
+	--d-line: #ddd6c0;
+	--d-text: #14261d;
+	--d-muted: #55655c;
+	--d-radius: 6px;
+	--d-radius-lg: 10px;
+	--d-radius-pill: 6px;
+	--d-fill: var(--wpr-accent-2);
+	--d-card: #ffffff;
+	--d-card-text: #14261d;
+	--d-card-muted: #55655c;
+	--d-card-line: #ddd6c0;
+	--d-bar: #f0ecdd;
+	--d-bar-text: #14261d;
+	--d-cta: var(--wpr-accent-2);
+	--d-cta-text: #ffffff;
+	--d-panel: #ffffff;
+	--d-panel-text: #14261d;
+	--d-panel-line: #ddd6c0;
+	--d-pick: var(--wpr-accent-2);
+	--d-pick-text: #ffffff;
+	--d-board: var(--wpr-accent-2);
+	--d-board-text: #ffffff;
+	--d-board-line: var(--wpr-accent);
+	--d-kicker: #7a5f1f;
+	--d-link: #7a5f1f;
+}
+body.wpr-preset-fairway .wprt-showcase__body { background: var(--wpr-accent-2); color: #fff; border-radius: 10px; text-align: center; }
+body.wpr-preset-fairway .wprt-showcase__media img { border-radius: 10px; }
+body.wpr-preset-fairway .wprt-showcase .wprt-showcase__title { color: #fff; }
+body.wpr-preset-fairway .wprt-showcase__when { color: var(--wpr-accent); }
+body.wpr-preset-fairway .wprt-showcase__countdown .rc-card__cd-unit { background: rgba(255,255,255,.08) !important; border-color: rgba(201,162,75,.5) !important; }
+body.wpr-preset-fairway .wprt-showcase__countdown .rc-card__cd-num, body.wpr-preset-fairway .wprt-showcase__countdown .rc-card__cd-label { color: #fff !important; }
+body.wpr-preset-fairway .wprt-showcase__progress { background: rgba(255,255,255,.2); }
+body.wpr-preset-fairway .wprt-showcase__progress span { background: var(--wpr-accent); }
+body.wpr-preset-fairway .section-head { text-align: center; flex-direction: column; align-items: center; }
+body.wpr-preset-fairway .section-head h2:after { content: ""; display: block; width: 64px; height: 3px; margin: 10px auto 0; background: var(--wpr-accent); }
+body.wpr-preset-fairway .rc-card__title { text-transform: uppercase; }
+@media (max-width: 599px) {
+	.wpr-preset-fairway .raffle-list-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 10px !important; }
+	.wpr-preset-fairway .raffle-list-grid .rc-card__title { font-size: 15px; }
+	.wpr-preset-fairway .raffle-list-grid .rc-card__countdown { display: none; }
+	.wpr-preset-fairway .raffle-list-grid .rc-card a.rc-card__cta { font-size: 12px; }
+}

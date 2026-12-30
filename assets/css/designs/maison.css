@@ -1,0 +1,40 @@
+/* Maison: a quiet ivory gallery. For watches and luxury. */
+body.wprt-design.wpr-preset-maison {
+	--d-bg: #f5f3ef;
+	--d-surface: #fbfaf7;
+	--d-raised: #efece5;
+	--d-line: #d9d4ca;
+	--d-text: #1a1917;
+	--d-muted: #6b665d;
+	--d-radius: 0px;
+	--d-radius-lg: 0px;
+	--d-radius-pill: 0px;
+	--d-fill: var(--wpr-accent);
+	--d-card: #fbfaf7;
+	--d-card-text: #1a1917;
+	--d-card-muted: #6b665d;
+	--d-card-line: #d9d4ca;
+	--d-bar: #efece5;
+	--d-bar-text: #1a1917;
+	--d-cta: var(--wpr-accent);
+	--d-cta-text: var(--wprt-action-text, #fff);
+	--d-panel: #fbfaf7;
+	--d-panel-text: #1a1917;
+	--d-panel-line: #d9d4ca;
+	--d-pick: #1a1917;
+	--d-pick-text: #ffffff;
+	--d-board: #fbfaf7;
+	--d-board-text: #1a1917;
+	--d-board-line: #d9d4ca;
+	--d-kicker: #6b5d3e;
+}
+body.wpr-preset-maison h1, body.wpr-preset-maison h2 { font-weight: 500; letter-spacing: .01em; }
+body.wpr-preset-maison .wprt-showcase .wprt-showcase__title, body.wpr-preset-maison .raffle-title-main { text-transform: none; font-weight: 500; }
+body.wpr-preset-maison .wprt-showcase__body { text-align: center; }
+body.wpr-preset-maison .wprt-showcase__progress, body.wpr-preset-maison .rc-card__progress-bar, body.wpr-preset-maison .raffle-progress-bar-wrap { height: 1px; min-height: 1px; border-radius: 0; background: var(--d-line); }
+body.wpr-preset-maison .wprt-showcase__progress span { background: var(--d-text); }
+body.wpr-preset-maison a.wprt-showcase__cta, body.wpr-preset-maison button.raffle-enter-comp-btn, body.wpr-preset-maison .rc-card a.rc-card__cta { font-family: var(--wpr-font-sans); font-size: 13px; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; }
+body.wpr-preset-maison .raffle-list-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)) !important; gap: 40px 28px !important; }
+body.wpr-preset-maison .rc-card { border: 0; background: transparent; text-align: center; }
+body.wpr-preset-maison .rc-card__title { text-align: center; font-size: 26px; font-weight: 500; }
+body.wpr-preset-maison .rc-card__price { justify-content: center; }

@@ -23,7 +23,7 @@ $instant   = isset( $instant[ $raffle->id ] ) ? (int) $instant[ $raffle->id ] : 
 $cash      = ! empty( $raffle->enable_cash_alternative ) ? wpr_price( $raffle->cash_alternative_amount ) : '';
 wp_enqueue_script( 'raffle-shop-countdown', RAFFLE_SYSTEM_URL . 'assets/js/shop-countdown.js', array( 'jquery' ), RAFFLE_SYSTEM_VERSION, true );
 ?>
-<section class="wprt-showcase" aria-labelledby="wprt-showcase-title">
+<section class="container wprt-showcase" aria-labelledby="wprt-showcase-title">
 	<?php if ( $raffle->prize_image ) : ?>
 		<div class="wprt-showcase__media"><img src="<?php echo esc_url( $raffle->prize_image ); ?>" alt="" fetchpriority="high"></div>
 	<?php endif; ?>

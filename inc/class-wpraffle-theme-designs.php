@@ -1,6 +1,6 @@
 <?php
 /**
- * Full theme designs (1.5.0): Jackpot and Motor.
+ * Full theme designs (1.5.0).
  *
  * A design is a preset with its own layout, type and card style. Nothing here
  * runs unless one of these presets is selected, so existing sites keep their
@@ -26,6 +26,10 @@ final class WPRaffle_Theme_Designs {
 			'head' => 'Saira Condensed',
 			'body' => 'Saira',
 		),
+		'fairway'   => array( 'head' => 'Oswald', 'body' => 'Source Sans 3' ),
+		'maison'    => array( 'head' => 'Cormorant Garamond', 'body' => 'Jost' ),
+		'residence' => array( 'head' => 'Fraunces', 'body' => 'Inter' ),
+		'arcade'    => array( 'head' => 'Press Start 2P', 'body' => 'Space Grotesk' ),
 	);
 
 	/** Font files shipped with the theme: family => [ file slug, weights ]. */
@@ -34,6 +38,14 @@ final class WPRaffle_Theme_Designs {
 		'Archivo'         => array( 'archivo', array( 500, 700, 800 ) ),
 		'Saira Condensed' => array( 'saira-condensed', array( 600, 800 ) ),
 		'Saira'           => array( 'saira', array( 400, 600 ) ),
+		'Oswald'             => array( 'oswald', array( 500, 600 ) ),
+		'Source Sans 3'      => array( 'source-sans-3', array( 400, 600, 700 ) ),
+		'Cormorant Garamond' => array( 'cormorant-garamond', array( 500, 600 ) ),
+		'Jost'               => array( 'jost', array( 400, 500 ) ),
+		'Fraunces'           => array( 'fraunces', array( 600, 700 ) ),
+		'Inter'              => array( 'inter', array( 400, 600 ) ),
+		'Press Start 2P'     => array( 'press-start-2p', array( 400 ) ),
+		'Space Grotesk'      => array( 'space-grotesk', array( 400, 500, 700 ) ),
 	);
 
 	public static function init() {

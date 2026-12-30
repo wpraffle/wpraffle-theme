@@ -1197,3 +1197,7 @@
 
 /* 1.5.0 design previews */
 .is-jackpot .wprt-mini-browser,.is-jackpot .wprt-mini-hero{background:#111013}.is-jackpot .wprt-mini-hero{background:#e1001a}.is-jackpot .wprt-mini-hero em{background:#ffe600;border-radius:999px}.is-motor .wprt-mini-browser,.is-motor .wprt-mini-hero{background:#0b0c0e}.is-motor .wprt-mini-hero em{background:#ff6a2b;border-radius:0}.is-motor .wprt-mini-cards i{border-radius:0;background:#14161a}
+.is-fairway .wprt-mini-browser{background:#0f3d2e}.is-fairway .wprt-mini-hero{background:#0f3d2e}.is-fairway .wprt-mini-hero em{background:#c9a24b}
+.is-maison .wprt-mini-browser{background:#d9d4ca}.is-maison .wprt-mini-hero{background:#1a1917}.is-maison .wprt-mini-hero em{background:#f5f3ef}
+.is-residence .wprt-mini-browser{background:#14233c}.is-residence .wprt-mini-hero{background:#14233c}.is-residence .wprt-mini-hero em{background:#f2b632}
+.is-arcade .wprt-mini-browser{background:#0a0e2a}.is-arcade .wprt-mini-hero{background:#141a45}.is-arcade .wprt-mini-hero em{background:#35f2e0}

@@ -317,6 +317,30 @@ final class WPRaffle_Theme_Control_Center {
 				'description' => __( 'Near-black showroom, full-width prize photography, square edges and orange actions. Self-hosted fonts.', 'wpraffle-theme' ),
 				'class' => 'is-motor',
 			),
+			'fairway' => array(
+				'name' => __( 'Fairway', 'wpraffle-theme' ),
+				'tagline' => __( 'Golf and sporting prizes', 'wpraffle-theme' ),
+				'description' => __( 'Clubhouse green and gold on cream, centred headings and two-up cards. Self-hosted fonts.', 'wpraffle-theme' ),
+				'class' => 'is-fairway',
+			),
+			'maison' => array(
+				'name' => __( 'Maison', 'wpraffle-theme' ),
+				'tagline' => __( 'Watches and luxury', 'wpraffle-theme' ),
+				'description' => __( 'Quiet ivory gallery, fine serif type, one prize at a time and thin progress lines. Self-hosted fonts.', 'wpraffle-theme' ),
+				'class' => 'is-maison',
+			),
+			'residence' => array(
+				'name' => __( 'Residence', 'wpraffle-theme' ),
+				'tagline' => __( 'House draws', 'wpraffle-theme' ),
+				'description' => __( 'Navy and saffron with an editorial serif, roomy sections for a story-led draw. Self-hosted fonts.', 'wpraffle-theme' ),
+				'class' => 'is-residence',
+			),
+			'arcade' => array(
+				'name' => __( 'Arcade', 'wpraffle-theme' ),
+				'tagline' => __( 'Tech and gaming', 'wpraffle-theme' ),
+				'description' => __( 'Loud neon on deep navy with pixel headings and chunky cards. Self-hosted fonts.', 'wpraffle-theme' ),
+				'class' => 'is-arcade',
+			),
 			'default' => array(
 				'name' => __( 'WPRaffle', 'wpraffle-theme' ),
 				'tagline' => __( 'Bold modern competition site', 'wpraffle-theme' ),
@@ -508,6 +532,10 @@ final class WPRaffle_Theme_Control_Center {
 		$saved = array_merge( $saved, $presets[ $preset ]['colours'] );
 
 		$layout_defaults = array(
+			'fairway'   => array( 'card_ratio' => '4-3', 'card_progress' => 'thick', 'card_hover' => 'lift', 'header_scroll' => 'shrink' ),
+			'maison'    => array( 'card_ratio' => 'square', 'card_progress' => 'thin', 'card_hover' => 'zoom', 'header_scroll' => 'shrink' ),
+			'residence' => array( 'card_ratio' => '16-9', 'card_progress' => 'thick', 'card_hover' => 'lift', 'header_scroll' => 'shrink' ),
+			'arcade'    => array( 'card_ratio' => '4-3', 'card_progress' => 'thick', 'card_hover' => 'border', 'header_scroll' => 'shrink' ),
 			'jackpot' => array( 'card_ratio' => 'square', 'card_progress' => 'thick', 'card_hover' => 'lift', 'header_scroll' => 'shrink' ),
 			'motor'   => array( 'card_ratio' => '16-9', 'card_progress' => 'thin', 'card_hover' => 'zoom', 'header_scroll' => 'shrink' ),
 			'default' => array( 'card_ratio' => '4-3', 'card_progress' => 'thick', 'card_hover' => 'lift', 'header_scroll' => 'shrink' ),

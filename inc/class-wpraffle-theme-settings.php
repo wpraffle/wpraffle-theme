@@ -350,6 +350,58 @@ final class WPRaffle_Theme_Settings {
 					'body'     => '#0b0c0e',
 				),
 			),
+			'fairway' => array(
+				'name'    => __( 'Fairway', 'wpraffle-theme' ),
+				'colours' => array(
+					'accent'   => '#c9a24b',
+					'accent_2' => '#0f3d2e',
+					'dark'     => '#14261d',
+					'light'    => '#f7f4ea',
+					'success'  => '#2e7d4f',
+					'danger'   => '#b3372f',
+					'warning'  => '#b8860b',
+					'body'     => '#14261d',
+				),
+			),
+			'maison' => array(
+				'name'    => __( 'Maison', 'wpraffle-theme' ),
+				'colours' => array(
+					'accent'   => '#1a1917',
+					'accent_2' => '#8a7b5c',
+					'dark'     => '#1a1917',
+					'light'    => '#f5f3ef',
+					'success'  => '#3d6b4f',
+					'danger'   => '#9b2f28',
+					'warning'  => '#8a6d1f',
+					'body'     => '#1a1917',
+				),
+			),
+			'residence' => array(
+				'name'    => __( 'Residence', 'wpraffle-theme' ),
+				'colours' => array(
+					'accent'   => '#f2b632',
+					'accent_2' => '#14233c',
+					'dark'     => '#14233c',
+					'light'    => '#fbf8f2',
+					'success'  => '#2e7d5b',
+					'danger'   => '#b3372f',
+					'warning'  => '#c98a14',
+					'body'     => '#14233c',
+				),
+			),
+			'arcade' => array(
+				'name'    => __( 'Arcade', 'wpraffle-theme' ),
+				'colours' => array(
+					'accent'   => '#35f2e0',
+					'accent_2' => '#ff3ea5',
+					'dark'     => '#0a0e2a',
+					'light'    => '#eef0ff',
+					'success'  => '#5ef29a',
+					'danger'   => '#ff5c7a',
+					'warning'  => '#ffd166',
+					'body'     => '#0a0e2a',
+				),
+			),
 			'diamond' => array(
 				'name'    => __( 'Diamond', 'wpraffle-theme' ),
 				'colours' => array(
@@ -1081,7 +1133,7 @@ final class WPRaffle_Theme_Settings {
 
 		// Enforce enumerated fields after generic sanitisation.
 		$enums = array(
-			'preset' => array( 'default','diamond','golf','retro','car','elite','jackpot','motor' ),
+			'preset' => array( 'default','diamond','golf','retro','car','elite','jackpot','motor','fairway','maison','residence','arcade' ),
 			'dark_mode' => array( 'off','auto','manual' ),
 			'hero_primary_link_type' => array( 'shop','page','custom' ),
 			'hero_secondary_link_type' => array( 'winners-section','winners-page','page','custom' ),

@@ -1,0 +1,49 @@
+/* Arcade: neon on deep navy. For tech and gaming. */
+body.wprt-design.wpr-preset-arcade {
+	--d-bg: #0a0e2a;
+	--d-surface: #141a45;
+	--d-raised: #1b2257;
+	--d-line: #2e3784;
+	--d-text: #eef0ff;
+	--d-muted: #aab1e6;
+	--d-radius: 4px;
+	--d-radius-lg: 6px;
+	--d-radius-pill: 4px;
+	--d-fill: var(--wpr-accent-2);
+	--d-card: #141a45;
+	--d-card-text: #eef0ff;
+	--d-card-muted: #aab1e6;
+	--d-card-line: #2e3784;
+	--d-bar: #1b2257;
+	--d-bar-text: #eef0ff;
+	--d-cta: var(--wpr-accent);
+	--d-cta-text: var(--wprt-action-text, #000);
+	--d-panel: #141a45;
+	--d-panel-text: #eef0ff;
+	--d-panel-line: #2e3784;
+	--d-pick: var(--wpr-accent);
+	--d-pick-text: #0a0e2a;
+	--d-board: #141a45;
+	--d-board-text: #eef0ff;
+	--d-board-line: var(--wpr-accent-2);
+	--d-kicker: var(--wpr-accent);
+}
+body.wpr-preset-arcade h1, body.wpr-preset-arcade h2, body.wpr-preset-arcade h3, body.wpr-preset-arcade .wpr-logo__text { line-height: 1.5; letter-spacing: 0; }
+body.wpr-preset-arcade .wpr-logo__text { font-size: 13px; }
+body.wpr-preset-arcade h2 { font-size: clamp(17px, 2.4vw, 26px); }
+body.wpr-preset-arcade .wprt-showcase .wprt-showcase__title { font-size: clamp(20px, 3.2vw, 34px); line-height: 1.5; }
+body.wpr-preset-arcade .wprt-page-hero h1, body.wpr-preset-arcade .raffle-title-main { font-size: clamp(18px, 2.6vw, 30px); line-height: 1.5; }
+body.wpr-preset-arcade .wprt-showcase__body { background: var(--d-surface); border: 2px solid var(--wpr-accent); box-shadow: 6px 6px 0 var(--wpr-accent-2); }
+body.wpr-preset-arcade .wprt-showcase__when { color: var(--wpr-accent); }
+body.wpr-preset-arcade .wprt-showcase__progress { background: var(--d-line); }
+body.wpr-preset-arcade .wprt-showcase__progress span { background: var(--wpr-accent-2); }
+body.wpr-preset-arcade a.wprt-showcase__cta, body.wpr-preset-arcade button.raffle-enter-comp-btn { font-size: 14px; }
+body.wpr-preset-arcade .raffle-price-value, body.wpr-preset-arcade .rc-card__price-amount, body.wpr-preset-arcade .rc-card__cd-num, body.wpr-preset-arcade .raffle-cd-num, body.wpr-preset-arcade .wprt-cd-num { font-family: var(--wpr-font-sans); font-weight: 700; }
+body.wpr-preset-arcade .rc-card { border-width: 2px; }
+body.wpr-preset-arcade .rc-card__title { font-family: var(--wpr-font-sans); font-weight: 700; }
+@media (max-width: 599px) {
+	.wpr-preset-arcade .raffle-list-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 10px !important; }
+	.wpr-preset-arcade .raffle-list-grid .rc-card__countdown { display: none; }
+	.wpr-preset-arcade .raffle-list-grid .rc-card__title { font-size: 14px; }
+	.wpr-preset-arcade .raffle-list-grid .rc-card a.rc-card__cta { font-size: 12px; }
+}
