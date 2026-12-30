@@ -4,13 +4,12 @@
 .wprt-cc details { background: #fff; border: 1px solid #dcdcde; border-radius: 10px; margin-bottom: 10px; padding: 0 14px 12px; }
 .wprt-cc summary { cursor: pointer; font-weight: 600; font-size: 14px; padding: 12px 0; }
 .wprt-cc details:not([open]) { padding-bottom: 0; }
-.wprt-cc__themes { display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 8px; }
+.wprt-cc__themes { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 8px; }
 .wprt-cc__theme { position: relative; display: flex; flex-direction: column; gap: 2px; padding: 6px; border: 2px solid #dcdcde; border-radius: 8px; cursor: pointer; }
 .wprt-cc__theme input { position: absolute; opacity: 0; }
 .wprt-cc__theme:has(input:checked) { border-color: #2271b1; box-shadow: 0 0 0 1px #2271b1; }
 .wprt-cc__theme:has(input:focus-visible) { outline: 2px solid #2271b1; outline-offset: 2px; }
-.wprt-cc__swatch { display: flex; align-items: flex-end; gap: 4px; height: 46px; padding: 6px; border-radius: 5px; border: 1px solid rgba(0,0,0,.12); }
-.wprt-cc__swatch i { width: 16px; height: 16px; border-radius: 50%; }
+.wprt-cc__shot { display: block; width: 100%; height: auto; border-radius: 5px; border: 1px solid rgba(0,0,0,.12); }
 .wprt-cc__name { font-weight: 600; }
 .wprt-cc__theme small { color: #646970; }
 .wprt-cc__row { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 10px; }

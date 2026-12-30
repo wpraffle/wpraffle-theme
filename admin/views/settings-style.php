@@ -36,11 +36,7 @@ $fields = array(
 			<a href="<?php echo esc_url( wp_nonce_url( admin_url( 'themes.php?page=wpraffle-theme-settings&tab=style&preset=' . $slug ), 'wprt_apply_preset', 'wprt_preset_nonce' ) ); ?>"
 				class="wpr-preset <?php echo $current_preset === $slug ? 'is-active' : ''; ?>"
 				data-preset="<?php echo esc_attr( $slug ); ?>">
-				<span class="wpr-preset-swatches">
-					<?php foreach ( array( 'accent', 'accent_2', 'dark', 'light' ) as $ck ) : ?>
-						<span style="background:<?php echo esc_attr( $preset['colours'][ $ck ] ); ?>;"></span>
-					<?php endforeach; ?>
-				</span>
+				<img class="wpr-preset-shot" src="<?php echo esc_url( WPRaffle_Theme_Control_Center::preview_image( $slug ) ); ?>" alt="" width="720" height="450" loading="lazy">
 				<span class="wpr-preset-name"><?php echo esc_html( $preset['name'] ); ?></span>
 			</a>
 		<?php endforeach; ?>

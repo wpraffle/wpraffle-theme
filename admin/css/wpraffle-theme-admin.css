@@ -197,7 +197,7 @@
 /* ------------------------------------------------------------------ *
  * Colour presets
  * ------------------------------------------------------------------ */
-.wpr-presets { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1rem 0 1.5rem; }
+.wpr-presets { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 0.75rem; margin: 1rem 0 1.5rem; }
 .wpr-preset {
 	display: flex;
 	flex-direction: column;
@@ -216,8 +216,7 @@
 	border-color: var(--wprt-accent, #14161a);
 	box-shadow: 0 0 0 3px rgba(228, 103, 138, 0.15);
 }
-.wpr-preset-swatches { display: flex; gap: 2px; width: 100%; border-radius: 4px; overflow: hidden; }
-.wpr-preset-swatches span { display: block; height: 28px; flex: 1 1 0; }
+.wpr-preset-shot { display: block; width: 100%; height: auto; border-radius: 6px; border: 1px solid rgba(0,0,0,.1); }
 .wpr-preset-name { font-weight: 600; font-size: 0.85rem; color: #2c2c2c; }
 .wpr-color-picker { max-width: 140px; }
 

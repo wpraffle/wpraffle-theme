@@ -86,10 +86,7 @@ if ( isset( $messages[ $done ] ) ) {
 							data-second="<?php echo esc_attr( $p['colours']['accent_2'] ); ?>"
 							data-bg="<?php echo esc_attr( isset( $bgs[ $slug ] ) ? $bgs[ $slug ] : $p['colours']['light'] ); ?>"
 							data-design="<?php echo isset( $designs[ $slug ] ) ? '1' : ''; ?>">
-						<span class="wprt-cc__swatch" style="background:<?php echo esc_attr( isset( $bgs[ $slug ] ) ? $bgs[ $slug ] : $p['colours']['dark'] ); ?>">
-							<i style="background:<?php echo esc_attr( $p['colours']['accent'] ); ?>"></i>
-							<i style="background:<?php echo esc_attr( $p['colours']['accent_2'] ); ?>"></i>
-						</span>
+						<img class="wprt-cc__shot" src="<?php echo esc_url( WPRaffle_Theme_Control_Center::preview_image( $slug ) ); ?>" alt="" width="720" height="450" loading="lazy">
 						<span class="wprt-cc__name"><?php echo esc_html( $p['name'] ); ?></span>
 						<small><?php echo isset( $designs[ $slug ] ) ? esc_html__( 'Full design', 'wpraffle-theme' ) : esc_html__( 'Colour style', 'wpraffle-theme' ); ?></small>
 					</label>
