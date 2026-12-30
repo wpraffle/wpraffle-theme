@@ -1,6 +1,6 @@
 # WPRaffle Theme
 
-Version 1.4.6
+Version 1.4.7
 
 The companion WordPress theme for WPRaffle includes competition pages, WooCommerce layouts, customer account styling and configurable homepage sections.
 
@@ -9,7 +9,7 @@ The companion WordPress theme for WPRaffle includes competition pages, WooCommer
 - WordPress 6.5 or later
 - PHP 8.1 or later
 - WooCommerce 8.0 or later
-- WPRaffle 1.4.6
+- WPRaffle 1.4.7
 
 Elementor is optional for native pages. Elementor templates require the relevant builder features.
 
@@ -26,6 +26,15 @@ Elementor is optional for native pages. Elementor templates require the relevant
 - Optional Elementor templates, widgets and dynamic tags
 - Settings import and export
 
+## What's new in 1.4.7
+
+- Fixed the upgrade step that deleted saved theme values. Values already deleted must be restored from a backup.
+- Fixed the Content tab not saving, and page assignments made by setup and import.
+- Settings import keeps CSS and JavaScript line breaks; changing custom JavaScript requires the unfiltered_html capability.
+- Social proof returns data only when enabled. CDN files are pinned with integrity hashes.
+- Theme auto-update now works: sites with it ticked will update automatically.
+- One import/export tool, on the Control Center Tools tab.
+
 ## What's new in 1.4.6
 
 - Advanced filters sit inside an expandable panel, with counts and removable selections.
@@ -40,13 +49,13 @@ Elementor is optional for native pages. Elementor templates require the relevant
 ## Installation
 
 1. Back up your files, database and theme settings.
-2. Install and activate WooCommerce and WPRaffle 1.4.6.
-3. Upload `wpraffle-theme-1.4.6.zip` through Appearance → Themes → Add New → Upload Theme.
+2. Install and activate WooCommerce and WPRaffle 1.4.7.
+3. Upload `wpraffle-theme-1.4.7.zip` through Appearance → Themes → Add New → Upload Theme.
 4. Activate the theme and open Theme Options or the Control Centre.
 5. Configure your preset, menus, homepage sections, site identity and images.
 6. Clear caches and check the competition, cart, checkout and account pages.
 
-Existing settings and saved card layouts are preserved. Version 1.4.6 adds no theme database tables. Use a child theme for custom PHP and template changes.
+Existing settings and saved card layouts are preserved. Version 1.4.7 adds no theme database tables. Use a child theme for custom PHP and template changes.
 
 ## Homepage and content
 

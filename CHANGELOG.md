@@ -1,5 +1,15 @@
 # wpraffle-theme — Changelog
 
+## [1.4.7] — 2026-12-30
+
+### Fixed
+- Fixed the upgrade step that deleted saved theme values. Values already deleted must be restored from a backup.
+- Fixed the Content tab not saving, and page assignments made by setup and import.
+- Settings import keeps CSS and JavaScript line breaks; changing custom JavaScript requires the unfiltered_html capability.
+- Social proof returns data only when enabled. CDN files are pinned with integrity hashes.
+- Theme auto-update now works: sites with it ticked will update automatically.
+- One import/export tool, on the Control Center Tools tab.
+
 ## [1.4.6] — 2026-10-11
 
 - Compact discovery into status/sort and expandable advanced filters with counts and removable selected-filter labels.

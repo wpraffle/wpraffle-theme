@@ -6,7 +6,7 @@ Tested up to: 7.1
 Requires PHP: 8.1
 WC requires at least: 8.0
 WC tested up to: 11.2
-Stable tag: 1.4.6
+Stable tag: 1.4.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -117,6 +117,14 @@ Before production, verify existing settings/child-theme upgrades, every importan
 GPL-2.0-or-later. Preserve bundled third-party license notices. This package does not certify raffle legality, independent draw fairness or every extension's compatibility.
 
 == Changelog ==
+
+= 1.4.7 =
+* Fixed the upgrade step that deleted saved theme values. Values already deleted must be restored from a backup.
+* Fixed the Content tab not saving, and page assignments made by setup and import.
+* Settings import keeps CSS and JavaScript line breaks; changing custom JavaScript requires the unfiltered_html capability.
+* Social proof returns data only when enabled. CDN files are pinned with integrity hashes.
+* Theme auto-update now works: sites with it ticked will update automatically.
+* One import/export tool, on the Control Center Tools tab.
 
 = 1.4.6 =
 
