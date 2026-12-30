@@ -164,3 +164,6 @@ body.wprt-design .raffle-container > .raffle-trust ~ * { order: 2; }
 body.wprt-design .wpr-nav a { text-decoration: none; }
 body.wprt-design .raffle-title-main { font-size: clamp(30px, 4vw, 46px); }
 body.wprt-design .wprt-countdown-banner .wprt-cd-unit, body.wprt-design .wprt-advanced-filters, body.wprt-design .section .btn, body.wprt-design .raffle-manual-qty-input-wrap input { border-radius: var(--d-radius); }
+
+/* Text on the accent colour must stay readable over plugin defaults. */
+body.wprt-design button.raffle-enter-comp-btn, body.wprt-design .raffle-tab-btn.active, body.wprt-design .raffle-tab-btn.active *, body.wprt-design .raffle-sticky-bar button, body.wprt-design a.wprt-showcase__cta { color: var(--d-on-accent) !important; }
