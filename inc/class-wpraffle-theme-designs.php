@@ -97,7 +97,13 @@ final class WPRaffle_Theme_Designs {
 	 */
 	public static function font_css( $design ) {
 		$css = '';
-		foreach ( self::DESIGNS[ $design ] as $family ) {
+		$settings = WPRaffle_Theme_Settings::instance()->get_settings();
+		$picked   = array_intersect( array( $settings['heading_font'], $settings['body_font'] ), array_keys( self::FONTS ) );
+		foreach ( array_unique( array_merge( array_values( self::DESIGNS[ $design ] ), $picked ) ) as $family ) {
+			// Inter is also the stock "theme's own font" value, so only load it when the design uses it.
+			if ( 'Inter' === $family && ! in_array( 'Inter', self::DESIGNS[ $design ], true ) ) {
+				continue;
+			}
 			list( $slug, $weights ) = self::FONTS[ $family ];
 			foreach ( $weights as $weight ) {
 				foreach ( array(
@@ -110,7 +116,6 @@ final class WPRaffle_Theme_Designs {
 			}
 		}
 
-		$settings = WPRaffle_Theme_Settings::instance()->get_settings();
 		$defaults = WPRaffle_Theme_Settings::get_defaults();
 		$vars     = '';
 		if ( $settings['heading_font'] === $defaults['heading_font'] ) {

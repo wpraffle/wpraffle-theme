@@ -537,6 +537,7 @@ final class WPRaffle_Theme_Settings {
 		wp_enqueue_script( 'wpraffle-theme-admin', WPRAFFLE_THEME_URI . '/admin/js/wpraffle-theme-admin.js', array( 'jquery', 'wp-color-picker' ), WPRAFFLE_THEME_VERSION, true );
 		wp_localize_script( 'wpraffle-theme-admin', 'WPRaffleThemeAdmin', array(
 			'searchIndex' => array(
+				array( 'tab' => 'customise', 'label' => __( 'Customise, live preview, theme, colours, fonts, homepage order, saved looks', 'wpraffle-theme' ) ),
 				array( 'tab' => 'style', 'label' => __( 'Style, colours, presets, branding, theme variation', 'wpraffle-theme' ) ),
 				array( 'tab' => 'typography', 'label' => __( 'Typography, fonts, headings, body text, font size', 'wpraffle-theme' ) ),
 				array( 'tab' => 'header', 'label' => __( 'Header, navigation, mobile menu, sticky header, dark mode', 'wpraffle-theme' ) ),
@@ -564,6 +565,7 @@ final class WPRaffle_Theme_Settings {
 		// Tab labels.
 		$tab_labels = array(
 			'dashboard'     => __( 'Dashboard', 'wpraffle-theme' ),
+			'customise'     => __( 'Customise', 'wpraffle-theme' ),
 			'setup'         => __( 'Setup', 'wpraffle-theme' ),
 			'starter-sites' => __( 'Starter Sites', 'wpraffle-theme' ),
 			'templates'     => __( 'Template Library', 'wpraffle-theme' ),
@@ -596,6 +598,7 @@ final class WPRaffle_Theme_Settings {
 		// Dashicon per tab.
 		$tab_icons = array(
 			'dashboard'     => 'dashboard',
+			'customise'     => 'art',
 			'setup'         => 'admin-settings',
 			'starter-sites' => 'layout',
 			'templates'     => 'screenoptions',
@@ -627,7 +630,7 @@ final class WPRaffle_Theme_Settings {
 
 		// Grouped navigation.
 		$tab_groups = array(
-			__( 'Control Centre', 'wpraffle-theme' ) => array( 'dashboard', 'setup', 'starter-sites', 'templates', 'plugins' ),
+			__( 'Control Centre', 'wpraffle-theme' ) => array( 'dashboard', 'customise', 'setup', 'starter-sites', 'templates', 'plugins' ),
 			__( 'Design', 'wpraffle-theme' )         => array( 'style', 'typography', 'buttons', 'header', 'footer', 'product-cards' ),
 			__( 'Pages', 'wpraffle-theme' )          => array( 'homepage', 'blog', 'login', 'error404', 'maintenance' ),
 			__( 'Content', 'wpraffle-theme' )        => array( 'content', 'faqs', 'testimonials' ),
@@ -690,7 +693,7 @@ final class WPRaffle_Theme_Settings {
 				</div>
 
 				<?php
-				$action_tabs = array( 'dashboard', 'setup', 'starter-sites', 'templates', 'tools', 'status' );
+				$action_tabs = array( 'customise', 'dashboard', 'setup', 'starter-sites', 'templates', 'tools', 'status' );
 				$is_action_tab = in_array( $current_tab, $action_tabs, true );
 				?>
 				<?php if ( ! $is_action_tab ) : ?>

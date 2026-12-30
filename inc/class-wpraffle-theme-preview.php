@@ -5,6 +5,7 @@ final class WPRaffle_Theme_Preview {
         add_action( 'wp_ajax_wprt_preview', array( __CLASS__, 'create' ) );
         add_action( 'admin_post_wprt_preview_style', array( __CLASS__, 'preview_style' ) );
         add_filter( 'wpraffle_theme_settings', array( __CLASS__, 'settings' ) );
+        add_filter( 'show_admin_bar', static function( $show ) { return isset( $_GET['wprt_preview'] ) ? false : $show; } );
         add_action( 'template_redirect', static function() { if ( isset( $_GET['wprt_preview'] ) ) { nocache_headers(); header( 'X-Robots-Tag: noindex, nofollow', true ); } }, 1 );
     }
     public static function clean( $posted ) {
@@ -23,6 +24,20 @@ final class WPRaffle_Theme_Preview {
         foreach ( array( 'hero_primary_page_id','hero_secondary_page_id' ) as $key ) { if ( isset( $posted[ $key ] ) && is_scalar( $posted[ $key ] ) ) { $clean[ $key ] = absint( $posted[ $key ] ); } }
         foreach ( array( 'hero_primary_new_tab','hero_secondary_new_tab' ) as $key ) { if ( isset( $posted[ $key ] ) ) { $clean[ $key ] = 'on' === $posted[ $key ] ? 'on' : ''; } }
         if ( isset( $posted['card_fields'] ) ) { $clean['card_fields'] = self::card_fields( $posted['card_fields'] ); }
+        // Look and feel. Choosing another theme brings its palette; colours posted alongside still win.
+        $presets = WPRaffle_Theme_Settings::get_presets();
+        if ( isset( $posted['preset'] ) && is_string( $posted['preset'] ) && isset( $presets[ $posted['preset'] ] ) ) {
+            $saved = get_option( WPRaffle_Theme_Settings::OPTION, array() );
+            if ( ! isset( $saved['preset'] ) || $saved['preset'] !== $posted['preset'] ) { $clean = array_merge( $clean, $presets[ $posted['preset'] ]['colours'] ); }
+            $clean['preset'] = $posted['preset'];
+        }
+        foreach ( array( 'accent','accent_2','dark','light','success','danger','warning','body' ) as $key ) {
+            $hex = isset( $posted[ $key ] ) && is_string( $posted[ $key ] ) ? sanitize_hex_color( $posted[ $key ] ) : '';
+            if ( $hex ) { $clean[ $key ] = $hex; }
+        }
+        foreach ( array( 'heading_font','body_font' ) as $key ) {
+            if ( isset( $posted[ $key ] ) && is_string( $posted[ $key ] ) && preg_match( '/^[A-Za-z0-9 ]{1,40}$/', $posted[ $key ] ) ) { $clean[ $key ] = $posted[ $key ]; }
+        }
         return $clean;
     }
     /** Opens the site in a theme the owner has not applied yet, for them alone. */
