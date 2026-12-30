@@ -31,13 +31,43 @@ $setup_complete = ! empty( $setup_status['complete'] );
 </div>
 <?php endif; ?>
 
+<?php
+if ( isset( $_GET['quick_setup'] ) ) {
+	echo '<div class="notice notice-success inline"><p>' . esc_html__( 'Your site is set up. Still for you to do: upload a logo, turn on a payment method, write your terms and privacy pages, and add your first competition.', 'wpraffle-theme' ) . '</p></div>';
+}
+$current = WPRaffle_Theme_Settings::instance()->get_settings();
+$current = isset( $current['preset'] ) ? $current['preset'] : 'default';
+?>
 <section class="wpr-panel">
-	<div class="wprt-card-heading"><div><span class="dashicons dashicons-admin-settings"></span><h2><?php esc_html_e( 'Guided site setup', 'wpraffle-theme' ); ?></h2></div></div>
+	<div class="wprt-card-heading"><div><span class="dashicons dashicons-controls-play"></span><h2><?php esc_html_e( 'Quick setup', 'wpraffle-theme' ); ?></h2></div></div>
+	<p class="wpr-panel-intro"><?php esc_html_e( 'Name your site, pick a look and build the pages in one go. Your existing pages, menu and homepage are kept.', 'wpraffle-theme' ); ?></p>
+	<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>">
+		<input type="hidden" name="action" value="wprt_quick_setup">
+		<?php wp_nonce_field( 'wprt_quick_setup' ); ?>
+		<p><label for="wprt_site_name"><strong><?php esc_html_e( 'Site name', 'wpraffle-theme' ); ?></strong></label><br>
+		<input type="text" class="regular-text" id="wprt_site_name" name="site_name" value="<?php echo esc_attr( get_option( 'blogname' ) ); ?>"></p>
+		<fieldset>
+			<legend><strong><?php esc_html_e( 'Look', 'wpraffle-theme' ); ?></strong></legend>
+			<p><label><input type="radio" name="preset" value="" checked> <?php esc_html_e( 'Keep my current look', 'wpraffle-theme' ); ?></label></p>
+			<?php foreach ( WPRaffle_Theme_Control_Center::starter_sites() as $key => $starter ) : ?>
+				<?php if ( isset( WPRaffle_Theme_Designs::DESIGNS[ $key ] ) && $key !== $current ) : ?>
+					<p><label><input type="radio" name="preset" value="<?php echo esc_attr( $key ); ?>"> <strong><?php echo esc_html( $starter['name'] ); ?></strong> · <?php echo esc_html( $starter['tagline'] ); ?></label></p>
+				<?php endif; ?>
+			<?php endforeach; ?>
+		</fieldset>
+		<p><label><input type="checkbox" name="pages" value="1" checked> <?php esc_html_e( 'Create any missing pages (legal pages start as placeholders for your own wording)', 'wpraffle-theme' ); ?></label></p>
+		<p><label><input type="checkbox" name="menu" value="1" checked> <?php esc_html_e( 'Create a main menu if I don\'t have one', 'wpraffle-theme' ); ?></label></p>
+		<p><button type="submit" class="button button-primary button-hero"><?php esc_html_e( 'Set up my site', 'wpraffle-theme' ); ?></button></p>
+	</form>
+</section>
+
+<section class="wpr-panel">
+	<div class="wprt-card-heading"><div><span class="dashicons dashicons-admin-settings"></span><h2><?php esc_html_e( 'Step by step', 'wpraffle-theme' ); ?></h2></div></div>
 	<p class="wpr-panel-intro"><?php esc_html_e( 'Use these safe setup actions to create the site framework. Existing pages are never overwritten.', 'wpraffle-theme' ); ?></p>
 	<div class="wprt-setup-steps">
 		<div class="wprt-setup-step"><span>1</span><div><h3><?php esc_html_e( 'Branding', 'wpraffle-theme' ); ?></h3><p><?php esc_html_e( 'Upload your logo and site icon using WordPress Site Identity.', 'wpraffle-theme' ); ?></p><a class="button" href="<?php echo esc_url( admin_url( 'customize.php?autofocus[section]=title_tagline' ) ); ?>"><?php esc_html_e( 'Open Site Identity', 'wpraffle-theme' ); ?></a></div></div>
-		<div class="wprt-setup-step"><span>2</span><div><h3><?php esc_html_e( 'Choose your visual direction', 'wpraffle-theme' ); ?></h3><p><?php esc_html_e( 'Pick one of the six included starter styles and apply its recommended card/layout defaults.', 'wpraffle-theme' ); ?></p><a class="button" href="<?php echo esc_url( admin_url( 'themes.php?page=wpraffle-theme-settings&tab=starter-sites' ) ); ?>"><?php esc_html_e( 'Choose Starter Site', 'wpraffle-theme' ); ?></a></div></div>
-		<div class="wprt-setup-step"><span>3</span><div><h3><?php esc_html_e( 'Create core pages', 'wpraffle-theme' ); ?></h3><p><?php esc_html_e( 'Creates Home, Competitions, Winners, How It Works, FAQ, Draw Results, Contact and placeholder legal pages, then sets Home as the static homepage.', 'wpraffle-theme' ); ?></p>
+		<div class="wprt-setup-step"><span>2</span><div><h3><?php esc_html_e( 'Choose your visual direction', 'wpraffle-theme' ); ?></h3><p><?php esc_html_e( 'Pick one of the included starter styles and apply its recommended card/layout defaults.', 'wpraffle-theme' ); ?></p><a class="button" href="<?php echo esc_url( admin_url( 'themes.php?page=wpraffle-theme-settings&tab=starter-sites' ) ); ?>"><?php esc_html_e( 'Choose Starter Site', 'wpraffle-theme' ); ?></a></div></div>
+		<div class="wprt-setup-step"><span>3</span><div><h3><?php esc_html_e( 'Create core pages', 'wpraffle-theme' ); ?></h3><p><?php esc_html_e( 'Creates Home, Competitions, Winners, How It Works, FAQ, Complaints, Draw Results, Contact and placeholder legal pages, then sets Home as the static homepage.', 'wpraffle-theme' ); ?></p>
 			<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>"><input type="hidden" name="action" value="wprt_create_pages"><?php wp_nonce_field( 'wprt_create_pages' ); ?><button class="button button-primary"><?php esc_html_e( 'Create Recommended Pages', 'wpraffle-theme' ); ?></button></form>
 		</div></div>
 		<div class="wprt-setup-step"><span>4</span><div><h3><?php esc_html_e( 'Create primary navigation', 'wpraffle-theme' ); ?></h3><p><?php esc_html_e( 'Builds a clean Home / Competitions / Winners / How It Works / FAQ menu from pages that already exist and assigns it to Primary Menu.', 'wpraffle-theme' ); ?></p>

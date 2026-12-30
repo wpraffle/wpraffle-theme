@@ -22,6 +22,7 @@ final class WPRaffle_Theme_Control_Center {
 	}
 
 	private function __construct() {
+		add_action( 'admin_post_wprt_quick_setup', array( $this, 'quick_setup' ) );
 		add_action( 'admin_post_wprt_create_pages', array( $this, 'create_recommended_pages' ) );
 		add_action( 'admin_post_wprt_apply_starter', array( $this, 'apply_starter' ) );
 		add_action( 'admin_post_wprt_export_settings', array( $this, 'export_settings' ) );
@@ -79,6 +80,11 @@ final class WPRaffle_Theme_Control_Center {
 				'title'    => __( 'How It Works', 'wpraffle-theme' ),
 				'slug'     => 'how-it-works',
 				'template' => 'page-how-it-works.php',
+			),
+			'complaints' => array(
+				'title'    => __( 'Complaints', 'wpraffle-theme' ),
+				'slug'     => 'complaints',
+				'template' => 'default',
 			),
 			'faq' => array(
 				'title'    => __( 'FAQs', 'wpraffle-theme' ),
@@ -398,6 +404,16 @@ final class WPRaffle_Theme_Control_Center {
 
 	public function create_recommended_pages() {
 		$this->verify_action( 'wprt_create_pages' );
+		$this->redirect( 'setup', array( 'pages_created' => self::make_pages( true ) ) );
+	}
+
+	/**
+	 * Create any recommended page that is missing. Existing pages are never touched.
+	 *
+	 * @param bool $set_front Make Home the homepage even if another page already is.
+	 * @return int Pages created.
+	 */
+	public static function make_pages( $set_front = false ) {
 		$created = 0;
 		$ids = array();
 
@@ -407,7 +423,7 @@ final class WPRaffle_Theme_Control_Center {
 				$ids[ $key ] = $existing->ID;
 				continue;
 			}
-			$content = '';
+			$content = 'complaints' === $key ? '[wpraffle_complaint]' : '';
 			if ( in_array( $key, array( 'terms', 'privacy', 'responsible-play' ), true ) ) {
 				$content = __( 'Replace this placeholder with your business-specific content. This theme does not provide legal advice or legally sufficient terms.', 'wpraffle-theme' );
 			}
@@ -425,7 +441,7 @@ final class WPRaffle_Theme_Control_Center {
 			}
 		}
 
-		if ( ! empty( $ids['home'] ) ) {
+		if ( ! empty( $ids['home'] ) && ( $set_front || 'page' !== get_option( 'show_on_front' ) ) ) {
 			update_option( 'show_on_front', 'page' );
 			update_option( 'page_on_front', (int) $ids['home'] );
 		}
@@ -435,11 +451,17 @@ final class WPRaffle_Theme_Control_Center {
 		if ( ! empty( $ids['winners'] ) ) {
 			set_theme_mod( 'wpr_page_winners', (int) $ids['winners'] );
 		}
-		$this->redirect( 'setup', array( 'pages_created' => $created ) );
+		return $created;
 	}
 
 	public function create_primary_menu() {
 		$this->verify_action( 'wprt_create_menu' );
+		self::make_menu();
+		$this->redirect( 'setup', array( 'menu_created' => 1 ) );
+	}
+
+	/** Build the primary menu from the pages that exist, and assign it. */
+	public static function make_menu() {
 		$menu_name = __( 'WPRaffle Primary', 'wpraffle-theme' );
 		$menu_obj = wp_get_nav_menu_object( $menu_name );
 		$menu_id = $menu_obj ? (int) $menu_obj->term_id : wp_create_nav_menu( $menu_name );
@@ -463,7 +485,6 @@ final class WPRaffle_Theme_Control_Center {
 			$locations['primary'] = (int) $menu_id;
 			set_theme_mod( 'nav_menu_locations', $locations );
 		}
-		$this->redirect( 'setup', array( 'menu_created' => 1 ) );
 	}
 
 	/**
@@ -520,10 +541,18 @@ final class WPRaffle_Theme_Control_Center {
 	public function apply_starter() {
 		$this->verify_action( 'wprt_apply_starter' );
 		$preset = isset( $_POST['preset'] ) ? sanitize_key( wp_unslash( $_POST['preset'] ) ) : 'default';
-		$starters = self::starter_sites();
-		$presets = WPRaffle_Theme_Settings::get_presets();
-		if ( ! isset( $starters[ $preset ], $presets[ $preset ] ) ) {
+		if ( ! self::apply_preset( $preset ) ) {
 			$this->redirect( 'starter-sites', array( 'starter_error' => 1 ) );
+		}
+		$this->redirect( 'starter-sites', array( 'starter_applied' => $preset ) );
+	}
+
+	/** Apply a starter style's colours and card layout. */
+	public static function apply_preset( $preset ) {
+		$starters = self::starter_sites();
+		$presets  = WPRaffle_Theme_Settings::get_presets();
+		if ( ! isset( $starters[ $preset ], $presets[ $preset ] ) ) {
+			return false;
 		}
 
 		$saved = get_option( WPRaffle_Theme_Settings::OPTION, array() );
@@ -547,7 +576,33 @@ final class WPRaffle_Theme_Control_Center {
 		);
 		$saved = array_merge( $saved, $layout_defaults[ $preset ] );
 		update_option( WPRaffle_Theme_Settings::OPTION, $saved );
-		$this->redirect( 'starter-sites', array( 'starter_applied' => $preset ) );
+		return true;
+	}
+
+	/** One form: site name, look, pages and menu. Anything left alone stays as it is. */
+	public function quick_setup() {
+		$this->verify_action( 'wprt_quick_setup' );
+		self::run_quick_setup( wp_unslash( $_POST ) ); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized
+		$this->redirect( 'setup', array( 'quick_setup' => 1 ) );
+	}
+
+	public static function run_quick_setup( $in ) {
+		$name = isset( $in['site_name'] ) ? sanitize_text_field( $in['site_name'] ) : '';
+		if ( '' !== $name ) {
+			update_option( 'blogname', $name );
+		}
+		$preset = isset( $in['preset'] ) ? sanitize_key( $in['preset'] ) : '';
+		if ( '' !== $preset ) {
+			self::apply_preset( $preset );
+		}
+		if ( ! empty( $in['pages'] ) ) {
+			self::make_pages();
+		}
+		$locations = get_nav_menu_locations();
+		// A menu the owner already assigned is left in place.
+		if ( ! empty( $in['menu'] ) && empty( $locations['primary'] ) ) {
+			self::make_menu();
+		}
 	}
 
 	public function export_settings() {
